@@ -1,0 +1,647 @@
+[
+  {
+    "level": 4,
+    "title": "HSK四级：结构与备考",
+    "totalQuestions": 70,
+    "totalMinutes": 85,
+    "sections": [
+      {
+        "name": "听力",
+        "count": 32,
+        "minutes": 20,
+        "parts": [
+          {
+            "name": "第一部分·对话理解",
+            "count": 14,
+            "description": "1—14题：根据对话选择答案；样题含短对话和较长对话。",
+            "tips": [
+              "先看选项识别人物、地点或原因。",
+              "听到近义表达时注意题干问的对象。"
+            ]
+          },
+          {
+            "name": "第二部分·语段理解",
+            "count": 18,
+            "description": "15—32题：根据语段作答，既有一段一问，也有一段多问。",
+            "tips": [
+              "记录人物意图、要求和转折后的信息。",
+              "多问语段先区分每一问的关注点。"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "阅读",
+        "count": 32,
+        "minutes": 30,
+        "parts": [
+          {
+            "name": "第一部分·选词填空",
+            "count": 10,
+            "description": "33—42题：在句子或对话中选择适当词语。",
+            "tips": [
+              "先判断词性，再检查搭配与逻辑。"
+            ]
+          },
+          {
+            "name": "第二部分·阅读理解",
+            "count": 15,
+            "description": "43—57题：阅读短文并选择正确答案。",
+            "tips": [
+              "先定位依据，再排除文中没有的信息。"
+            ]
+          },
+          {
+            "name": "第三部分·语句填空",
+            "count": 7,
+            "description": "58—64题：根据上下文选句填入空白。",
+            "tips": [
+              "检查代词指代、连接词与话题顺序。"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "写作",
+        "count": 6,
+        "minutes": 25,
+        "parts": [
+          {
+            "name": "第一部分·看图用词造句",
+            "count": 5,
+            "description": "65—69题：结合图片，使用指定词语写句子。",
+            "tips": [
+              "必须用给定词语，句意与图一致。",
+              "用完整句，避免只列名词。"
+            ]
+          },
+          {
+            "name": "第二部分·短文",
+            "count": 1,
+            "description": "70题：根据题目要求写不少于80字的短文。",
+            "tips": [
+              "预留检查时间。",
+              "短文要回应题目，不能只写无关的背诵内容。"
+            ]
+          }
+        ]
+      }
+    ],
+    "writingTasks": [
+      {
+        "id": "w4-picture",
+        "title": "看图用“结账”造句",
+        "prompt": "请根据图片，用“结账”写一个句子。",
+        "minChars": 0,
+        "outline": [
+          "观察顾客与收银员的互动。",
+          "确定人物、动作和付款方式。",
+          "把“结账”自然放入完整句子。"
+        ],
+        "checklist": [
+          "使用了指定词“结账”。",
+          "句子符合收银场景。",
+          "主谓关系完整，标点正确。"
+        ],
+        "sourceKind": "official-sample",
+        "source": {
+          "id": "hsk-2026-structure-samples",
+          "pdfPage": 27,
+          "printedPage": 26,
+          "title": "新版HSK（1-6级）考试结构与样题示例",
+          "kind": "user-provided-official-pdf"
+        },
+        "image": "/images/exams/hsk4-picture-word.png",
+        "imageAlt": "顾客在收银台与工作人员结账，指定词：结账",
+        "referenceAnswer": "我没带现金，请问能用信用卡结账吗？",
+        "suggestedMinutes": 6
+      },
+      {
+        "id": "w4-trip",
+        "title": "最难忘的一次旅行",
+        "prompt": "请写一篇不少于80字的短文，介绍一下你最难忘的一次旅行。",
+        "minChars": 80,
+        "outline": [
+          "开头交代时间、地点和同行者。",
+          "选择一次有转折或细节的经历，不必罗列全部行程。",
+          "说明为什么难忘，以及自己的感受。"
+        ],
+        "checklist": [
+          "达到80字最低要求。",
+          "有明确的一次旅行。",
+          "经过与感受都写到。",
+          "连接词清楚，时态和指代一致。"
+        ],
+        "sourceKind": "official-sample",
+        "source": {
+          "id": "hsk-2026-structure-samples",
+          "pdfPage": 27,
+          "printedPage": 26,
+          "title": "新版HSK（1-6级）考试结构与样题示例",
+          "kind": "user-provided-official-pdf"
+        },
+        "suggestedMinutes": 16
+      }
+    ],
+    "tips": [
+      "总时长约85分钟，包含填写个人信息及答题卡等时间；分项作答约75分钟。",
+      "写作25分钟可先用约6分钟完成五句，再用约16分钟写短文，余下检查；这是练习建议。",
+      "听力样题以文字稿学习，不代替听力录音练习。"
+    ],
+    "source": {
+      "id": "hsk-2026-structure-samples",
+      "pdfPage": 21,
+      "printedPage": 20,
+      "title": "新版HSK（1-6级）考试结构与样题示例",
+      "kind": "user-provided-official-pdf"
+    },
+    "oral": {
+      "status": "verified-official",
+      "title": "HSK（4级）口语",
+      "totalQuestions": 5,
+      "totalMinutes": 20,
+      "preparationMinutes": 10,
+      "note": "单独依据官方HSK3.0样题包中的对应级别口语样卷核验；44页笔试结构与样题未包含口语。此站不提供样卷录音或自动口语评分。",
+      "parts": [
+        {
+          "name": "听后复述",
+          "count": 2,
+          "answerSeconds": 40,
+          "tips": [
+            "把握人物、事件、原因与结果。",
+            "用自己的话保持信息完整，不追求逐字背诵。"
+          ]
+        },
+        {
+          "name": "看图说话",
+          "count": 1,
+          "preparationSeconds": 180,
+          "answerSeconds": 120,
+          "tips": [
+            "观察主体、场景、动作和关系。",
+            "组织开头、发展与结尾，避免只列画面名词。"
+          ]
+        },
+        {
+          "name": "回答问题",
+          "count": 2,
+          "preparationSeconds": 210,
+          "answerSeconds": 120,
+          "tips": [
+            "先直接回答，再给理由、例子与总结。",
+            "每题准备时间3.5分钟；答题时间按对应级别。"
+          ]
+        }
+      ],
+      "samplePrompts": [
+        "如果给你七天假，你打算怎么安排？",
+        "刚到一个新公司工作时，为了使自己更快适应环境，你会怎么做？"
+      ],
+      "source": {
+        "id": "hsk3-official-oral-4",
+        "url": "https://hsk-sample-1409982902.cos.ap-beijing.myqcloud.com/HSK3.0.zip",
+        "landingUrl": "https://www.chinesetest.cn/hsk?lang=cn",
+        "localFile": "sample-3.pdf",
+        "pdfPages": [
+          1,
+          2
+        ],
+        "checkedAt": "2026-12-04"
+      }
+    }
+  },
+  {
+    "level": 5,
+    "title": "HSK五级：结构与备考",
+    "totalQuestions": 72,
+    "totalMinutes": 110,
+    "sections": [
+      {
+        "name": "听力",
+        "count": 35,
+        "minutes": 25,
+        "parts": [
+          {
+            "name": "第一部分·对话理解",
+            "count": 19,
+            "description": "1—19题：根据对话回答单题或多题。",
+            "tips": [
+              "区分说话人评价与客观事实。",
+              "留意解释、建议和否定转折。"
+            ]
+          },
+          {
+            "name": "第二部分·语段理解",
+            "count": 16,
+            "description": "20—35题：根据较完整语段作答。",
+            "tips": [
+              "按事件顺序记人物做法及结果。",
+              "题目可能要求概括，不只是复述一个词。"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "阅读",
+        "count": 35,
+        "minutes": 35,
+        "parts": [
+          {
+            "name": "第一部分·综合填空",
+            "count": 10,
+            "description": "36—45题：根据语篇选择词语或短语。",
+            "tips": [
+              "检查词语搭配及段落逻辑。"
+            ]
+          },
+          {
+            "name": "第二部分·段落排序",
+            "count": 10,
+            "description": "46—55题：给段落排序；样题由五段构成一个完整故事。",
+            "tips": [
+              "找不依赖前文的起始段。",
+              "用代词、重复名词、因果和问答承接确定顺序。"
+            ]
+          },
+          {
+            "name": "第三部分·阅读理解",
+            "count": 15,
+            "description": "56—70题：阅读较长文本并作答。",
+            "tips": [
+              "区分作者观点、例子作用与细节事实。"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "写作",
+        "count": 2,
+        "minutes": 40,
+        "parts": [
+          {
+            "name": "第一部分·四图故事",
+            "count": 1,
+            "description": "根据四张图写不少于100字的作文。",
+            "tips": [
+              "四幅图的关键事件都要进入叙事。",
+              "人物指代一致，按发展顺序连接。"
+            ]
+          },
+          {
+            "name": "第二部分·主题作文",
+            "count": 1,
+            "description": "根据题目要求写不少于200字的作文。",
+            "tips": [
+              "写具体经历和感受。",
+              "列提纲后再写，避免结尾突然中断。"
+            ]
+          }
+        ]
+      }
+    ],
+    "writingTasks": [
+      {
+        "id": "w5-pictures",
+        "title": "李明和伙伴们的故事",
+        "prompt": "请根据下面四张图，写一篇不少于100字的作文，写出发生在李明和伙伴们身上的故事。",
+        "minChars": 100,
+        "outline": [
+          "先看四幅图的共同人物、地点与变化。",
+          "按图序写出同行、发现和处理垃圾等关键行动。",
+          "观察后两幅图的人物动作与反应，连接出合理结局。",
+          "用一两句感受收束，不替代图中事件。"
+        ],
+        "checklist": [
+          "达到100字最低要求。",
+          "四幅图均有对应信息。",
+          "李明和伙伴们的指代清楚。",
+          "没有把自己推测的细节当作官方参考答案。"
+        ],
+        "sourceKind": "official-sample",
+        "source": {
+          "id": "hsk-2026-structure-samples",
+          "pdfPage": 35,
+          "printedPage": 34,
+          "title": "新版HSK（1-6级）考试结构与样题示例",
+          "kind": "user-provided-official-pdf"
+        },
+        "image": "/images/exams/hsk5-four-pictures.png",
+        "imageAlt": "官方四图故事：三位伙伴在林间活动并处理垃圾，随后出现不同的行为和反应",
+        "suggestedMinutes": 15
+      },
+      {
+        "id": "w5-attempt",
+        "title": "一次尝试",
+        "prompt": "尝试可能会成功，也可能会失败，但不去试一试就永远不会成功。请写一篇不少于200字的作文，分享你曾经做过的一次尝试，以及你尝试后的感受。",
+        "minChars": 200,
+        "outline": [
+          "介绍想尝试的事和原因。",
+          "写准备、困难以及如何应对。",
+          "交代结果，成功或失败都可以。",
+          "以具体收获说明尝试后的感受。"
+        ],
+        "checklist": [
+          "达到200字最低要求。",
+          "围绕一次尝试展开。",
+          "有过程、结果及感受。",
+          "感受与具体事件有联系。"
+        ],
+        "sourceKind": "official-sample",
+        "source": {
+          "id": "hsk-2026-structure-samples",
+          "pdfPage": 35,
+          "printedPage": 34,
+          "title": "新版HSK（1-6级）考试结构与样题示例",
+          "kind": "user-provided-official-pdf"
+        },
+        "suggestedMinutes": 21
+      }
+    ],
+    "tips": [
+      "总时长约110分钟，包含填写个人信息及答题卡等时间；分项作答约100分钟。",
+      "排序不是给五句随意排列：先识别开头，再确认段间承接链。",
+      "写作40分钟可约15分钟写图画、21分钟写主题，余下检查；这是练习建议。"
+    ],
+    "source": {
+      "id": "hsk-2026-structure-samples",
+      "pdfPage": 28,
+      "printedPage": 27,
+      "title": "新版HSK（1-6级）考试结构与样题示例",
+      "kind": "user-provided-official-pdf"
+    },
+    "oral": {
+      "status": "verified-official",
+      "title": "HSK（5级）口语",
+      "totalQuestions": 5,
+      "totalMinutes": 23,
+      "preparationMinutes": 10,
+      "note": "单独依据官方HSK3.0样题包中的对应级别口语样卷核验；44页笔试结构与样题未包含口语。此站不提供样卷录音或自动口语评分。",
+      "parts": [
+        {
+          "name": "听后复述",
+          "count": 2,
+          "answerSeconds": 90,
+          "tips": [
+            "把握人物、事件、原因与结果。",
+            "用自己的话保持信息完整，不追求逐字背诵。"
+          ]
+        },
+        {
+          "name": "看图说话",
+          "count": 1,
+          "preparationSeconds": 180,
+          "answerSeconds": 120,
+          "tips": [
+            "观察主体、场景、动作和关系。",
+            "组织开头、发展与结尾，避免只列画面名词。"
+          ]
+        },
+        {
+          "name": "回答问题",
+          "count": 2,
+          "preparationSeconds": 210,
+          "answerSeconds": 150,
+          "tips": [
+            "先直接回答，再给理由、例子与总结。",
+            "每题准备时间3.5分钟；答题时间按对应级别。"
+          ]
+        }
+      ],
+      "samplePrompts": [
+        "你认为互联网对你的生活产生了哪些影响？",
+        "人们常说：“活到老，学到老。”你是怎么理解这句话的？请谈谈你的看法。"
+      ],
+      "source": {
+        "id": "hsk3-official-oral-5",
+        "url": "https://hsk-sample-1409982902.cos.ap-beijing.myqcloud.com/HSK3.0.zip",
+        "landingUrl": "https://www.chinesetest.cn/hsk?lang=cn",
+        "localFile": "sample-1.pdf",
+        "pdfPages": [
+          1,
+          2
+        ],
+        "checkedAt": "2026-12-04"
+      }
+    }
+  },
+  {
+    "level": 6,
+    "title": "HSK六级：结构与备考",
+    "totalQuestions": 82,
+    "totalMinutes": 125,
+    "sections": [
+      {
+        "name": "听力",
+        "count": 40,
+        "minutes": 30,
+        "parts": [
+          {
+            "name": "第一部分·语段概括",
+            "count": 8,
+            "description": "1—8题：听语段并选择符合内容的概括。",
+            "tips": [
+              "选择中心信息，避免被孤立细节吸引。"
+            ]
+          },
+          {
+            "name": "第二部分·语段理解",
+            "count": 20,
+            "description": "9—28题：根据语段回答多个问题。",
+            "tips": [
+              "区分定义、例证、原因与结论。"
+            ]
+          },
+          {
+            "name": "第三部分·访谈理解",
+            "count": 12,
+            "description": "29—40题：根据较长访谈作答。",
+            "tips": [
+              "追踪每个问题对应的回答。",
+              "留意被访者观点与主持人的提问不一定一致。"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "阅读",
+        "count": 40,
+        "minutes": 40,
+        "parts": [
+          {
+            "name": "第一部分·综合填空",
+            "count": 10,
+            "description": "41—50题：在语篇中选择恰当词语。",
+            "tips": [
+              "考察搭配、语体与上下文语义。"
+            ]
+          },
+          {
+            "name": "第二部分·语句填空",
+            "count": 10,
+            "description": "51—60题：从选项中选句填回语篇；样题含多余选项。",
+            "tips": [
+              "同时检验空格前后；别只依赖一个关键词。"
+            ]
+          },
+          {
+            "name": "第三部分·阅读理解",
+            "count": 20,
+            "description": "61—80题：阅读较长文章，判断细节、推断及观点。",
+            "tips": [
+              "对“所有、已经、仅仅”等范围词逐一核对。"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "写作",
+        "count": 2,
+        "minutes": 45,
+        "parts": [
+          {
+            "name": "第一部分·应用文",
+            "count": 1,
+            "description": "根据情境写不少于150字的实用文本。",
+            "tips": [
+              "满足对象、目的与信息要点。",
+              "称呼、语气和格式应适合文本类型。"
+            ]
+          },
+          {
+            "name": "第二部分·议论文",
+            "count": 1,
+            "description": "根据话题写不少于300字的作文。",
+            "tips": [
+              "明确立场，提供理由与具体例证。",
+              "可讨论反方或条件限制，再回到结论。"
+            ]
+          }
+        ]
+      }
+    ],
+    "writingTasks": [
+      {
+        "id": "w6-roommate",
+        "title": "发布招租信息",
+        "prompt": "你租了一套两居室的房子，现在需要在网上发布一则信息，找一名室友跟你合租，发布的内容包括你对室友的要求、房间设施等。请根据要求，写一则招租信息，字数不少于150字。",
+        "minChars": 150,
+        "outline": [
+          "标题说明合租或招室友。",
+          "介绍房间、公共设施和生活环境。",
+          "提出作息、卫生、沟通等合理要求。",
+          "补充租金安排、入住时间与联系方法等实用信息。"
+        ],
+        "checklist": [
+          "达到150字最低要求。",
+          "明确两居室合租情境。",
+          "房间设施和室友要求均已写到。",
+          "信息条理清晰，语气适合公开发布。"
+        ],
+        "sourceKind": "official-sample",
+        "source": {
+          "id": "hsk-2026-structure-samples",
+          "pdfPage": 44,
+          "printedPage": 43,
+          "title": "新版HSK（1-6级）考试结构与样题示例",
+          "kind": "user-provided-official-pdf"
+        },
+        "suggestedMinutes": 17
+      },
+      {
+        "id": "w6-science",
+        "title": "科技与人的全面发展",
+        "prompt": "科技极大地改变了我们的生活方式，你觉得科学发展是会促进还是抑制人的全面发展？请就这个话题谈谈你的观点，字数不少于300字。",
+        "minChars": 300,
+        "outline": [
+          "开头界定自己的观点，可提出条件性的判断。",
+          "选学习、工作、交往等角度论证。",
+          "用具体例子说明科技怎样产生影响。",
+          "回应可能的风险或反方意见。",
+          "结尾总结并提出合理使用科技的条件。"
+        ],
+        "checklist": [
+          "达到300字最低要求。",
+          "明确回应促进或抑制的问题。",
+          "理由与例子支撑同一立场。",
+          "讨论风险时不与结论自相矛盾。",
+          "段落之间有逻辑连接。"
+        ],
+        "sourceKind": "official-sample",
+        "source": {
+          "id": "hsk-2026-structure-samples",
+          "pdfPage": 44,
+          "printedPage": 43,
+          "title": "新版HSK（1-6级）考试结构与样题示例",
+          "kind": "user-provided-official-pdf"
+        },
+        "suggestedMinutes": 24
+      }
+    ],
+    "tips": [
+      "总时长约125分钟，包含填写个人信息及答题卡等时间；分项作答约115分钟。",
+      "应用文先确保关键信息齐全，再修饰语言；议论文先确立论点再展开。",
+      "写作45分钟可约17分钟写应用文、24分钟写议论文，余下检查；这是练习建议。"
+    ],
+    "source": {
+      "id": "hsk-2026-structure-samples",
+      "pdfPage": 36,
+      "printedPage": 35,
+      "title": "新版HSK（1-6级）考试结构与样题示例",
+      "kind": "user-provided-official-pdf"
+    },
+    "oral": {
+      "status": "verified-official",
+      "title": "HSK（6级）口语",
+      "totalQuestions": 5,
+      "totalMinutes": 23,
+      "preparationMinutes": 10,
+      "note": "单独依据官方HSK3.0样题包中的对应级别口语样卷核验；44页笔试结构与样题未包含口语。此站不提供样卷录音或自动口语评分。",
+      "parts": [
+        {
+          "name": "听后复述",
+          "count": 2,
+          "answerSeconds": 90,
+          "tips": [
+            "把握人物、事件、原因与结果。",
+            "用自己的话保持信息完整，不追求逐字背诵。"
+          ]
+        },
+        {
+          "name": "看图说话",
+          "count": 1,
+          "preparationSeconds": 180,
+          "answerSeconds": 120,
+          "tips": [
+            "观察主体、场景、动作和关系。",
+            "组织开头、发展与结尾，避免只列画面名词。"
+          ]
+        },
+        {
+          "name": "回答问题",
+          "count": 2,
+          "preparationSeconds": 210,
+          "answerSeconds": 150,
+          "tips": [
+            "先直接回答，再给理由、例子与总结。",
+            "每题准备时间3.5分钟；答题时间按对应级别。"
+          ]
+        }
+      ],
+      "samplePrompts": [
+        "你觉得自己和父母那一代人有什么相同和不同的地方？",
+        "有人说“最好的投资就是投资自己”，你赞成这个观点吗？请说明理由。"
+      ],
+      "source": {
+        "id": "hsk3-official-oral-6",
+        "url": "https://hsk-sample-1409982902.cos.ap-beijing.myqcloud.com/HSK3.0.zip",
+        "landingUrl": "https://www.chinesetest.cn/hsk?lang=cn",
+        "localFile": "sample-2.pdf",
+        "pdfPages": [
+          1,
+          2
+        ],
+        "checkedAt": "2026-12-04"
+      }
+    }
+  }
+]

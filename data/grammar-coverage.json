@@ -1,0 +1,38 @@
+{
+  "version": "hsk2026-grammar-forms-1",
+  "levels": [
+    {
+      "level": 4,
+      "topics": 33,
+      "points": 180,
+      "examples": 540,
+      "withThreeExamples": 180,
+      "languageReviewed": 0
+    },
+    {
+      "level": 5,
+      "topics": 28,
+      "points": 130,
+      "examples": 390,
+      "withThreeExamples": 130,
+      "languageReviewed": 0
+    },
+    {
+      "level": 6,
+      "topics": 28,
+      "points": 81,
+      "examples": 244,
+      "withThreeExamples": 81,
+      "languageReviewed": 0
+    }
+  ],
+  "totalPoints": 391,
+  "totalExamples": 1174,
+  "coverage": "all seed forms have at least 3 distinct trilingual examples",
+  "review": "authored-unreviewed; structural validation is not professional language review",
+  "syllabusPages": {
+    "4": "304–306",
+    "5": "307–309",
+    "6": "310–311"
+  }
+}

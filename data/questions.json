@@ -1,0 +1,5851 @@
+[
+  {
+    "id": "q4-001",
+    "level": 4,
+    "type": "grammar",
+    "prompt": "她怕从高处往下看，所以一直不（　）坐过山车。",
+    "options": [
+      "敢",
+      "故意",
+      "互相",
+      "至少"
+    ],
+    "answer": 0,
+    "explanation": "“不敢”表示因害怕而不做某事；故意、互相和至少都不符合这里的句法与语义。",
+    "relatedIds": [
+      "g4-001"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q4-002",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "图书馆九点关门，现在八点五十，走过去只要五分钟，还（　）还书。",
+    "options": [
+      "来得及",
+      "来不及",
+      "用完了",
+      "迟到了"
+    ],
+    "answer": 0,
+    "explanation": "还剩十分钟，路程五分钟，时间足够，所以用“来得及”；“来不及”与题中时间条件相反。",
+    "relatedIds": [
+      "g4-016"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q4-003",
+    "level": 4,
+    "type": "grammar",
+    "prompt": "这次报名费（　）要两百元，可能还要加材料费。",
+    "options": [
+      "至少",
+      "至多",
+      "仅仅",
+      "全"
+    ],
+    "answer": 0,
+    "explanation": "“至少”给出两百元这个下限，后面还可能增加；至多是上限，仅仅表示只有，均不符合。",
+    "relatedIds": [
+      "g4-005"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q4-004",
+    "level": 4,
+    "type": "grammar",
+    "prompt": "选择最自然、语序正确的一句。",
+    "options": [
+      "请把这封邮件再检查一遍。",
+      "请这封邮件把再检查一遍。",
+      "请把再检查这封邮件一遍。",
+      "请把这封邮件检查再一遍。"
+    ],
+    "answer": 0,
+    "explanation": "把后先放被处理的对象“这封邮件”，再放副词与动作，动量补语“一遍”跟在动词后。",
+    "relatedIds": [
+      "g4-025"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q4-005",
+    "level": 4,
+    "type": "grammar",
+    "prompt": "如果明天有雨，活动就改到室内。用哪组词替换，基本意思不变？",
+    "options": [
+      "要是……就……",
+      "既然……就……",
+      "尽管……但是……",
+      "不仅……而且……"
+    ],
+    "answer": 0,
+    "explanation": "原句是假设条件，不是已知事实、让步或递进；因此“要是……就……”最合适。",
+    "relatedIds": [
+      "g4-031"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q4-006",
+    "level": 4,
+    "type": "grammar",
+    "prompt": "（　）坐哪班车，我们（　）能在中午前到。",
+    "options": [
+      "无论／都",
+      "因为／也",
+      "虽然／就",
+      "既然／却"
+    ],
+    "answer": 0,
+    "explanation": "“哪班车”表示任意选择，需用“无论……都……”表达条件变化而结果不变。",
+    "relatedIds": [
+      "g4-031"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q4-007",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "十年没见面，他（　）一眼就认出了我，真让我意外。",
+    "options": [
+      "竟然",
+      "从来",
+      "按时",
+      "互相"
+    ],
+    "answer": 0,
+    "explanation": "“真让我意外”提示出乎预期，用“竟然”。从来不能自然修饰这里单次完成事件，按时和互相不符。",
+    "relatedIds": [
+      "g4-010"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q4-008",
+    "level": 4,
+    "type": "grammar",
+    "prompt": "“我不是不想参加，而是那天要上班。”这句话的意思是：",
+    "options": [
+      "我想参加，但时间冲突。",
+      "我不喜欢这个活动。",
+      "我已经参加完了。",
+      "我不知道活动的时间。"
+    ],
+    "answer": 0,
+    "explanation": "“不是……而是……”在这里纠正“不想参加”的推测，真实障碍是那天上班。",
+    "relatedIds": [
+      "g4-028"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q4-009",
+    "level": 4,
+    "type": "reading",
+    "prompt": "小陈为什么改走大路？",
+    "options": [
+      "大路虽然远一点，但更安全。",
+      "小路被他忘记了。",
+      "大路完全不用走路。",
+      "朋友住在大路旁边。"
+    ],
+    "answer": 0,
+    "explanation": "原文明确比较了距离与安全性，最终选择依据是“大路灯亮、人多”，不是忘路或朋友位置。",
+    "relatedIds": [],
+    "sourceKind": "original",
+    "passage": "小陈下班时天已经黑了。小路能节约十分钟，可是没有路灯。大路远一点，却灯亮、人多。他想了想，决定走大路回家。"
+  },
+  {
+    "id": "q4-010",
+    "level": 4,
+    "type": "reading",
+    "prompt": "根据通知，读者应当怎么做？",
+    "options": [
+      "周六以前取回预约书。",
+      "周六下午去旧楼借书。",
+      "周日到旧馆自习。",
+      "搬馆后再归还到期书。"
+    ],
+    "answer": 0,
+    "explanation": "通知要求周六前领取预约书；旧楼周六起暂停服务，其他选项与通知不符。",
+    "relatedIds": [],
+    "sourceKind": "original",
+    "passage": "图书馆本周六开始搬家，旧楼暂停服务三天。已到馆的预约书请在周六以前领取；搬家期间到期的图书可延后三天归还。新馆周二开放。"
+  },
+  {
+    "id": "q4-011",
+    "level": 4,
+    "type": "grammar",
+    "prompt": "“跟去年相比，今年卖出的书增加了一倍。”去年一百本，今年是：",
+    "options": [
+      "两百本",
+      "一百零一本",
+      "三百本",
+      "五十本"
+    ],
+    "answer": 0,
+    "explanation": "在原来一百本的基础上增加一百本，也就是增加一倍，结果为两百本。",
+    "relatedIds": [
+      "g4-033"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q4-012",
+    "level": 4,
+    "type": "ordering",
+    "prompt": "把下面三段排成自然的办事顺序。",
+    "options": [
+      "最后，她拿着新卡顺利借到了书。",
+      "小周发现借书证丢了，先到服务台说明情况。",
+      "工作人员核对了她的证件，随后补办了一张新卡。"
+    ],
+    "answer": [
+      1,
+      2,
+      0
+    ],
+    "explanation": "先出现丢证问题和小周本人，再由工作人员补卡，“最后”对应解决后的结果，顺序为B→C→A。",
+    "relatedIds": [],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q5-001",
+    "level": 5,
+    "type": "grammar",
+    "prompt": "看到小孩突然跑向马路，司机（　）踩下刹车。",
+    "options": [
+      "连忙",
+      "曾经",
+      "渐渐",
+      "通常"
+    ],
+    "answer": 0,
+    "explanation": "突发危险要求立即反应，连忙最合适；曾经、通常不叙述此次即时反应，渐渐与突然危险不符。",
+    "relatedIds": [
+      "g5-005"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q5-002",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "桌上这些表格已经填过，你（　）再抄一份，只需签字。",
+    "options": [
+      "用不着",
+      "来不及",
+      "不得了",
+      "说不定"
+    ],
+    "answer": 0,
+    "explanation": "“只需签字”表明重抄没有必要，故选用不着；并非时间不够或程度过高。",
+    "relatedIds": [
+      "g5-012"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q5-003",
+    "level": 5,
+    "type": "grammar",
+    "prompt": "“他不但没有生气，反而笑了。”说话人原来可能预期什么？",
+    "options": [
+      "他会生气。",
+      "他一定会笑。",
+      "他没有听见。",
+      "他已经离开。"
+    ],
+    "answer": 0,
+    "explanation": "反而表示与预期相反的结果；前项否定了“生气”，因此原先可能认为他会生气。",
+    "relatedIds": [
+      "g5-028"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q5-004",
+    "level": 5,
+    "type": "grammar",
+    "prompt": "哪一句最适合用于解释改版以来的变化？",
+    "options": [
+      "自网站改版以来，访问人数持续增加。",
+      "自明天改版以来，人数增加了。",
+      "从网站来看以来，人数增加。",
+      "网站以来改版，人数增加。"
+    ],
+    "answer": 0,
+    "explanation": "“自……以来”以过去事件作起点，后面说明延续至今的变化；其他选项有未来起点或语序错误。",
+    "relatedIds": [
+      "g5-013"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q5-005",
+    "level": 5,
+    "type": "grammar",
+    "prompt": "天气冷，请把窗户关上，别让孩子继续冻（　）。",
+    "options": [
+      "下去",
+      "起来",
+      "过来",
+      "回来"
+    ],
+    "answer": 0,
+    "explanation": "继续保持受冻状态用“冻下去”；起来偏开始，过来偏恢复，回来为返回，不符合延续义。",
+    "relatedIds": [
+      "g5-021"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q5-006",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "这家店换了菜单，服务（　）没有改善，还比以前更慢。",
+    "options": [
+      "根本",
+      "亲自",
+      "刚好",
+      "通常"
+    ],
+    "answer": 0,
+    "explanation": "根本与没有搭配，加强完全未改善的否定判断。亲自要求行动者本人，刚好与后句评价不符。",
+    "relatedIds": [
+      "g5-007",
+      "g5-008"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q5-007",
+    "level": 5,
+    "type": "grammar",
+    "prompt": "（　）航班突然取消，我们（　）改坐夜班火车。",
+    "options": [
+      "万一／就",
+      "尽管／才",
+      "不但／也",
+      "自从／却"
+    ],
+    "answer": 0,
+    "explanation": "“突然取消”作为需要预案的意外情况，万一……就……最合适。其余配对不能表达该假设关系。",
+    "relatedIds": [],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q5-008",
+    "level": 5,
+    "type": "grammar",
+    "prompt": "“他读书读得废寝忘食。”得后面的部分主要说明：",
+    "options": [
+      "读书达到的状态或程度。",
+      "书的数量。",
+      "买书的地点。",
+      "动作发生的年份。"
+    ],
+    "answer": 0,
+    "explanation": "“废寝忘食”是得后状态补语，描述投入程度，既不表示宾语数量，也不表示时间地点。",
+    "relatedIds": [
+      "g5-022"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q5-009",
+    "level": 5,
+    "type": "reading",
+    "prompt": "作者为什么建议保留少量纸质地图？",
+    "options": [
+      "手机可能没电，纸质地图可作备用。",
+      "纸质地图一定比手机准确。",
+      "手机地图已经不能使用。",
+      "纸质地图完全不需要识别能力。"
+    ],
+    "answer": 0,
+    "explanation": "文章认可电子地图方便，只因电量和信号可能失效而建议备用，没有作出其他绝对判断。",
+    "relatedIds": [],
+    "sourceKind": "original",
+    "passage": "电子地图能显示实时交通，对出行很有帮助。但在山区，信号可能中断，手机也可能没电。出发前保存离线地图、带上充电设备，并保留一张主要路线的纸质地图，会更稳妥。"
+  },
+  {
+    "id": "q5-010",
+    "level": 5,
+    "type": "reading",
+    "prompt": "这段话主要强调什么？",
+    "options": [
+      "明确分工后仍需定期沟通。",
+      "每个人只需完成自己的任务。",
+      "分工越细，项目一定越成功。",
+      "开会越多，效率一定越高。"
+    ],
+    "answer": 0,
+    "explanation": "转折后的重点是“定期交流”，目的是及时发现接口问题；文章未承诺细分或多开会一定成功。",
+    "relatedIds": [],
+    "sourceKind": "original",
+    "passage": "小组项目开始时，大家把任务分得很细，以为各自完成就可以了。可合并材料时才发现，数据口径不同，章节也互相矛盾。后来大家每周用十五分钟交流进展，问题反而能尽早解决。"
+  },
+  {
+    "id": "q5-011",
+    "level": 5,
+    "type": "ordering",
+    "prompt": "给五段排序，组成完整的修书故事。",
+    "options": [
+      "他按照老师傅的建议，用薄纸修好了破口。",
+      "这本书后来回到了书架上，封面仍旧旧着，书页却能正常翻阅了。",
+      "小许在旧书摊买到一本缺页的旅行日记，想把它修好。",
+      "可他不知道该用什么材料，于是带着书去请教修书师傅。",
+      "老师傅先检查纸张，告诉他不能使用太硬、太厚的纸。"
+    ],
+    "answer": [
+      2,
+      3,
+      4,
+      0,
+      1
+    ],
+    "explanation": "先交代小许得到旧书及目标，再出现材料难题和请教，师傅提出建议后才有“按照建议”修补，最后回到书架。顺序C→D→E→A→B。",
+    "relatedIds": [],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q5-012",
+    "level": 5,
+    "type": "grammar",
+    "prompt": "“她比我早到了十分钟。”改成省略比的差量结构，应选：",
+    "options": [
+      "她早到我十分钟。",
+      "她早十分钟到我。",
+      "她十分钟早到我。",
+      "她到早我十分钟。"
+    ],
+    "answer": 0,
+    "explanation": "差量结构为A+形容词性比较谓语+比较对象+数量，“她早到我十分钟”表示比我早到十分钟。口语更常保留“比”。",
+    "relatedIds": [
+      "g5-024"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q6-001",
+    "level": 6,
+    "type": "grammar",
+    "prompt": "“有经验的人未必能避免所有错误。”与原意最接近的是：",
+    "options": [
+      "经验不保证完全不犯错。",
+      "有经验的人一定会犯错。",
+      "有经验的人从不犯错。",
+      "经验完全没有价值。"
+    ],
+    "answer": 0,
+    "explanation": "未必只否定必然关系，保留可能性，不能推出一定犯错或经验无价值的结论。",
+    "relatedIds": [
+      "g6-008"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q6-002",
+    "level": 6,
+    "type": "grammar",
+    "prompt": "除非取得书面许可，（　）可以进入档案室。",
+    "options": [
+      "才",
+      "却",
+      "反而",
+      "甚至"
+    ],
+    "answer": 0,
+    "explanation": "除非……才……说明许可是进入的必要条件；这里不表达转折或递进。",
+    "relatedIds": [
+      "g6-027"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q6-003",
+    "level": 6,
+    "type": "vocabulary",
+    "prompt": "他找了整整一下午，（　）在旧外套里找到了钥匙。",
+    "options": [
+      "总算",
+      "一向",
+      "未必",
+      "不时"
+    ],
+    "answer": 0,
+    "explanation": "长时间寻找后终于得到期望结果，符合总算。其他选项不能表达这一完成结果及过程评价。",
+    "relatedIds": [
+      "g6-009"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q6-004",
+    "level": 6,
+    "type": "grammar",
+    "prompt": "请登记准确地址，（　）快递员顺利送达。",
+    "options": [
+      "以便",
+      "不料",
+      "至于",
+      "凡是"
+    ],
+    "answer": 0,
+    "explanation": "登记地址的目的是方便投递，用以便；不料是意外，至于是话题转换，凡是是全称条件。",
+    "relatedIds": [
+      "g6-028"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q6-005",
+    "level": 6,
+    "type": "vocabulary",
+    "prompt": "她本想提前半小时到，（　）列车临时停运了。",
+    "options": [
+      "不料",
+      "总之",
+      "所",
+      "一同"
+    ],
+    "answer": 0,
+    "explanation": "后项是未料到的情况，使原计划受阻，用不料连接最恰当；其他选项不能表达意外转折。",
+    "relatedIds": [
+      "g6-011"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q6-006",
+    "level": 6,
+    "type": "grammar",
+    "prompt": "“放着现成的资料不用，偏要重新调查。”说话人主要表达：",
+    "options": [
+      "认为已有资源应当得到利用。",
+      "认为资料根本不存在。",
+      "认为所有调查都毫无价值。",
+      "要求把资料放到桌上。"
+    ],
+    "answer": 0,
+    "explanation": "放着X不Y以X已经存在可用为前提，评价其未被利用；并不是简单的物理放置指令。",
+    "relatedIds": [
+      "g6-020"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q6-007",
+    "level": 6,
+    "type": "grammar",
+    "prompt": "选择适合正式通知的一句。",
+    "options": [
+      "活动将于下周一在会议中心举行。",
+      "活动将嘛下周一在会议中心举行。",
+      "好你个活动，下周一举行。",
+      "人家活动啦下周一举行。"
+    ],
+    "answer": 0,
+    "explanation": "于引出正式时间，整句符合通知语体；嘛、好你个和人家自指等口语形式不适合此处。",
+    "relatedIds": [
+      "g6-010"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q6-008",
+    "level": 6,
+    "type": "grammar",
+    "prompt": "“凡是通过审核的申请，都进入下一轮。”能够确定的是：",
+    "options": [
+      "每份通过审核的申请都进入下一轮。",
+      "只有第一份申请进入下一轮。",
+      "未通过审核的申请都进入下一轮。",
+      "所有申请都已通过审核。"
+    ],
+    "answer": 0,
+    "explanation": "凡是……都……覆盖满足“通过审核”的每份申请，不能扩大为所有申请都已通过。",
+    "relatedIds": [
+      "g6-026"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q6-009",
+    "level": 6,
+    "type": "reading",
+    "prompt": "作者对远程办公的态度是：",
+    "options": [
+      "应按任务特点和沟通需要安排。",
+      "所有岗位都应完全远程。",
+      "只要远程就一定降低效率。",
+      "面对面沟通已经没有意义。"
+    ],
+    "answer": 0,
+    "explanation": "文章同时讨论专注任务和协作任务，并建议依据任务安排，态度是有条件的选择而非绝对肯定或否定。",
+    "relatedIds": [],
+    "sourceKind": "original",
+    "passage": "远程办公节约通勤时间，也给需要长时间独立思考的人创造了条件。但讨论复杂方案时，反复在线留言可能不如当面交流有效。与其争论哪种方式绝对更好，不如根据任务安排工作地点，并约定必要的沟通时段。"
+  },
+  {
+    "id": "q6-010",
+    "level": 6,
+    "type": "reading",
+    "prompt": "根据文章，评价项目效果应注意什么？",
+    "options": [
+      "比较相近条件下的指标，并考虑其他因素。",
+      "看到人数增加就断定完全成功。",
+      "只看宣传材料里的最高数字。",
+      "忽略原来的基础和外部环境。"
+    ],
+    "answer": 0,
+    "explanation": "文章指出数字变化可能受多因素影响，要求有可比基线和补充信息，不允许将相关性直接当作唯一因果。",
+    "relatedIds": [],
+    "sourceKind": "original",
+    "passage": "某项目实施后，参加人数明显增加，但这并不自动证明增长全部来自项目本身。同期交通改善、场地扩建也可能发挥作用。评估时既要比较相近条件下的指标，也要了解参与者的实际体验。"
+  },
+  {
+    "id": "q6-011",
+    "level": 6,
+    "type": "ordering",
+    "prompt": "排列下面四段，形成论证连贯的短文。",
+    "options": [
+      "因此，规则的目标应是让信息使用更可信，而非仅增加手续。",
+      "信息共享能够减少重复劳动，许多机构因而希望扩大共享范围。",
+      "要解决这一矛盾，就需要说明数据从哪里来、谁能访问以及错误如何修正。",
+      "然而，如果来源不清、责任不明，共享也可能传播错误，甚至损害个人权益。"
+    ],
+    "answer": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "explanation": "先提出共享的益处与愿望，再以然而提出问题，“这一矛盾”承接前两段，最后因此总结规则目标。B→D→C→A。",
+    "relatedIds": [],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q6-012",
+    "level": 6,
+    "type": "grammar",
+    "prompt": "“即使工具更先进，也不能替代人的判断。”换成六级让步格式，最合适的是：",
+    "options": [
+      "就算工具更先进，也不能替代人的判断。",
+      "除非工具更先进，都不能替代人的判断。",
+      "凡是工具更先进，却不能替代人的判断。",
+      "以便工具更先进，也不能替代人的判断。"
+    ],
+    "answer": 0,
+    "explanation": "就算……也……与即使……也……都保持假设让步关系；其他连接词表达必要条件、全称条件或目的。",
+    "relatedIds": [
+      "g6-028"
+    ],
+    "sourceKind": "original"
+  },
+  {
+    "id": "q4-013",
+    "level": 4,
+    "type": "reading",
+    "prompt": "官方阅读样题：记课堂笔记的好处是：",
+    "options": [
+      "练习汉字",
+      "加强理解",
+      "便于预习",
+      "能发现错误"
+    ],
+    "answer": 1,
+    "explanation": "原文明说“加强我们对知识内容的理解”；“便于期末复习”不能偷换为“便于预习”。",
+    "relatedIds": [],
+    "sourceKind": "official-sample",
+    "passage": "记课堂笔记有很多好处，它不仅可以加强我们对知识内容的理解，还可以帮我们快速弄清学习的重点与难点，便于期末复习。",
+    "source": {
+      "id": "hsk-2026-structure-samples",
+      "pdfPage": 25,
+      "printedPage": 24,
+      "title": "新版HSK（1-6级）考试结构与样题示例",
+      "kind": "user-provided-official-pdf"
+    }
+  },
+  {
+    "id": "q4-014",
+    "level": 4,
+    "type": "reading",
+    "prompt": "官方阅读样题：小谢将去：",
+    "options": [
+      "市场部",
+      "管理部",
+      "信息部",
+      "广告部"
+    ],
+    "answer": 0,
+    "explanation": "原文“我打算让你去市场部”直接说明将去的部门，不能依据其他部门的名称联想作答。",
+    "relatedIds": [],
+    "sourceKind": "official-sample",
+    "passage": "小谢，我了解了一下你目前的情况。考虑到你刚进我们公司，缺少这方面的经验，所以我打算让你去市场部，从基础学起，慢慢积累经验。明天上午，张经理会向你详细介绍市场部的工作内容，你有任何问题都可以问他。",
+    "source": {
+      "id": "hsk-2026-structure-samples",
+      "pdfPage": 25,
+      "printedPage": 24,
+      "title": "新版HSK（1-6级）考试结构与样题示例",
+      "kind": "user-provided-official-pdf"
+    }
+  },
+  {
+    "id": "q4-015",
+    "level": 4,
+    "type": "reading",
+    "prompt": "官方阅读样题：说话人让小谢去那个部门，是为了让他：",
+    "options": [
+      "整理文件",
+      "积累经验",
+      "招聘新人",
+      "证明自己"
+    ],
+    "answer": 1,
+    "explanation": "原文明确说“从基础学起，慢慢积累经验”，因此目的为积累经验。其余任务没有出现。",
+    "relatedIds": [],
+    "sourceKind": "official-sample",
+    "passage": "小谢，我了解了一下你目前的情况。考虑到你刚进我们公司，缺少这方面的经验，所以我打算让你去市场部，从基础学起，慢慢积累经验。明天上午，张经理会向你详细介绍市场部的工作内容，你有任何问题都可以问他。",
+    "source": {
+      "id": "hsk-2026-structure-samples",
+      "pdfPage": 25,
+      "printedPage": 24,
+      "title": "新版HSK（1-6级）考试结构与样题示例",
+      "kind": "user-provided-official-pdf"
+    }
+  },
+  {
+    "id": "q4-016",
+    "level": 4,
+    "type": "reading",
+    "prompt": "官方语句填空改为单空练习：括号处选什么？",
+    "options": [
+      "可以选择网购",
+      "而且服务也值得一提",
+      "不光有“休息区”"
+    ],
+    "answer": 1,
+    "explanation": "下文依次介绍试吃、网购和建议区等服务，故先用“而且服务也值得一提”引出服务话题。",
+    "relatedIds": [],
+    "sourceKind": "adapted-sample",
+    "passage": "我们家楼下新开了一家超市。这家超市十分重视商品质量，卖的食物既新鲜又便宜，（　）。为了让顾客更直接地感受商品，超市支持顾客在店内试吃、试用。",
+    "source": {
+      "id": "hsk-2026-structure-samples",
+      "pdfPage": 26,
+      "printedPage": 25,
+      "title": "新版HSK（1-6级）考试结构与样题示例",
+      "kind": "user-provided-official-pdf"
+    }
+  },
+  {
+    "id": "q4-017",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "官方词语填空改为完整选项练习：“冰箱里还有我上午做的葡萄汁，给你（　）一杯？”",
+    "options": [
+      "倒",
+      "打扰",
+      "退",
+      "挂"
+    ],
+    "answer": 0,
+    "explanation": "“倒一杯葡萄汁”是自然搭配。原样题标出正确词“倒”；本练习补写三个干扰项，须视为改编。",
+    "relatedIds": [],
+    "sourceKind": "adapted-sample",
+    "source": {
+      "id": "hsk-2026-structure-samples",
+      "pdfPage": 24,
+      "printedPage": 23,
+      "title": "新版HSK（1-6级）考试结构与样题示例",
+      "kind": "user-provided-official-pdf"
+    }
+  },
+  {
+    "id": "q5-013",
+    "level": 5,
+    "type": "reading",
+    "prompt": "官方综合填空（43题）：再加上占地（　）小，车主也不再为找车位而发愁。",
+    "options": [
+      "场所",
+      "面积",
+      "地区",
+      "地面"
+    ],
+    "answer": 1,
+    "explanation": "占地面积是固定搭配，表示占用空间的大小；场所、地区、地面均不能在此表示量的大小。",
+    "relatedIds": [],
+    "sourceKind": "official-sample",
+    "passage": "随着智能化程度的加深，电动自行车甚至不再需要使用钥匙，直接用手机开锁就行，再加上占地（　）小，车主也不再为找车位而发愁。",
+    "source": {
+      "id": "hsk-2026-structure-samples",
+      "pdfPage": 32,
+      "printedPage": 31,
+      "title": "新版HSK（1-6级）考试结构与样题示例",
+      "kind": "user-provided-official-pdf"
+    }
+  },
+  {
+    "id": "q5-014",
+    "level": 5,
+    "type": "reading",
+    "prompt": "官方综合填空（44题）：其次是用途（　）。",
+    "options": [
+      "实用",
+      "高档",
+      "有利",
+      "广泛"
+    ],
+    "answer": 3,
+    "explanation": "后文列出上下班、接送孩子、外出买菜等不同场景，支持“用途广泛”；实用一般修饰工具本身。",
+    "relatedIds": [],
+    "sourceKind": "official-sample",
+    "passage": "其次是用途（　）。电动自行车的使用体验好，适用于多种日常生活场景：上下班、接送孩子、外出买菜……",
+    "source": {
+      "id": "hsk-2026-structure-samples",
+      "pdfPage": 32,
+      "printedPage": 31,
+      "title": "新版HSK（1-6级）考试结构与样题示例",
+      "kind": "user-provided-official-pdf"
+    }
+  },
+  {
+    "id": "q5-015",
+    "level": 5,
+    "type": "reading",
+    "prompt": "官方综合填空（45题）：能（　）多方面需求。",
+    "options": [
+      "组合",
+      "实施",
+      "满足",
+      "达成"
+    ],
+    "answer": 2,
+    "explanation": "“满足需求”为固定搭配；达成通常与目标、协议搭配，实施与计划、措施搭配。",
+    "relatedIds": [],
+    "sourceKind": "official-sample",
+    "passage": "电动自行车也不用考取驾照，上了年纪的人也可以驾驶，能（　）多方面需求。",
+    "source": {
+      "id": "hsk-2026-structure-samples",
+      "pdfPage": 32,
+      "printedPage": 31,
+      "title": "新版HSK（1-6级）考试结构与样题示例",
+      "kind": "user-provided-official-pdf"
+    }
+  },
+  {
+    "id": "q5-016",
+    "level": 5,
+    "type": "ordering",
+    "prompt": "官方阅读五段排序（51—55题）：按故事发展排列。",
+    "options": [
+      "因为家里穷，没钱吃饭，他每天晚上煮好一锅粥，等粥凉了结成块，再用刀把粥划成四块。一天两餐，早晨吃两块，晚上再吃两块。即使生活这样艰苦，也没有阻止他求学的决心。",
+      "范仲淹小时候父亲就去世了，他与母亲相依为命。面对不幸的身世，他从不抱怨，而是选择了勤奋读书。",
+      "范仲淹向他解释说：“您赠给我好的饭菜，我实在感激，但我平时吃粥习惯了，并没有觉得苦。现在我如果吃了这些东西，就会习惯好饭好菜，那将来就吃不下粥了。”",
+      "范仲淹收下了饭菜，但是迟迟没有动筷子。过了几天，留守官的儿子再来看范仲淹时，发现自己送给他的饭菜竟然还在那里，都已经坏了。他觉得很奇怪，问道：“难道是饭菜不合口味吗？”",
+      "范仲淹苦读的事情传开以后，当地一个留守官的儿子见他生活清苦，却依然不放弃学习，十分同情他，便从家里送来好菜好饭。"
+    ],
+    "answer": [
+      1,
+      0,
+      4,
+      3,
+      2
+    ],
+    "explanation": "官方答案为B→A→E→D→C。B介绍人物身世，A承接“家里穷”与苦读，E出现送饭者，D叙述饭坏并提问，C回答该问题。",
+    "relatedIds": [],
+    "sourceKind": "official-sample",
+    "source": {
+      "id": "hsk-2026-structure-samples",
+      "pdfPage": 33,
+      "printedPage": 32,
+      "title": "新版HSK（1-6级）考试结构与样题示例",
+      "kind": "user-provided-official-pdf"
+    }
+  },
+  {
+    "id": "q5-017",
+    "level": 5,
+    "type": "reading",
+    "prompt": "官方阅读样题节选（64题）：桑国亚是如何学习茶艺的？",
+    "options": [
+      "向名师请教",
+      "参观制茶工厂",
+      "浏览茶艺视频",
+      "接触各地茶园"
+    ],
+    "answer": 3,
+    "explanation": "节选保留“走遍了中国各地茶园”，与“接触各地茶园”对应；没有说明向名师请教或观看视频。",
+    "relatedIds": [],
+    "sourceKind": "official-sample",
+    "passage": "为了进一步增进了解，桑国亚开始正式学习茶艺，他走遍了中国各地茶园。这些经历不仅让他收获了与茶相关的知识，还认识了很多热情好客的中国朋友。如今，对茶的热爱让桑国亚开始向更多的人分享中国茶文化。他回国后在学校里教茶文化课。",
+    "source": {
+      "id": "hsk-2026-structure-samples",
+      "pdfPage": 34,
+      "printedPage": 33,
+      "title": "新版HSK（1-6级）考试结构与样题示例",
+      "kind": "user-provided-official-pdf"
+    }
+  },
+  {
+    "id": "q5-018",
+    "level": 5,
+    "type": "reading",
+    "prompt": "官方阅读样题节选（65题）：桑国亚为了分享中国茶文化做了什么？",
+    "options": [
+      "举办茶文化节",
+      "组织茶艺表演",
+      "研制茶叶新品种",
+      "担任茶文化课程老师"
+    ],
+    "answer": 3,
+    "explanation": "“回国后在学校里教茶文化课”对应担任课程老师；其他推广形式未在所给文本中出现。",
+    "relatedIds": [],
+    "sourceKind": "official-sample",
+    "passage": "为了进一步增进了解，桑国亚开始正式学习茶艺，他走遍了中国各地茶园。这些经历不仅让他收获了与茶相关的知识，还认识了很多热情好客的中国朋友。如今，对茶的热爱让桑国亚开始向更多的人分享中国茶文化。他回国后在学校里教茶文化课。",
+    "source": {
+      "id": "hsk-2026-structure-samples",
+      "pdfPage": 34,
+      "printedPage": 33,
+      "title": "新版HSK（1-6级）考试结构与样题示例",
+      "kind": "user-provided-official-pdf"
+    }
+  },
+  {
+    "id": "q6-013",
+    "level": 6,
+    "type": "reading",
+    "prompt": "官方综合填空（41题）：选择最合适的词。",
+    "options": [
+      "使劲",
+      "好学",
+      "优先",
+      "发光"
+    ],
+    "answer": 1,
+    "explanation": "“生活中的方方面面都是他观察学习的目标”说明喜爱学习，“非常好学”在句法与语义上均恰当。",
+    "relatedIds": [],
+    "sourceKind": "official-sample",
+    "passage": "梅兰芳是著名的京剧表演艺术家，他非常（　），生活中的方方面面都是他观察学习的目标。",
+    "source": {
+      "id": "hsk-2026-structure-samples",
+      "pdfPage": 41,
+      "printedPage": 40,
+      "title": "新版HSK（1-6级）考试结构与样题示例",
+      "kind": "user-provided-official-pdf"
+    }
+  },
+  {
+    "id": "q6-014",
+    "level": 6,
+    "type": "reading",
+    "prompt": "官方综合填空（43题）：梅兰芳从自家院中的牵牛花身上受到了很多（　）。",
+    "options": [
+      "困扰",
+      "欺骗",
+      "信赖",
+      "启发"
+    ],
+    "answer": 3,
+    "explanation": "后文说明观察花色帮助他搭配舞台服饰，属于得到启发；其他词不符合积极借鉴关系。",
+    "relatedIds": [],
+    "sourceKind": "official-sample",
+    "passage": "关于这些表演服饰颜色的搭配，梅兰芳从自家院中的牵牛花身上受到了很多（　）：哪几种颜色搭配起来鲜艳夺目，哪几种颜色搭配起来素雅大方，哪几种颜色不能搭配，这些都是他在观察五颜六色的牵牛花时感悟到的。",
+    "source": {
+      "id": "hsk-2026-structure-samples",
+      "pdfPage": 41,
+      "printedPage": 40,
+      "title": "新版HSK（1-6级）考试结构与样题示例",
+      "kind": "user-provided-official-pdf"
+    }
+  },
+  {
+    "id": "q6-015",
+    "level": 6,
+    "type": "reading",
+    "prompt": "官方语句填空改为单空练习（51题）：选出恰当的句子。",
+    "options": [
+      "停着一艘印着“蓝色循环”标志的渔船",
+      "她便每天都来海边捡塑料瓶",
+      "守护着数百平方公里的海滩",
+      "“蓝色循环”正在从浙江走向全国",
+      "而回收利用后的收益",
+      "也算是挣点儿钱补贴家用"
+    ],
+    "answer": 1,
+    "explanation": "“自从加入”要求说明胡松素此后的行为；后句“见证了她的行动”回指每天来捡塑料瓶。",
+    "relatedIds": [],
+    "sourceKind": "adapted-sample",
+    "passage": "胡松素家住浙江省黄礁岛。自从加入“蓝色循环”海洋塑料废弃物治理项目，（　）。大海每天的潮涨潮落，见证了她的行动。",
+    "source": {
+      "id": "hsk-2026-structure-samples",
+      "pdfPage": 42,
+      "printedPage": 41,
+      "title": "新版HSK（1-6级）考试结构与样题示例",
+      "kind": "user-provided-official-pdf"
+    }
+  },
+  {
+    "id": "q6-016",
+    "level": 6,
+    "type": "reading",
+    "prompt": "官方阅读样题节选（62题）：福建省的无陪护病房护理员：",
+    "options": [
+      "工作福利好",
+      "接受多方监管",
+      "必须持证上岗",
+      "每年定期考核"
+    ],
+    "answer": 1,
+    "explanation": "节选明确说接受患者、医院和公司的多重监管；经过培训不等同于文中说明“必须持证”。",
+    "relatedIds": [],
+    "sourceKind": "official-sample",
+    "passage": "无陪护并不是无人陪护，而是由医院安排经过专业培训的护理员进行陪护，实现无家属陪护或陪而不护。为了保证服务质量，护理员上岗前，须经过专业培训，上岗后，他们的工作质量还需要接受患者、医院和公司的多重监管。",
+    "source": {
+      "id": "hsk-2026-structure-samples",
+      "pdfPage": 43,
+      "printedPage": 42,
+      "title": "新版HSK（1-6级）考试结构与样题示例",
+      "kind": "user-provided-official-pdf"
+    }
+  },
+  {
+    "id": "q6-017",
+    "level": 6,
+    "type": "reading",
+    "prompt": "官方阅读样题改编：对“无陪护”的理解正确的是：",
+    "options": [
+      "无人照顾患者。",
+      "全部依靠家属照顾。",
+      "由医院安排专业护理员提供陪护。",
+      "不允许医护人员进入病房。"
+    ],
+    "answer": 2,
+    "explanation": "原文直接排除“无人陪护”，并说明医院安排专业培训护理员，因此不能按词面误解。此题干与选项为本站改编。",
+    "relatedIds": [],
+    "sourceKind": "adapted-sample",
+    "passage": "无陪护并不是无人陪护，而是由医院安排经过专业培训的护理员进行陪护，实现无家属陪护或陪而不护。为了保证服务质量，护理员上岗前，须经过专业培训，上岗后，他们的工作质量还需要接受患者、医院和公司的多重监管。",
+    "source": {
+      "id": "hsk-2026-structure-samples",
+      "pdfPage": 43,
+      "printedPage": 42,
+      "title": "新版HSK（1-6级）考试结构与样题示例",
+      "kind": "user-provided-official-pdf"
+    }
+  },
+  {
+    "id": "practice-g4-001",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我不敢游泳。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：我不敢游泳。\n表达害怕时说“不敢+动词”；“游不了”表达条件或能力限制。",
+    "relatedIds": [
+      "g4-001"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-001"
+    }
+  },
+  {
+    "id": "practice-g4-002",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n任何学生可以参加。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：任何学生都可以参加。\n“任何”表示无例外范围时，常与“都”呼应。",
+    "relatedIds": [
+      "g4-002"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-002"
+    }
+  },
+  {
+    "id": "practice-g4-003",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我去了一趟北京。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：我去了一趟北京。\n“顿”计算饭或斥责等，“趟”计算出行。",
+    "relatedIds": [
+      "g4-003"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-003"
+    }
+  },
+  {
+    "id": "practice-g4-004",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n这件衣服稍微非常贵。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：这件衣服稍微有点儿贵。\n“稍微”与“非常”程度矛盾，可搭配“有点儿”。",
+    "relatedIds": [
+      "g4-004"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-004"
+    }
+  },
+  {
+    "id": "practice-g4-005",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n至少有五个人，也可能更多。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：至少有五个人，也可能更多。\n“至少五个”不允许实际数量低于五。",
+    "relatedIds": [
+      "g4-005"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-005"
+    }
+  },
+  {
+    "id": "practice-g4-006",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我从来没去北京了。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：我从来没去过北京。\n未曾有某种经历用“没+动词+过”，不能加表示新情况的“了”。",
+    "relatedIds": [
+      "g4-006"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-006"
+    }
+  },
+  {
+    "id": "practice-g4-007",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我周一往往去银行。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：我周一往往去银行。\n“往往”表达多次事件的规律，不用于单次未来计划。",
+    "relatedIds": [
+      "g4-007"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-007"
+    }
+  },
+  {
+    "id": "practice-g4-008",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我互相帮助他。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：我和他互相帮助。\n互相要求两个以上的参与者，主语必须能表达双方。",
+    "relatedIds": [
+      "g4-008"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-008"
+    }
+  },
+  {
+    "id": "practice-g4-009",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n他却没有生气。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：他却没有生气。\n“却”一般放在主语后、谓语前。",
+    "relatedIds": [
+      "g4-009"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-009"
+    }
+  },
+  {
+    "id": "practice-g4-010",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我并喜欢这个办法。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：我并不喜欢这个办法。\n“并”作加强语气的副词，通常与不、没等否定形式搭配。",
+    "relatedIds": [
+      "g4-010"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-010"
+    }
+  },
+  {
+    "id": "practice-g4-011",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n由于下雨了，我们没去。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：由于下雨了，我们没去。\n“随着”表达同步发展；单纯说明原因用“由于”。",
+    "relatedIds": [
+      "g4-011"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-011"
+    }
+  },
+  {
+    "id": "practice-g4-012",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n作为我来说，这很难。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：对于我来说，这很难。\n“作为”后是身份；“对于……来说”表示评价角度。",
+    "relatedIds": [
+      "g4-012"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-012"
+    }
+  },
+  {
+    "id": "practice-g4-013",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n由于下雨，我们取消了活动。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：由于下雨，我们取消了活动。\n原因和结果标记不必堆叠，避免“因此所以”。",
+    "relatedIds": [
+      "g4-013"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-013"
+    }
+  },
+  {
+    "id": "practice-g4-014",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n他是一位工作者的人。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：他是一位工作者。\n“者”已经把词语名词化，不再叠加“的人”。",
+    "relatedIds": [
+      "g4-014"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-014"
+    }
+  },
+  {
+    "id": "practice-g4-015",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我买了一大杯水。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：我买了一大杯水。\n表达一杯水且杯量大，形容词放在量词“杯”前。",
+    "relatedIds": [
+      "g4-015"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-015"
+    }
+  },
+  {
+    "id": "practice-g4-016",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我来及做饭。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：我来得及做饭。\n“来得及”是完整格式，不能省略“得”。",
+    "relatedIds": [
+      "g4-016"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-016"
+    }
+  },
+  {
+    "id": "practice-g4-017",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我不怎么喜欢。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：我不怎么喜欢。\n“不怎么”本身降低程度，不与“非常”叠用。",
+    "relatedIds": [
+      "g4-017"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-017"
+    }
+  },
+  {
+    "id": "practice-g4-018",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n一天比一个月冷。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：一天比一天冷。\n该格式中的两端需用同一量词或同类单位逐次比较。",
+    "relatedIds": [
+      "g4-018"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-018"
+    }
+  },
+  {
+    "id": "practice-g4-019",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n从昨天以后我再也没见过他。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：从昨天以后我再也没见过他。\n报告过去到现在未发生的经历用“没见过”。",
+    "relatedIds": [
+      "g4-019"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-019"
+    }
+  },
+  {
+    "id": "practice-g4-020",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n为了休息而所以请假。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：为了休息而请假。\n“为了…而…”表达目的，不再添加“所以”。",
+    "relatedIds": [
+      "g4-020"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-020"
+    }
+  },
+  {
+    "id": "practice-g4-021",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n远就远点儿吧。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：远就远点儿吧。\n让步接受格式常以“吧”收束；转折需另起完整分句。",
+    "relatedIds": [
+      "g4-021"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-021"
+    }
+  },
+  {
+    "id": "practice-g4-022",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n你忙你的了吧我。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：你忙你的吧，我自己去。\n“你X你的吧”是整体格式，后续行动应另起分句。",
+    "relatedIds": [
+      "g4-022"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-022"
+    }
+  },
+  {
+    "id": "practice-g4-023",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我今天去不了。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：我今天去不了。\n可能补语直接接在动词后；不能在动词与补语中插完成体“了”。",
+    "relatedIds": [
+      "g4-023"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-023"
+    }
+  },
+  {
+    "id": "practice-g4-024",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n难道他不来。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：难道他不来吗？\n使用完整的反问语气时配合问号，常用“吗”收尾。",
+    "relatedIds": [
+      "g4-024"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-024"
+    }
+  },
+  {
+    "id": "practice-g4-025",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我把这本书看完了。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：我把这本书看完了。\n把后先放受事宾语，动词后说明结果等。",
+    "relatedIds": [
+      "g4-025"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-025"
+    }
+  },
+  {
+    "id": "practice-g4-026",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我的包让丢了。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：我的包让人拿走了。\n“叫/让”被动句通常要有施事宾语；未知施事可说“让人…”。",
+    "relatedIds": [
+      "g4-026"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-026"
+    }
+  },
+  {
+    "id": "practice-g4-027",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我不如他高。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：我不如他高。\n“不如”已经表示比较，通常不再加“更”。",
+    "relatedIds": [
+      "g4-027"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-027"
+    }
+  },
+  {
+    "id": "practice-g4-028",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n他既很忙，但是很快乐。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：他既很忙，又很快乐。\n“既”引出并列项目，与又、也等呼应。",
+    "relatedIds": [
+      "g4-028"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-028"
+    }
+  },
+  {
+    "id": "practice-g4-029",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n不仅我参加，他也参加。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：不仅我参加，他也参加。\n两个分句主语不同时，不仅通常放在第一主语前。",
+    "relatedIds": [
+      "g4-029"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-029"
+    }
+  },
+  {
+    "id": "practice-g4-030",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n尽管明天下雨，我就不去。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：要是明天下雨，我就不去。\n预测条件用要是；尽管一般承认已经成立的事实。",
+    "relatedIds": [
+      "g4-030"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-030"
+    }
+  },
+  {
+    "id": "practice-g4-031",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n无论下不下雨，都去。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：无论下不下雨，都去。\n无论后需表达任意选择，可用正反问式“下不下雨”。",
+    "relatedIds": [
+      "g4-031"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-031"
+    }
+  },
+  {
+    "id": "practice-g4-032",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n既然明天可能下雨，就取消吧。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：要是明天下雨，就取消吧。\n仅是假设可能时用要是；既然把前项当作已知或已接受的依据。",
+    "relatedIds": [
+      "g4-032"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-032"
+    }
+  },
+  {
+    "id": "practice-g4-033",
+    "level": 4,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n大约三十个人。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：大约三十个人。\n大约与左右意思重复，通常只保留一种概数标记。",
+    "relatedIds": [
+      "g4-033"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g4-033"
+    }
+  },
+  {
+    "id": "practice-g5-001",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n这个故事很有读头。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：这个故事很有看头。\n带“头”的词语常已固定，不能任意给所有动词添加。",
+    "relatedIds": [
+      "g5-001"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-001"
+    }
+  },
+  {
+    "id": "practice-g5-002",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我们很了解彼此。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：我们很了解彼此。\n彼此表示双方，不能只用单数主语再机械叠加他。",
+    "relatedIds": [
+      "g5-002"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-002"
+    }
+  },
+  {
+    "id": "practice-g5-003",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n一颗花开了。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：一朵花开了。\n花通常用朵；颗用于小而圆的物体，如颗粒、星星。",
+    "relatedIds": [
+      "g5-003"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-003"
+    }
+  },
+  {
+    "id": "practice-g5-004",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n这个解释相当好。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：这个解释相当好。\n过于通常表达超过合适限度，单纯称赞不用过于好。",
+    "relatedIds": [
+      "g5-004"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-004"
+    }
+  },
+  {
+    "id": "practice-g5-005",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我曾经明天去过。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：我曾经去过那里。\n曾经表示过去经历，不与明天这一未来时间搭配。",
+    "relatedIds": [
+      "g5-005"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-005"
+    }
+  },
+  {
+    "id": "practice-g5-006",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n他亲自去接人。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：他亲自去接人。\n亲自强调本人做后面的动作；若让秘书去，本人亲自做的是安排而非接人。",
+    "relatedIds": [
+      "g5-006"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-006"
+    }
+  },
+  {
+    "id": "practice-g5-007",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n似乎一定是他。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：似乎是他。\n似乎表示不确定，与一定的确定程度冲突。",
+    "relatedIds": [
+      "g5-007"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-007"
+    }
+  },
+  {
+    "id": "practice-g5-008",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我根本不喜欢这本书。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：我根本不喜欢这本书。\n根本作语气副词通常在否定句中加强否定。",
+    "relatedIds": [
+      "g5-008"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-008"
+    }
+  },
+  {
+    "id": "practice-g5-009",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n沿着北京出发。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：从北京出发。\n沿着引出延伸的路线；出发点用从或自。",
+    "relatedIds": [
+      "g5-009"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-009"
+    }
+  },
+  {
+    "id": "practice-g5-010",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n他说话像老师似的。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：他说话像老师似的。\n比拟格式通常是“像+对象+似的”，似的在比较对象后。",
+    "relatedIds": [
+      "g5-010"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-010"
+    }
+  },
+  {
+    "id": "practice-g5-011",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n他走来了走去。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：他走来走去。\nA来A去中一般不在中间插入完成体“了”。",
+    "relatedIds": [
+      "g5-011"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-011"
+    }
+  },
+  {
+    "id": "practice-g5-012",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我没钱，买不起。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：我没钱，买不起。\n没有经济能力用买不起；用不着表示无需购买。",
+    "relatedIds": [
+      "g5-012"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-012"
+    }
+  },
+  {
+    "id": "practice-g5-013",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n从明天以来，我很忙。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：从明天开始，我会很忙。\n以来的起点应是过去的时间；未来起点用开始、起。",
+    "relatedIds": [
+      "g5-013"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-013"
+    }
+  },
+  {
+    "id": "practice-g5-014",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n一个小组由五个人组成。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：一个小组由五个人组成。\n由……组成的主语是整体，组成成员放在由后。",
+    "relatedIds": [
+      "g5-014"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-014"
+    }
+  },
+  {
+    "id": "practice-g5-015",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我看也看不，走也走不。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：我看也看不得，走也走不得。\n固定格式使用“动词+不得”，不能只保留“不”。",
+    "relatedIds": [
+      "g5-015"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-015"
+    }
+  },
+  {
+    "id": "practice-g5-016",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n闲着也是闲着。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：闲着也是闲着。\n强调持续状态时前后保持“X着”的平行结构。",
+    "relatedIds": [
+      "g5-016"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-016"
+    }
+  },
+  {
+    "id": "practice-g5-017",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我笑什么很开心。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：笑什么笑，快做事。\nX什么X是带反驳语气的重复格式，不是一般原因陈述。",
+    "relatedIds": [
+      "g5-017"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-017"
+    }
+  },
+  {
+    "id": "practice-g5-018",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n不买白不买。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：不买白不买。\n表示“不利用机会可惜”的格式前后都要有不。",
+    "relatedIds": [
+      "g5-018"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-018"
+    }
+  },
+  {
+    "id": "practice-g5-019",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n他解释认真地昨天在教室。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：他昨天在教室里认真地解释了。\n状语一般在谓语前，时间与处所常在方式状语前。",
+    "relatedIds": [
+      "g5-019"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-019"
+    }
+  },
+  {
+    "id": "practice-g5-020",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n他高兴得不得了。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：他高兴得不得了。\n程度补语前使用得；的通常连接定语与名词。",
+    "relatedIds": [
+      "g5-020"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-020"
+    }
+  },
+  {
+    "id": "practice-g5-021",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n请继续坚持起来。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：请继续坚持下去。\n继续强调延续，用下去；起来通常引出开始或感受。",
+    "relatedIds": [
+      "g5-021"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-021"
+    }
+  },
+  {
+    "id": "practice-g5-022",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n他唱歌唱得很好听。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：他唱歌唱得很好听。\n动词带宾语“歌”时，可重复动词再接得补语。",
+    "relatedIds": [
+      "g5-022"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-022"
+    }
+  },
+  {
+    "id": "practice-g5-023",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n墙上有着写一个通知。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：墙上写有一个通知。\n说明表面附着内容可用“写有”；不要混合“有着”和“写”。",
+    "relatedIds": [
+      "g5-023"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-023"
+    }
+  },
+  {
+    "id": "practice-g5-024",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n哥哥高我三厘米。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：哥哥高我三厘米。\n差量在形容词和比较对象后；也可说“比我高三厘米”。",
+    "relatedIds": [
+      "g5-024"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-024"
+    }
+  },
+  {
+    "id": "practice-g5-025",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n他或是去北京，就是去上海。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：他或是去北京，或是去上海。\n成对格式应保持一致，避免混搭或是与就是。",
+    "relatedIds": [
+      "g5-025"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-025"
+    }
+  },
+  {
+    "id": "practice-g5-026",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n假如你成功了，那就太好了。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：假如你成功了，那就太好了。\n万一通常用于需预防或补救的意外情形，一般愿望用假如更自然。",
+    "relatedIds": [
+      "g5-026"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-026"
+    }
+  },
+  {
+    "id": "practice-g5-027",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n他生病了，可见没来。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：他生病了，因而没来。\n直接叙述结果用因而；可见后通常是推断结论。",
+    "relatedIds": [
+      "g5-027"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-027"
+    }
+  },
+  {
+    "id": "practice-g5-028",
+    "level": 5,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n他再忙也会帮助我。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：他再忙也会帮助我。\n再……也的核心呼应是再与也，不再堆叠都。",
+    "relatedIds": [
+      "g5-028"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g5-028"
+    }
+  },
+  {
+    "id": "practice-g6-001",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n他已经是准毕业了学生。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：他已经是准毕业生了。\n准与后面的身份名词结合构词，不能把体标记插进词内。",
+    "relatedIds": [
+      "g6-001"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-001"
+    }
+  },
+  {
+    "id": "practice-g6-002",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n这个办法很科学。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：这个办法很科学。\n科学性是名词；很后直接接形容词科学。",
+    "relatedIds": [
+      "g6-002"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-002"
+    }
+  },
+  {
+    "id": "practice-g6-003",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n正式申请：人家希望得到批准。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：正式申请：本人希望得到批准。\n人家自指有亲近、撒娇等口语色彩，不适合正式申请。",
+    "relatedIds": [
+      "g6-003"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-003"
+    }
+  },
+  {
+    "id": "practice-g6-004",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n一串钥匙放在桌上。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：一串钥匙放在桌上。\n番计算过程、言语等，串用于相连或成串的物体。",
+    "relatedIds": [
+      "g6-004"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-004"
+    }
+  },
+  {
+    "id": "practice-g6-005",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n所有人都来了，大都没有人缺席。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：所有人都来了，没有人缺席。\n大都表示多数，不能与没有人这一全称结论机械叠加。",
+    "relatedIds": [
+      "g6-005"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-005"
+    }
+  },
+  {
+    "id": "practice-g6-006",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我昨天一时大意，迟到了。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：我昨天一时大意，迟到了。\n一向描述长期习惯，不能只修饰昨天一次事件。",
+    "relatedIds": [
+      "g6-006"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-006"
+    }
+  },
+  {
+    "id": "practice-g6-007",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我不禁去超市买米。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：我特地去超市买米。\n不禁通常用于自然情绪或反应，不用于普通计划性购物。",
+    "relatedIds": [
+      "g6-007"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-007"
+    }
+  },
+  {
+    "id": "practice-g6-008",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n未必会成功。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：未必会成功。\n未必已经降低确定程度，叠加一定和多重否定容易造成误读。",
+    "relatedIds": [
+      "g6-008"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-008"
+    }
+  },
+  {
+    "id": "practice-g6-009",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n明明他也许不知道。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：他明明知道。\n明明强调说话人认为事实清楚，不与也许的不确定判断直接叠加。",
+    "relatedIds": [
+      "g6-009"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-009"
+    }
+  },
+  {
+    "id": "practice-g6-010",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n至于这个建议，我很同意。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：至于这个建议，我很同意。\n至于引出需要讨论的对象，后面还需完整评论。",
+    "relatedIds": [
+      "g6-010"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-010"
+    }
+  },
+  {
+    "id": "practice-g6-011",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我所来了。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：这是我所了解的情况。\n所通常要求及物动词形成修饰语或名词性成分，不能直接套在来前。",
+    "relatedIds": [
+      "g6-011"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-011"
+    }
+  },
+  {
+    "id": "practice-g6-012",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n他左思右想以后做了决定。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：他左思右想以后做了决定。\n常见四字格有固定搭配，勿随意交换内部用字。",
+    "relatedIds": [
+      "g6-012"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-012"
+    }
+  },
+  {
+    "id": "practice-g6-013",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n好不容易表示完全不容易成功，所以没成功。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：好不容易才成功。\n此固定短语强调费力后通常已经达成，不字不否定结果。",
+    "relatedIds": [
+      "g6-013"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-013"
+    }
+  },
+  {
+    "id": "practice-g6-014",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n他东问一句西问一句。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：他东问一句西问一句。\n格式围绕同类动作或对象展开，不能把任意代词插入固定位置。",
+    "relatedIds": [
+      "g6-014"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-014"
+    }
+  },
+  {
+    "id": "practice-g6-015",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n从今天为止。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：到今天为止。\n为止标记终点，与到搭配；从标记起点。",
+    "relatedIds": [
+      "g6-015"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-015"
+    }
+  },
+  {
+    "id": "practice-g6-016",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n责任落到他头上来了。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：责任落到他头上来了。\n完整格式是“动作+到+某人+头上来”，注意语序。",
+    "relatedIds": [
+      "g6-016"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-016"
+    }
+  },
+  {
+    "id": "practice-g6-017",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n尊敬的经理，好你个领导。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：尊敬的经理，您好。\n好你个不是正式尊称，可能被理解为责备或冒犯。",
+    "relatedIds": [
+      "g6-017"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-017"
+    }
+  },
+  {
+    "id": "practice-g6-018",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n早不下雨晚不下雨，偏偏这时下。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：早不下雨晚不下雨，偏偏这时下。\n该格式重复同一动作以突出时机，通常后接抱怨焦点。",
+    "relatedIds": [
+      "g6-018"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-018"
+    }
+  },
+  {
+    "id": "practice-g6-019",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n看把他高兴的。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：看把他高兴得！\n此处用连接状态补语的得，不是定语助词的。",
+    "relatedIds": [
+      "g6-019"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-019"
+    }
+  },
+  {
+    "id": "practice-g6-020",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n放着现成的资料不用。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：放着现成的资料不用。\n该格式预设X确实存在并可利用，不能同时否定其存在。",
+    "relatedIds": [
+      "g6-020"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-020"
+    }
+  },
+  {
+    "id": "practice-g6-021",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n明天迟到了就迟到了，没关系。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：今天迟到了就迟到了，先把情况解释清楚。\n该格式典型地接受已成事实；不应提前合理化可避免的问题。",
+    "relatedIds": [
+      "g6-021"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-021"
+    }
+  },
+  {
+    "id": "practice-g6-022",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n工作归工作，朋友归朋友。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：工作归工作，朋友归朋友。\nX归X，Y归Y通常重复同一词语，表示分别对待。",
+    "relatedIds": [
+      "g6-022"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-022"
+    }
+  },
+  {
+    "id": "practice-g6-023",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n我高兴透了考试。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：我对考试结果满意极了。\n透的搭配受习惯限制，程度表达应选择自然语块；宾语不能随意接在透了后。",
+    "relatedIds": [
+      "g6-023"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-023"
+    }
+  },
+  {
+    "id": "practice-g6-024",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n大风把树枝吹断了。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：大风把树枝吹断了。\n把字句需交代对象受到的具体影响，补出结果断了。",
+    "relatedIds": [
+      "g6-024"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-024"
+    }
+  },
+  {
+    "id": "practice-g6-025",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n要么去，要不然要么不去。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：要么去，要么不去。\n对称选择用两次要么，不混入否则义的要不然。",
+    "relatedIds": [
+      "g6-025"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-025"
+    }
+  },
+  {
+    "id": "practice-g6-026",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n凡是昨天来过的人，都要登记。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：凡是昨天来过的人，都要登记。\n凡是通常引出一类符合条件的对象，避免不完整的单人事件结构。",
+    "relatedIds": [
+      "g6-026"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-026"
+    }
+  },
+  {
+    "id": "practice-g6-027",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n除非有票，就可以进。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 1,
+    "explanation": "正确表达：除非有票，才可以进。\n除非强调必要条件，典型呼应词是才；充分条件用只要…就…。",
+    "relatedIds": [
+      "g6-027"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-027"
+    }
+  },
+  {
+    "id": "practice-g6-028",
+    "level": 6,
+    "type": "grammar_judgment",
+    "prompt": "判断下面的表达是否正确：\n他提前出发，以便按时参加会议。",
+    "options": [
+      "表达正确",
+      "表达有语法或用词问题"
+    ],
+    "answer": 0,
+    "explanation": "正确表达：他提前出发，以便按时参加会议。\n以便表达预期目的，不能用于连接已发生的不利结果。",
+    "relatedIds": [
+      "g6-028"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "syllabus-grammar-check-v1",
+    "source": {
+      "kind": "authored-error-pair",
+      "grammarId": "g6-028"
+    }
+  },
+  {
+    "id": "practice-v-0694-en",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto persist in doing something or stand by a position despite difficulties",
+    "options": [
+      "维护",
+      "协调",
+      "坚持",
+      "解决"
+    ],
+    "answer": 2,
+    "explanation": "答案是“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。\n“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。\n“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+    "relatedIds": [
+      "v-0694"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 3
+    }
+  },
+  {
+    "id": "practice-v-0694-en-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“坚持”最准确的英文释义：",
+    "options": [
+      "to safeguard rights, relationships, or order; to maintain equipment or a system",
+      "to coordinate people, departments, or activities; harmonious or well matched",
+      "to persist in doing something or stand by a position despite difficulties",
+      "to solve a problem or resolve a difficulty or disagreement"
+    ],
+    "answer": 2,
+    "explanation": "“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。\n其他释义对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。\n其他释义对应“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n其他释义对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+    "relatedIds": [
+      "v-0694"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 3
+    }
+  },
+  {
+    "id": "practice-v-0694-th",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nทำสิ่งใดต่อเนื่องแม้มีอุปสรรค หรือยืนหยัดในความคิดเห็นของตน",
+    "options": [
+      "维护",
+      "协调",
+      "坚持",
+      "解决"
+    ],
+    "answer": 2,
+    "explanation": "答案是“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。\n“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。\n“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+    "relatedIds": [
+      "v-0694"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 3
+    }
+  },
+  {
+    "id": "practice-v-0694-th-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“坚持”最准确的泰语释义：",
+    "options": [
+      "ปกป้องสิทธิ ความสัมพันธ์ หรือระเบียบ และหมายถึงการบำรุงรักษาอุปกรณ์หรือระบบให้ใช้งานได้ตามปกติ",
+      "ประสานให้คน หน่วยงาน หรือกิจกรรมทำงานร่วมกัน หรือมีความสอดคล้องกลมกลืน",
+      "ทำสิ่งใดต่อเนื่องแม้มีอุปสรรค หรือยืนหยัดในความคิดเห็นของตน",
+      "แก้ปัญหาหรือข้อขัดแย้งให้ได้ผลที่เหมาะสม"
+    ],
+    "answer": 2,
+    "explanation": "“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。\n其他释义对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。\n其他释义对应“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n其他释义对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+    "relatedIds": [
+      "v-0694"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 3
+    }
+  },
+  {
+    "id": "practice-v-0708-en",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto solve a problem or resolve a difficulty or disagreement",
+    "options": [
+      "解决",
+      "促进",
+      "措施",
+      "分析"
+    ],
+    "answer": 0,
+    "explanation": "答案是“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "relatedIds": [
+      "v-0708"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 3
+    }
+  },
+  {
+    "id": "practice-v-0708-en-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“解决”最准确的英文释义：",
+    "options": [
+      "to solve a problem or resolve a difficulty or disagreement",
+      "to promote, facilitate, or encourage development or improvement",
+      "a specific measure or action taken to solve a problem or achieve a goal",
+      "to analyze something by examining its parts, causes, or relationships"
+    ],
+    "answer": 0,
+    "explanation": "“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n其他释义对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "relatedIds": [
+      "v-0708"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 3
+    }
+  },
+  {
+    "id": "practice-v-0708-th",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nแก้ปัญหาหรือข้อขัดแย้งให้ได้ผลที่เหมาะสม",
+    "options": [
+      "解决",
+      "促进",
+      "措施",
+      "分析"
+    ],
+    "answer": 0,
+    "explanation": "答案是“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "relatedIds": [
+      "v-0708"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 3
+    }
+  },
+  {
+    "id": "practice-v-0708-th-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“解决”最准确的泰语释义：",
+    "options": [
+      "แก้ปัญหาหรือข้อขัดแย้งให้ได้ผลที่เหมาะสม",
+      "ส่งเสริมหรือช่วยผลักดันให้เกิดการพัฒนาหรือการปรับปรุง",
+      "มาตรการหรือวิธีปฏิบัติที่ใช้แก้ปัญหาหรือทำให้บรรลุเป้าหมาย",
+      "วิเคราะห์ส่วนประกอบ สาเหตุ หรือความสัมพันธ์ของสิ่งหนึ่งเพื่อให้เข้าใจภาพรวม"
+    ],
+    "answer": 0,
+    "explanation": "“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n其他释义对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "relatedIds": [
+      "v-0708"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 3
+    }
+  },
+  {
+    "id": "practice-v-0854-en",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto raise or improve a level, standard, quantity, or quality",
+    "options": [
+      "执行",
+      "逐渐",
+      "提高",
+      "维护"
+    ],
+    "answer": 2,
+    "explanation": "答案是“提高”：使程度、水平、数量或质量比原来更高。\n“执行”：按照计划、命令、规定或决定去实际行动。\n“逐渐”：表示情况随着时间一点一点地发生变化。\n“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+    "relatedIds": [
+      "v-0854"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 3
+    }
+  },
+  {
+    "id": "practice-v-0854-en-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“提高”最准确的英文释义：",
+    "options": [
+      "to carry out or implement a plan, order, regulation, or decision",
+      "gradually; little by little over time",
+      "to raise or improve a level, standard, quantity, or quality",
+      "to safeguard rights, relationships, or order; to maintain equipment or a system"
+    ],
+    "answer": 2,
+    "explanation": "“提高”：使程度、水平、数量或质量比原来更高。\n其他释义对应“执行”：按照计划、命令、规定或决定去实际行动。\n其他释义对应“逐渐”：表示情况随着时间一点一点地发生变化。\n其他释义对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+    "relatedIds": [
+      "v-0854"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 3
+    }
+  },
+  {
+    "id": "practice-v-0854-th",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nยกระดับหรือเพิ่มระดับ มาตรฐาน จำนวน หรือคุณภาพให้สูงขึ้น",
+    "options": [
+      "执行",
+      "逐渐",
+      "提高",
+      "维护"
+    ],
+    "answer": 2,
+    "explanation": "答案是“提高”：使程度、水平、数量或质量比原来更高。\n“执行”：按照计划、命令、规定或决定去实际行动。\n“逐渐”：表示情况随着时间一点一点地发生变化。\n“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+    "relatedIds": [
+      "v-0854"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 3
+    }
+  },
+  {
+    "id": "practice-v-0854-th-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“提高”最准确的泰语释义：",
+    "options": [
+      "ดำเนินการตามแผน คำสั่ง ข้อกำหนด หรือมติที่ได้กำหนดไว้",
+      "ค่อย ๆ เปลี่ยนแปลงไปทีละน้อยตามเวลา",
+      "ยกระดับหรือเพิ่มระดับ มาตรฐาน จำนวน หรือคุณภาพให้สูงขึ้น",
+      "ปกป้องสิทธิ ความสัมพันธ์ หรือระเบียบ และหมายถึงการบำรุงรักษาอุปกรณ์หรือระบบให้ใช้งานได้ตามปกติ"
+    ],
+    "answer": 2,
+    "explanation": "“提高”：使程度、水平、数量或质量比原来更高。\n其他释义对应“执行”：按照计划、命令、规定或决定去实际行动。\n其他释义对应“逐渐”：表示情况随着时间一点一点地发生变化。\n其他释义对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+    "relatedIds": [
+      "v-0854"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 3
+    }
+  },
+  {
+    "id": "practice-v-0929-en",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nan influence or effect; to affect or influence someone or something",
+    "options": [
+      "解决",
+      "影响",
+      "提高",
+      "安排"
+    ],
+    "answer": 1,
+    "explanation": "答案是“影响”：使人或事物发生某种变化的作用；也指产生这种作用。\n“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。\n“提高”：使程度、水平、数量或质量比原来更高。\n“安排”：根据需要对时间、人员或事情作出计划并进行分配。",
+    "relatedIds": [
+      "v-0929"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 3
+    }
+  },
+  {
+    "id": "practice-v-0929-en-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“影响”最准确的英文释义：",
+    "options": [
+      "to solve a problem or resolve a difficulty or disagreement",
+      "an influence or effect; to affect or influence someone or something",
+      "to raise or improve a level, standard, quantity, or quality",
+      "to arrange, plan, or allocate time, people, or tasks"
+    ],
+    "answer": 1,
+    "explanation": "“影响”：使人或事物发生某种变化的作用；也指产生这种作用。\n其他释义对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。\n其他释义对应“提高”：使程度、水平、数量或质量比原来更高。\n其他释义对应“安排”：根据需要对时间、人员或事情作出计划并进行分配。",
+    "relatedIds": [
+      "v-0929"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 3
+    }
+  },
+  {
+    "id": "practice-v-0929-th",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nอิทธิพลหรือผลกระทบ และหมายถึงการส่งผลต่อคนหรือสิ่งใดสิ่งหนึ่ง",
+    "options": [
+      "解决",
+      "影响",
+      "提高",
+      "安排"
+    ],
+    "answer": 1,
+    "explanation": "答案是“影响”：使人或事物发生某种变化的作用；也指产生这种作用。\n“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。\n“提高”：使程度、水平、数量或质量比原来更高。\n“安排”：根据需要对时间、人员或事情作出计划并进行分配。",
+    "relatedIds": [
+      "v-0929"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 3
+    }
+  },
+  {
+    "id": "practice-v-0929-th-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“影响”最准确的泰语释义：",
+    "options": [
+      "แก้ปัญหาหรือข้อขัดแย้งให้ได้ผลที่เหมาะสม",
+      "อิทธิพลหรือผลกระทบ และหมายถึงการส่งผลต่อคนหรือสิ่งใดสิ่งหนึ่ง",
+      "ยกระดับหรือเพิ่มระดับ มาตรฐาน จำนวน หรือคุณภาพให้สูงขึ้น",
+      "จัดเตรียม วางแผน หรือจัดสรรเวลา คน หรืองานตามความจำเป็น"
+    ],
+    "answer": 1,
+    "explanation": "“影响”：使人或事物发生某种变化的作用；也指产生这种作用。\n其他释义对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。\n其他释义对应“提高”：使程度、水平、数量或质量比原来更高。\n其他释义对应“安排”：根据需要对时间、人员或事情作出计划并进行分配。",
+    "relatedIds": [
+      "v-0929"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 3
+    }
+  },
+  {
+    "id": "practice-v-1006-en",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto arrange, plan, or allocate time, people, or tasks",
+    "options": [
+      "调整",
+      "效率",
+      "安排",
+      "犹豫"
+    ],
+    "answer": 2,
+    "explanation": "答案是“安排”：根据需要对时间、人员或事情作出计划并进行分配。\n“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n“犹豫”：拿不定主意，迟迟不能作出决定。",
+    "relatedIds": [
+      "v-1006"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1006-en-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“安排”最准确的英文释义：",
+    "options": [
+      "to adjust or modify an existing arrangement, condition, or amount to make it more suitable",
+      "efficiency: how effectively work is completed relative to the time or resources used",
+      "to arrange, plan, or allocate time, people, or tasks",
+      "to hesitate or be unable to make up one's mind"
+    ],
+    "answer": 2,
+    "explanation": "“安排”：根据需要对时间、人员或事情作出计划并进行分配。\n其他释义对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n其他释义对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n其他释义对应“犹豫”：拿不定主意，迟迟不能作出决定。",
+    "relatedIds": [
+      "v-1006"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1006-th",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nจัดเตรียม วางแผน หรือจัดสรรเวลา คน หรืองานตามความจำเป็น",
+    "options": [
+      "调整",
+      "效率",
+      "安排",
+      "犹豫"
+    ],
+    "answer": 2,
+    "explanation": "答案是“安排”：根据需要对时间、人员或事情作出计划并进行分配。\n“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n“犹豫”：拿不定主意，迟迟不能作出决定。",
+    "relatedIds": [
+      "v-1006"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1006-th-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“安排”最准确的泰语释义：",
+    "options": [
+      "ปรับเปลี่ยนแผน สภาพ หรือจำนวนเดิมให้เหมาะสมยิ่งขึ้น",
+      "ประสิทธิภาพในการทำงานเมื่อเทียบกับเวลาหรือทรัพยากรที่ใช้",
+      "จัดเตรียม วางแผน หรือจัดสรรเวลา คน หรืองานตามความจำเป็น",
+      "ลังเล ตัดสินใจไม่ได้ หรือยังไม่แน่ใจว่าจะทำอย่างไร"
+    ],
+    "answer": 2,
+    "explanation": "“安排”：根据需要对时间、人员或事情作出计划并进行分配。\n其他释义对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n其他释义对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n其他释义对应“犹豫”：拿不定主意，迟迟不能作出决定。",
+    "relatedIds": [
+      "v-1006"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1015-en",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto protect someone or something from harm",
+    "options": [
+      "负责",
+      "积极",
+      "适合",
+      "保护"
+    ],
+    "answer": 3,
+    "explanation": "答案是“保护”：尽力照顾，使人或事物不受到损害。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "relatedIds": [
+      "v-1015"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1015-en-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“保护”最准确的英文释义：",
+    "options": [
+      "to be responsible for or in charge of something; conscientious and responsible",
+      "active, enthusiastic, or proactive; positive in effect or significance",
+      "to suit or be suitable for a person, purpose, or situation",
+      "to protect someone or something from harm"
+    ],
+    "answer": 3,
+    "explanation": "“保护”：尽力照顾，使人或事物不受到损害。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n其他释义对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n其他释义对应“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "relatedIds": [
+      "v-1015"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1015-th",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nปกป้องหรือดูแลไม่ให้คนหรือสิ่งใดได้รับความเสียหาย",
+    "options": [
+      "负责",
+      "积极",
+      "适合",
+      "保护"
+    ],
+    "answer": 3,
+    "explanation": "答案是“保护”：尽力照顾，使人或事物不受到损害。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "relatedIds": [
+      "v-1015"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1015-th-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“保护”最准确的泰语释义：",
+    "options": [
+      "รับผิดชอบหรือดูแลงานใดงานหนึ่ง และใช้บรรยายคนที่ทำงานอย่างรับผิดชอบ",
+      "กระตือรือร้นและลงมือทำอย่างตั้งใจ หรือมีผลและความหมายในทางบวก",
+      "เหมาะสมกับบุคคล จุดประสงค์ หรือสถานการณ์",
+      "ปกป้องหรือดูแลไม่ให้คนหรือสิ่งใดได้รับความเสียหาย"
+    ],
+    "answer": 3,
+    "explanation": "“保护”：尽力照顾，使人或事物不受到损害。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n其他释义对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n其他释义对应“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "relatedIds": [
+      "v-1015"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1030-en",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto express, indicate, or show a meaning, attitude, or feeling",
+    "options": [
+      "改善",
+      "贡献",
+      "表示",
+      "沟通"
+    ],
+    "answer": 2,
+    "explanation": "答案是“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n“改善”：使原来不够好的情况、条件或关系变得更好。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+    "relatedIds": [
+      "v-1030"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1030-en-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“表示”最准确的英文释义：",
+    "options": [
+      "to improve a condition, situation, or relationship",
+      "to contribute effort, knowledge, or resources; a contribution made to a cause or group",
+      "to express, indicate, or show a meaning, attitude, or feeling",
+      "to communicate and exchange information or views to reach mutual understanding"
+    ],
+    "answer": 2,
+    "explanation": "“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n其他释义对应“改善”：使原来不够好的情况、条件或关系变得更好。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+    "relatedIds": [
+      "v-1030"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1030-th",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nแสดงความหมาย ท่าที หรือความรู้สึกผ่านคำพูด การกระทำ หรือวิธีอื่น",
+    "options": [
+      "改善",
+      "贡献",
+      "表示",
+      "沟通"
+    ],
+    "answer": 2,
+    "explanation": "答案是“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n“改善”：使原来不够好的情况、条件或关系变得更好。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+    "relatedIds": [
+      "v-1030"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1030-th-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“表示”最准确的泰语释义：",
+    "options": [
+      "ปรับปรุงสภาพ สถานการณ์ หรือความสัมพันธ์ให้ดีขึ้น",
+      "อุทิศแรงกาย ความรู้ หรือทรัพยากรให้ส่วนรวมหรือกิจการ และหมายถึงผลงานจากการอุทิศนั้น",
+      "แสดงความหมาย ท่าที หรือความรู้สึกผ่านคำพูด การกระทำ หรือวิธีอื่น",
+      "สื่อสารแลกเปลี่ยนข้อมูลหรือความคิดเห็นเพื่อให้เข้าใจกัน"
+    ],
+    "answer": 2,
+    "explanation": "“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n其他释义对应“改善”：使原来不够好的情况、条件或关系变得更好。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+    "relatedIds": [
+      "v-1030"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1156-en",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto investigate or conduct a survey to establish the facts",
+    "options": [
+      "调查",
+      "执行",
+      "逐渐",
+      "维护"
+    ],
+    "answer": 0,
+    "explanation": "答案是“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n“执行”：按照计划、命令、规定或决定去实际行动。\n“逐渐”：表示情况随着时间一点一点地发生变化。\n“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+    "relatedIds": [
+      "v-1156"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1156-en-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“调查”最准确的英文释义：",
+    "options": [
+      "to investigate or conduct a survey to establish the facts",
+      "to carry out or implement a plan, order, regulation, or decision",
+      "gradually; little by little over time",
+      "to safeguard rights, relationships, or order; to maintain equipment or a system"
+    ],
+    "answer": 0,
+    "explanation": "“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n其他释义对应“执行”：按照计划、命令、规定或决定去实际行动。\n其他释义对应“逐渐”：表示情况随着时间一点一点地发生变化。\n其他释义对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+    "relatedIds": [
+      "v-1156"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1156-th",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nสำรวจหรือสอบสวนข้อเท็จจริงโดยสอบถาม สังเกต หรือรวบรวมข้อมูล",
+    "options": [
+      "调查",
+      "执行",
+      "逐渐",
+      "维护"
+    ],
+    "answer": 0,
+    "explanation": "答案是“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n“执行”：按照计划、命令、规定或决定去实际行动。\n“逐渐”：表示情况随着时间一点一点地发生变化。\n“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+    "relatedIds": [
+      "v-1156"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1156-th-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“调查”最准确的泰语释义：",
+    "options": [
+      "สำรวจหรือสอบสวนข้อเท็จจริงโดยสอบถาม สังเกต หรือรวบรวมข้อมูล",
+      "ดำเนินการตามแผน คำสั่ง ข้อกำหนด หรือมติที่ได้กำหนดไว้",
+      "ค่อย ๆ เปลี่ยนแปลงไปทีละน้อยตามเวลา",
+      "ปกป้องสิทธิ ความสัมพันธ์ หรือระเบียบ และหมายถึงการบำรุงรักษาอุปกรณ์หรือระบบให้ใช้งานได้ตามปกติ"
+    ],
+    "answer": 0,
+    "explanation": "“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n其他释义对应“执行”：按照计划、命令、规定或决定去实际行动。\n其他释义对应“逐渐”：表示情况随着时间一点一点地发生变化。\n其他释义对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+    "relatedIds": [
+      "v-1156"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1215-en",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto be responsible for or in charge of something; conscientious and responsible",
+    "options": [
+      "促进",
+      "措施",
+      "分析",
+      "负责"
+    ],
+    "answer": 3,
+    "explanation": "答案是“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "relatedIds": [
+      "v-1215"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1215-en-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“负责”最准确的英文释义：",
+    "options": [
+      "to promote, facilitate, or encourage development or improvement",
+      "a specific measure or action taken to solve a problem or achieve a goal",
+      "to analyze something by examining its parts, causes, or relationships",
+      "to be responsible for or in charge of something; conscientious and responsible"
+    ],
+    "answer": 3,
+    "explanation": "“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n其他释义对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "relatedIds": [
+      "v-1215"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1215-th",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nรับผิดชอบหรือดูแลงานใดงานหนึ่ง และใช้บรรยายคนที่ทำงานอย่างรับผิดชอบ",
+    "options": [
+      "促进",
+      "措施",
+      "分析",
+      "负责"
+    ],
+    "answer": 3,
+    "explanation": "答案是“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "relatedIds": [
+      "v-1215"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1215-th-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“负责”最准确的泰语释义：",
+    "options": [
+      "ส่งเสริมหรือช่วยผลักดันให้เกิดการพัฒนาหรือการปรับปรุง",
+      "มาตรการหรือวิธีปฏิบัติที่ใช้แก้ปัญหาหรือทำให้บรรลุเป้าหมาย",
+      "วิเคราะห์ส่วนประกอบ สาเหตุ หรือความสัมพันธ์ของสิ่งหนึ่งเพื่อให้เข้าใจภาพรวม",
+      "รับผิดชอบหรือดูแลงานใดงานหนึ่ง และใช้บรรยายคนที่ทำงานอย่างรับผิดชอบ"
+    ],
+    "answer": 3,
+    "explanation": "“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n其他释义对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "relatedIds": [
+      "v-1215"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1379-en",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nactive, enthusiastic, or proactive; positive in effect or significance",
+    "options": [
+      "贡献",
+      "沟通",
+      "观点",
+      "积极"
+    ],
+    "answer": 3,
+    "explanation": "答案是“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“观点”：一个人对某件事或某个问题所持的看法。",
+    "relatedIds": [
+      "v-1379"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1379-en-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“积极”最准确的英文释义：",
+    "options": [
+      "to contribute effort, knowledge, or resources; a contribution made to a cause or group",
+      "to communicate and exchange information or views to reach mutual understanding",
+      "a view, opinion, or standpoint on a particular issue",
+      "active, enthusiastic, or proactive; positive in effect or significance"
+    ],
+    "answer": 3,
+    "explanation": "“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。",
+    "relatedIds": [
+      "v-1379"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1379-th",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nกระตือรือร้นและลงมือทำอย่างตั้งใจ หรือมีผลและความหมายในทางบวก",
+    "options": [
+      "贡献",
+      "沟通",
+      "观点",
+      "积极"
+    ],
+    "answer": 3,
+    "explanation": "答案是“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“观点”：一个人对某件事或某个问题所持的看法。",
+    "relatedIds": [
+      "v-1379"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1379-th-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“积极”最准确的泰语释义：",
+    "options": [
+      "อุทิศแรงกาย ความรู้ หรือทรัพยากรให้ส่วนรวมหรือกิจการ และหมายถึงผลงานจากการอุทิศนั้น",
+      "สื่อสารแลกเปลี่ยนข้อมูลหรือความคิดเห็นเพื่อให้เข้าใจกัน",
+      "ความคิดเห็นหรือมุมมองที่มีต่อเรื่องหรือปัญหาใดปัญหาหนึ่ง",
+      "กระตือรือร้นและลงมือทำอย่างตั้งใจ หรือมีผลและความหมายในทางบวก"
+    ],
+    "answer": 3,
+    "explanation": "“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。",
+    "relatedIds": [
+      "v-1379"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1659-en",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto suit or be suitable for a person, purpose, or situation",
+    "options": [
+      "表示",
+      "调查",
+      "负责",
+      "适合"
+    ],
+    "answer": 3,
+    "explanation": "答案是“适合”：与某个人、用途或情况相配，符合有关条件。\n“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+    "relatedIds": [
+      "v-1659"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1659-en-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“适合”最准确的英文释义：",
+    "options": [
+      "to express, indicate, or show a meaning, attitude, or feeling",
+      "to investigate or conduct a survey to establish the facts",
+      "to be responsible for or in charge of something; conscientious and responsible",
+      "to suit or be suitable for a person, purpose, or situation"
+    ],
+    "answer": 3,
+    "explanation": "“适合”：与某个人、用途或情况相配，符合有关条件。\n其他释义对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n其他释义对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+    "relatedIds": [
+      "v-1659"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1659-th",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nเหมาะสมกับบุคคล จุดประสงค์ หรือสถานการณ์",
+    "options": [
+      "表示",
+      "调查",
+      "负责",
+      "适合"
+    ],
+    "answer": 3,
+    "explanation": "答案是“适合”：与某个人、用途或情况相配，符合有关条件。\n“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+    "relatedIds": [
+      "v-1659"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-1659-th-reverse",
+    "level": 4,
+    "type": "vocabulary",
+    "prompt": "请选择“适合”最准确的泰语释义：",
+    "options": [
+      "แสดงความหมาย ท่าที หรือความรู้สึกผ่านคำพูด การกระทำ หรือวิธีอื่น",
+      "สำรวจหรือสอบสวนข้อเท็จจริงโดยสอบถาม สังเกต หรือรวบรวมข้อมูล",
+      "รับผิดชอบหรือดูแลงานใดงานหนึ่ง และใช้บรรยายคนที่ทำงานอย่างรับผิดชอบ",
+      "เหมาะสมกับบุคคล จุดประสงค์ หรือสถานการณ์"
+    ],
+    "answer": 3,
+    "explanation": "“适合”：与某个人、用途或情况相配，符合有关条件。\n其他释义对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n其他释义对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+    "relatedIds": [
+      "v-1659"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 4
+    }
+  },
+  {
+    "id": "practice-v-2109-en",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto try something, especially to find out whether it works or to gain experience",
+    "options": [
+      "效率",
+      "尝试",
+      "犹豫",
+      "掌握"
+    ],
+    "answer": 1,
+    "explanation": "答案是“尝试”：为了了解效果或获得经验，试着做以前没有做过的事情。\n“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n“犹豫”：拿不定主意，迟迟不能作出决定。\n“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+    "relatedIds": [
+      "v-2109"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2109-en-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“尝试”最准确的英文释义：",
+    "options": [
+      "efficiency: how effectively work is completed relative to the time or resources used",
+      "to try something, especially to find out whether it works or to gain experience",
+      "to hesitate or be unable to make up one's mind",
+      "to master knowledge or a skill; to have a grasp of or control over a situation"
+    ],
+    "answer": 1,
+    "explanation": "“尝试”：为了了解效果或获得经验，试着做以前没有做过的事情。\n其他释义对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n其他释义对应“犹豫”：拿不定主意，迟迟不能作出决定。\n其他释义对应“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+    "relatedIds": [
+      "v-2109"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2109-th",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nลองทำสิ่งใดสิ่งหนึ่งเพื่อดูผลหรือหาประสบการณ์",
+    "options": [
+      "效率",
+      "尝试",
+      "犹豫",
+      "掌握"
+    ],
+    "answer": 1,
+    "explanation": "答案是“尝试”：为了了解效果或获得经验，试着做以前没有做过的事情。\n“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n“犹豫”：拿不定主意，迟迟不能作出决定。\n“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+    "relatedIds": [
+      "v-2109"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2109-th-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“尝试”最准确的泰语释义：",
+    "options": [
+      "ประสิทธิภาพในการทำงานเมื่อเทียบกับเวลาหรือทรัพยากรที่ใช้",
+      "ลองทำสิ่งใดสิ่งหนึ่งเพื่อดูผลหรือหาประสบการณ์",
+      "ลังเล ตัดสินใจไม่ได้ หรือยังไม่แน่ใจว่าจะทำอย่างไร",
+      "เข้าใจและใช้ความรู้หรือทักษะได้อย่างคล่องแคล่ว หรือรู้และควบคุมสถานการณ์ได้"
+    ],
+    "answer": 1,
+    "explanation": "“尝试”：为了了解效果或获得经验，试着做以前没有做过的事情。\n其他释义对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n其他释义对应“犹豫”：拿不定主意，迟迟不能作出决定。\n其他释义对应“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+    "relatedIds": [
+      "v-2109"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2132-en",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto take on or bear a responsibility, task, cost, risk, or consequence",
+    "options": [
+      "承担",
+      "安排",
+      "保护",
+      "表示"
+    ],
+    "answer": 0,
+    "explanation": "答案是“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n“安排”：根据需要对时间、人员或事情作出计划并进行分配。\n“保护”：尽力照顾，使人或事物不受到损害。\n“表示”：用语言、动作或其他方式表达某种意思、态度或感情。",
+    "relatedIds": [
+      "v-2132"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2132-en-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“承担”最准确的英文释义：",
+    "options": [
+      "to take on or bear a responsibility, task, cost, risk, or consequence",
+      "to arrange, plan, or allocate time, people, or tasks",
+      "to protect someone or something from harm",
+      "to express, indicate, or show a meaning, attitude, or feeling"
+    ],
+    "answer": 0,
+    "explanation": "“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n其他释义对应“安排”：根据需要对时间、人员或事情作出计划并进行分配。\n其他释义对应“保护”：尽力照顾，使人或事物不受到损害。\n其他释义对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。",
+    "relatedIds": [
+      "v-2132"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2132-th",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nรับภาระหรือรับผิดชอบงาน หน้าที่ ค่าใช้จ่าย ความเสี่ยง หรือผลที่ตามมา",
+    "options": [
+      "承担",
+      "安排",
+      "保护",
+      "表示"
+    ],
+    "answer": 0,
+    "explanation": "答案是“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n“安排”：根据需要对时间、人员或事情作出计划并进行分配。\n“保护”：尽力照顾，使人或事物不受到损害。\n“表示”：用语言、动作或其他方式表达某种意思、态度或感情。",
+    "relatedIds": [
+      "v-2132"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2132-th-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“承担”最准确的泰语释义：",
+    "options": [
+      "รับภาระหรือรับผิดชอบงาน หน้าที่ ค่าใช้จ่าย ความเสี่ยง หรือผลที่ตามมา",
+      "จัดเตรียม วางแผน หรือจัดสรรเวลา คน หรืองานตามความจำเป็น",
+      "ปกป้องหรือดูแลไม่ให้คนหรือสิ่งใดได้รับความเสียหาย",
+      "แสดงความหมาย ท่าที หรือความรู้สึกผ่านคำพูด การกระทำ หรือวิธีอื่น"
+    ],
+    "answer": 0,
+    "explanation": "“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n其他释义对应“安排”：根据需要对时间、人员或事情作出计划并进行分配。\n其他释义对应“保护”：尽力照顾，使人或事物不受到损害。\n其他释义对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。",
+    "relatedIds": [
+      "v-2132"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2205-en",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto promote, facilitate, or encourage development or improvement",
+    "options": [
+      "制定",
+      "促进",
+      "执行",
+      "逐渐"
+    ],
+    "answer": 1,
+    "explanation": "答案是“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“制定”：经过研究和讨论，确定计划、规则、政策等内容。\n“执行”：按照计划、命令、规定或决定去实际行动。\n“逐渐”：表示情况随着时间一点一点地发生变化。",
+    "relatedIds": [
+      "v-2205"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2205-en-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“促进”最准确的英文释义：",
+    "options": [
+      "to formulate or draw up a plan, rule, policy, or standard",
+      "to promote, facilitate, or encourage development or improvement",
+      "to carry out or implement a plan, order, regulation, or decision",
+      "gradually; little by little over time"
+    ],
+    "answer": 1,
+    "explanation": "“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“制定”：经过研究和讨论，确定计划、规则、政策等内容。\n其他释义对应“执行”：按照计划、命令、规定或决定去实际行动。\n其他释义对应“逐渐”：表示情况随着时间一点一点地发生变化。",
+    "relatedIds": [
+      "v-2205"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2205-th",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nส่งเสริมหรือช่วยผลักดันให้เกิดการพัฒนาหรือการปรับปรุง",
+    "options": [
+      "制定",
+      "促进",
+      "执行",
+      "逐渐"
+    ],
+    "answer": 1,
+    "explanation": "答案是“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“制定”：经过研究和讨论，确定计划、规则、政策等内容。\n“执行”：按照计划、命令、规定或决定去实际行动。\n“逐渐”：表示情况随着时间一点一点地发生变化。",
+    "relatedIds": [
+      "v-2205"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2205-th-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“促进”最准确的泰语释义：",
+    "options": [
+      "จัดทำหรือกำหนดแผน กฎ นโยบาย หรือมาตรฐานหลังจากศึกษาและพิจารณาแล้ว",
+      "ส่งเสริมหรือช่วยผลักดันให้เกิดการพัฒนาหรือการปรับปรุง",
+      "ดำเนินการตามแผน คำสั่ง ข้อกำหนด หรือมติที่ได้กำหนดไว้",
+      "ค่อย ๆ เปลี่ยนแปลงไปทีละน้อยตามเวลา"
+    ],
+    "answer": 1,
+    "explanation": "“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“制定”：经过研究和讨论，确定计划、规则、政策等内容。\n其他释义对应“执行”：按照计划、命令、规定或决定去实际行动。\n其他释义对应“逐渐”：表示情况随着时间一点一点地发生变化。",
+    "relatedIds": [
+      "v-2205"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2209-en",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\na specific measure or action taken to solve a problem or achieve a goal",
+    "options": [
+      "保护",
+      "措施",
+      "表示",
+      "调查"
+    ],
+    "answer": 1,
+    "explanation": "答案是“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n“保护”：尽力照顾，使人或事物不受到损害。\n“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n“调查”：通过询问、观察或收集资料，了解事情的真实情况。",
+    "relatedIds": [
+      "v-2209"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2209-en-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“措施”最准确的英文释义：",
+    "options": [
+      "to protect someone or something from harm",
+      "a specific measure or action taken to solve a problem or achieve a goal",
+      "to express, indicate, or show a meaning, attitude, or feeling",
+      "to investigate or conduct a survey to establish the facts"
+    ],
+    "answer": 1,
+    "explanation": "“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n其他释义对应“保护”：尽力照顾，使人或事物不受到损害。\n其他释义对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n其他释义对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。",
+    "relatedIds": [
+      "v-2209"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2209-th",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nมาตรการหรือวิธีปฏิบัติที่ใช้แก้ปัญหาหรือทำให้บรรลุเป้าหมาย",
+    "options": [
+      "保护",
+      "措施",
+      "表示",
+      "调查"
+    ],
+    "answer": 1,
+    "explanation": "答案是“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n“保护”：尽力照顾，使人或事物不受到损害。\n“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n“调查”：通过询问、观察或收集资料，了解事情的真实情况。",
+    "relatedIds": [
+      "v-2209"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2209-th-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“措施”最准确的泰语释义：",
+    "options": [
+      "ปกป้องหรือดูแลไม่ให้คนหรือสิ่งใดได้รับความเสียหาย",
+      "มาตรการหรือวิธีปฏิบัติที่ใช้แก้ปัญหาหรือทำให้บรรลุเป้าหมาย",
+      "แสดงความหมาย ท่าที หรือความรู้สึกผ่านคำพูด การกระทำ หรือวิธีอื่น",
+      "สำรวจหรือสอบสวนข้อเท็จจริงโดยสอบถาม สังเกต หรือรวบรวมข้อมูล"
+    ],
+    "answer": 1,
+    "explanation": "“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n其他释义对应“保护”：尽力照顾，使人或事物不受到损害。\n其他释义对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n其他释义对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。",
+    "relatedIds": [
+      "v-2209"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2361-en",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto analyze something by examining its parts, causes, or relationships",
+    "options": [
+      "承担",
+      "分析",
+      "促进",
+      "措施"
+    ],
+    "answer": 1,
+    "explanation": "答案是“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。\n“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+    "relatedIds": [
+      "v-2361"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2361-en-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“分析”最准确的英文释义：",
+    "options": [
+      "to take on or bear a responsibility, task, cost, risk, or consequence",
+      "to analyze something by examining its parts, causes, or relationships",
+      "to promote, facilitate, or encourage development or improvement",
+      "a specific measure or action taken to solve a problem or achieve a goal"
+    ],
+    "answer": 1,
+    "explanation": "“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。\n其他释义对应“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+    "relatedIds": [
+      "v-2361"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2361-th",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nวิเคราะห์ส่วนประกอบ สาเหตุ หรือความสัมพันธ์ของสิ่งหนึ่งเพื่อให้เข้าใจภาพรวม",
+    "options": [
+      "承担",
+      "分析",
+      "促进",
+      "措施"
+    ],
+    "answer": 1,
+    "explanation": "答案是“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。\n“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+    "relatedIds": [
+      "v-2361"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2361-th-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“分析”最准确的泰语释义：",
+    "options": [
+      "รับภาระหรือรับผิดชอบงาน หน้าที่ ค่าใช้จ่าย ความเสี่ยง หรือผลที่ตามมา",
+      "วิเคราะห์ส่วนประกอบ สาเหตุ หรือความสัมพันธ์ของสิ่งหนึ่งเพื่อให้เข้าใจภาพรวม",
+      "ส่งเสริมหรือช่วยผลักดันให้เกิดการพัฒนาหรือการปรับปรุง",
+      "มาตรการหรือวิธีปฏิบัติที่ใช้แก้ปัญหาหรือทำให้บรรลุเป้าหมาย"
+    ],
+    "answer": 1,
+    "explanation": "“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。\n其他释义对应“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+    "relatedIds": [
+      "v-2361"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2381-en",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto improve a condition, situation, or relationship",
+    "options": [
+      "沟通",
+      "改善",
+      "观点",
+      "实践"
+    ],
+    "answer": 1,
+    "explanation": "答案是“改善”：使原来不够好的情况、条件或关系变得更好。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“观点”：一个人对某件事或某个问题所持的看法。\n“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+    "relatedIds": [
+      "v-2381"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2381-en-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“改善”最准确的英文释义：",
+    "options": [
+      "to communicate and exchange information or views to reach mutual understanding",
+      "to improve a condition, situation, or relationship",
+      "a view, opinion, or standpoint on a particular issue",
+      "practice: applying ideas or knowledge in real action to gain experience or test understanding"
+    ],
+    "answer": 1,
+    "explanation": "“改善”：使原来不够好的情况、条件或关系变得更好。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。\n其他释义对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+    "relatedIds": [
+      "v-2381"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2381-th",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nปรับปรุงสภาพ สถานการณ์ หรือความสัมพันธ์ให้ดีขึ้น",
+    "options": [
+      "沟通",
+      "改善",
+      "观点",
+      "实践"
+    ],
+    "answer": 1,
+    "explanation": "答案是“改善”：使原来不够好的情况、条件或关系变得更好。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“观点”：一个人对某件事或某个问题所持的看法。\n“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+    "relatedIds": [
+      "v-2381"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2381-th-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“改善”最准确的泰语释义：",
+    "options": [
+      "สื่อสารแลกเปลี่ยนข้อมูลหรือความคิดเห็นเพื่อให้เข้าใจกัน",
+      "ปรับปรุงสภาพ สถานการณ์ หรือความสัมพันธ์ให้ดีขึ้น",
+      "ความคิดเห็นหรือมุมมองที่มีต่อเรื่องหรือปัญหาใดปัญหาหนึ่ง",
+      "การปฏิบัติจริงโดยนำความคิดหรือความรู้ไปใช้เพื่อหาประสบการณ์หรือทดสอบความเข้าใจ"
+    ],
+    "answer": 1,
+    "explanation": "“改善”：使原来不够好的情况、条件或关系变得更好。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。\n其他释义对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+    "relatedIds": [
+      "v-2381"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2415-en",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto contribute effort, knowledge, or resources; a contribution made to a cause or group",
+    "options": [
+      "负责",
+      "积极",
+      "适合",
+      "贡献"
+    ],
+    "answer": 3,
+    "explanation": "答案是“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "relatedIds": [
+      "v-2415"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2415-en-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“贡献”最准确的英文释义：",
+    "options": [
+      "to be responsible for or in charge of something; conscientious and responsible",
+      "active, enthusiastic, or proactive; positive in effect or significance",
+      "to suit or be suitable for a person, purpose, or situation",
+      "to contribute effort, knowledge, or resources; a contribution made to a cause or group"
+    ],
+    "answer": 3,
+    "explanation": "“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n其他释义对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n其他释义对应“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "relatedIds": [
+      "v-2415"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2415-th",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nอุทิศแรงกาย ความรู้ หรือทรัพยากรให้ส่วนรวมหรือกิจการ และหมายถึงผลงานจากการอุทิศนั้น",
+    "options": [
+      "负责",
+      "积极",
+      "适合",
+      "贡献"
+    ],
+    "answer": 3,
+    "explanation": "答案是“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "relatedIds": [
+      "v-2415"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2415-th-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“贡献”最准确的泰语释义：",
+    "options": [
+      "รับผิดชอบหรือดูแลงานใดงานหนึ่ง และใช้บรรยายคนที่ทำงานอย่างรับผิดชอบ",
+      "กระตือรือร้นและลงมือทำอย่างตั้งใจ หรือมีผลและความหมายในทางบวก",
+      "เหมาะสมกับบุคคล จุดประสงค์ หรือสถานการณ์",
+      "อุทิศแรงกาย ความรู้ หรือทรัพยากรให้ส่วนรวมหรือกิจการ และหมายถึงผลงานจากการอุทิศนั้น"
+    ],
+    "answer": 3,
+    "explanation": "“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n其他释义对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n其他释义对应“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "relatedIds": [
+      "v-2415"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2421-en",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto communicate and exchange information or views to reach mutual understanding",
+    "options": [
+      "促进",
+      "沟通",
+      "措施",
+      "分析"
+    ],
+    "answer": 1,
+    "explanation": "答案是“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "relatedIds": [
+      "v-2421"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2421-en-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“沟通”最准确的英文释义：",
+    "options": [
+      "to promote, facilitate, or encourage development or improvement",
+      "to communicate and exchange information or views to reach mutual understanding",
+      "a specific measure or action taken to solve a problem or achieve a goal",
+      "to analyze something by examining its parts, causes, or relationships"
+    ],
+    "answer": 1,
+    "explanation": "“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n其他释义对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "relatedIds": [
+      "v-2421"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2421-th",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nสื่อสารแลกเปลี่ยนข้อมูลหรือความคิดเห็นเพื่อให้เข้าใจกัน",
+    "options": [
+      "促进",
+      "沟通",
+      "措施",
+      "分析"
+    ],
+    "answer": 1,
+    "explanation": "答案是“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "relatedIds": [
+      "v-2421"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2421-th-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“沟通”最准确的泰语释义：",
+    "options": [
+      "ส่งเสริมหรือช่วยผลักดันให้เกิดการพัฒนาหรือการปรับปรุง",
+      "สื่อสารแลกเปลี่ยนข้อมูลหรือความคิดเห็นเพื่อให้เข้าใจกัน",
+      "มาตรการหรือวิธีปฏิบัติที่ใช้แก้ปัญหาหรือทำให้บรรลุเป้าหมาย",
+      "วิเคราะห์ส่วนประกอบ สาเหตุ หรือความสัมพันธ์ของสิ่งหนึ่งเพื่อให้เข้าใจภาพรวม"
+    ],
+    "answer": 1,
+    "explanation": "“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n其他释义对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "relatedIds": [
+      "v-2421"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2428-en",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\na view, opinion, or standpoint on a particular issue",
+    "options": [
+      "观点",
+      "效率",
+      "犹豫",
+      "掌握"
+    ],
+    "answer": 0,
+    "explanation": "答案是“观点”：一个人对某件事或某个问题所持的看法。\n“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n“犹豫”：拿不定主意，迟迟不能作出决定。\n“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+    "relatedIds": [
+      "v-2428"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2428-en-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“观点”最准确的英文释义：",
+    "options": [
+      "a view, opinion, or standpoint on a particular issue",
+      "efficiency: how effectively work is completed relative to the time or resources used",
+      "to hesitate or be unable to make up one's mind",
+      "to master knowledge or a skill; to have a grasp of or control over a situation"
+    ],
+    "answer": 0,
+    "explanation": "“观点”：一个人对某件事或某个问题所持的看法。\n其他释义对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n其他释义对应“犹豫”：拿不定主意，迟迟不能作出决定。\n其他释义对应“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+    "relatedIds": [
+      "v-2428"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2428-th",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nความคิดเห็นหรือมุมมองที่มีต่อเรื่องหรือปัญหาใดปัญหาหนึ่ง",
+    "options": [
+      "观点",
+      "效率",
+      "犹豫",
+      "掌握"
+    ],
+    "answer": 0,
+    "explanation": "答案是“观点”：一个人对某件事或某个问题所持的看法。\n“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n“犹豫”：拿不定主意，迟迟不能作出决定。\n“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+    "relatedIds": [
+      "v-2428"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-2428-th-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“观点”最准确的泰语释义：",
+    "options": [
+      "ความคิดเห็นหรือมุมมองที่มีต่อเรื่องหรือปัญหาใดปัญหาหนึ่ง",
+      "ประสิทธิภาพในการทำงานเมื่อเทียบกับเวลาหรือทรัพยากรที่ใช้",
+      "ลังเล ตัดสินใจไม่ได้ หรือยังไม่แน่ใจว่าจะทำอย่างไร",
+      "เข้าใจและใช้ความรู้หรือทักษะได้อย่างคล่องแคล่ว หรือรู้และควบคุมสถานการณ์ได้"
+    ],
+    "answer": 0,
+    "explanation": "“观点”：一个人对某件事或某个问题所持的看法。\n其他释义对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n其他释义对应“犹豫”：拿不定主意，迟迟不能作出决定。\n其他释义对应“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+    "relatedIds": [
+      "v-2428"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3013-en",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\npractice: applying ideas or knowledge in real action to gain experience or test understanding",
+    "options": [
+      "贡献",
+      "实践",
+      "沟通",
+      "观点"
+    ],
+    "answer": 1,
+    "explanation": "答案是“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“观点”：一个人对某件事或某个问题所持的看法。",
+    "relatedIds": [
+      "v-3013"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3013-en-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“实践”最准确的英文释义：",
+    "options": [
+      "to contribute effort, knowledge, or resources; a contribution made to a cause or group",
+      "practice: applying ideas or knowledge in real action to gain experience or test understanding",
+      "to communicate and exchange information or views to reach mutual understanding",
+      "a view, opinion, or standpoint on a particular issue"
+    ],
+    "answer": 1,
+    "explanation": "“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。",
+    "relatedIds": [
+      "v-3013"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3013-th",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nการปฏิบัติจริงโดยนำความคิดหรือความรู้ไปใช้เพื่อหาประสบการณ์หรือทดสอบความเข้าใจ",
+    "options": [
+      "贡献",
+      "实践",
+      "沟通",
+      "观点"
+    ],
+    "answer": 1,
+    "explanation": "答案是“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“观点”：一个人对某件事或某个问题所持的看法。",
+    "relatedIds": [
+      "v-3013"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3013-th-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“实践”最准确的泰语释义：",
+    "options": [
+      "อุทิศแรงกาย ความรู้ หรือทรัพยากรให้ส่วนรวมหรือกิจการ และหมายถึงผลงานจากการอุทิศนั้น",
+      "การปฏิบัติจริงโดยนำความคิดหรือความรู้ไปใช้เพื่อหาประสบการณ์หรือทดสอบความเข้าใจ",
+      "สื่อสารแลกเปลี่ยนข้อมูลหรือความคิดเห็นเพื่อให้เข้าใจกัน",
+      "ความคิดเห็นหรือมุมมองที่มีต่อเรื่องหรือปัญหาใดปัญหาหนึ่ง"
+    ],
+    "answer": 1,
+    "explanation": "“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。",
+    "relatedIds": [
+      "v-3013"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3125-en",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto adjust or modify an existing arrangement, condition, or amount to make it more suitable",
+    "options": [
+      "表示",
+      "调整",
+      "调查",
+      "负责"
+    ],
+    "answer": 1,
+    "explanation": "答案是“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+    "relatedIds": [
+      "v-3125"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3125-en-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“调整”最准确的英文释义：",
+    "options": [
+      "to express, indicate, or show a meaning, attitude, or feeling",
+      "to adjust or modify an existing arrangement, condition, or amount to make it more suitable",
+      "to investigate or conduct a survey to establish the facts",
+      "to be responsible for or in charge of something; conscientious and responsible"
+    ],
+    "answer": 1,
+    "explanation": "“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n其他释义对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n其他释义对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+    "relatedIds": [
+      "v-3125"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3125-th",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nปรับเปลี่ยนแผน สภาพ หรือจำนวนเดิมให้เหมาะสมยิ่งขึ้น",
+    "options": [
+      "表示",
+      "调整",
+      "调查",
+      "负责"
+    ],
+    "answer": 1,
+    "explanation": "答案是“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+    "relatedIds": [
+      "v-3125"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3125-th-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“调整”最准确的泰语释义：",
+    "options": [
+      "แสดงความหมาย ท่าที หรือความรู้สึกผ่านคำพูด การกระทำ หรือวิธีอื่น",
+      "ปรับเปลี่ยนแผน สภาพ หรือจำนวนเดิมให้เหมาะสมยิ่งขึ้น",
+      "สำรวจหรือสอบสวนข้อเท็จจริงโดยสอบถาม สังเกต หรือรวบรวมข้อมูล",
+      "รับผิดชอบหรือดูแลงานใดงานหนึ่ง และใช้บรรยายคนที่ทำงานอย่างรับผิดชอบ"
+    ],
+    "answer": 1,
+    "explanation": "“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n其他释义对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n其他释义对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+    "relatedIds": [
+      "v-3125"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3260-en",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nefficiency: how effectively work is completed relative to the time or resources used",
+    "options": [
+      "效率",
+      "承担",
+      "促进",
+      "措施"
+    ],
+    "answer": 0,
+    "explanation": "答案是“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+    "relatedIds": [
+      "v-3260"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3260-en-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“效率”最准确的英文释义：",
+    "options": [
+      "efficiency: how effectively work is completed relative to the time or resources used",
+      "to take on or bear a responsibility, task, cost, risk, or consequence",
+      "to promote, facilitate, or encourage development or improvement",
+      "a specific measure or action taken to solve a problem or achieve a goal"
+    ],
+    "answer": 0,
+    "explanation": "“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n其他释义对应“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+    "relatedIds": [
+      "v-3260"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3260-th",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nประสิทธิภาพในการทำงานเมื่อเทียบกับเวลาหรือทรัพยากรที่ใช้",
+    "options": [
+      "效率",
+      "承担",
+      "促进",
+      "措施"
+    ],
+    "answer": 0,
+    "explanation": "答案是“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+    "relatedIds": [
+      "v-3260"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3260-th-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“效率”最准确的泰语释义：",
+    "options": [
+      "ประสิทธิภาพในการทำงานเมื่อเทียบกับเวลาหรือทรัพยากรที่ใช้",
+      "รับภาระหรือรับผิดชอบงาน หน้าที่ ค่าใช้จ่าย ความเสี่ยง หรือผลที่ตามมา",
+      "ส่งเสริมหรือช่วยผลักดันให้เกิดการพัฒนาหรือการปรับปรุง",
+      "มาตรการหรือวิธีปฏิบัติที่ใช้แก้ปัญหาหรือทำให้บรรลุเป้าหมาย"
+    ],
+    "answer": 0,
+    "explanation": "“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n其他释义对应“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+    "relatedIds": [
+      "v-3260"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3413-en",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto hesitate or be unable to make up one's mind",
+    "options": [
+      "实践",
+      "犹豫",
+      "调整",
+      "效率"
+    ],
+    "answer": 1,
+    "explanation": "答案是“犹豫”：拿不定主意，迟迟不能作出决定。\n“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+    "relatedIds": [
+      "v-3413"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3413-en-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“犹豫”最准确的英文释义：",
+    "options": [
+      "practice: applying ideas or knowledge in real action to gain experience or test understanding",
+      "to hesitate or be unable to make up one's mind",
+      "to adjust or modify an existing arrangement, condition, or amount to make it more suitable",
+      "efficiency: how effectively work is completed relative to the time or resources used"
+    ],
+    "answer": 1,
+    "explanation": "“犹豫”：拿不定主意，迟迟不能作出决定。\n其他释义对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n其他释义对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n其他释义对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+    "relatedIds": [
+      "v-3413"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3413-th",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nลังเล ตัดสินใจไม่ได้ หรือยังไม่แน่ใจว่าจะทำอย่างไร",
+    "options": [
+      "实践",
+      "犹豫",
+      "调整",
+      "效率"
+    ],
+    "answer": 1,
+    "explanation": "答案是“犹豫”：拿不定主意，迟迟不能作出决定。\n“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+    "relatedIds": [
+      "v-3413"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3413-th-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“犹豫”最准确的泰语释义：",
+    "options": [
+      "การปฏิบัติจริงโดยนำความคิดหรือความรู้ไปใช้เพื่อหาประสบการณ์หรือทดสอบความเข้าใจ",
+      "ลังเล ตัดสินใจไม่ได้ หรือยังไม่แน่ใจว่าจะทำอย่างไร",
+      "ปรับเปลี่ยนแผน สภาพ หรือจำนวนเดิมให้เหมาะสมยิ่งขึ้น",
+      "ประสิทธิภาพในการทำงานเมื่อเทียบกับเวลาหรือทรัพยากรที่ใช้"
+    ],
+    "answer": 1,
+    "explanation": "“犹豫”：拿不定主意，迟迟不能作出决定。\n其他释义对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n其他释义对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n其他释义对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+    "relatedIds": [
+      "v-3413"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3470-en",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto master knowledge or a skill; to have a grasp of or control over a situation",
+    "options": [
+      "观点",
+      "实践",
+      "掌握",
+      "调整"
+    ],
+    "answer": 2,
+    "explanation": "答案是“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。\n“观点”：一个人对某件事或某个问题所持的看法。\n“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n“调整”：根据需要改变原有的安排、状态或数量，使之更合适。",
+    "relatedIds": [
+      "v-3470"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3470-en-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“掌握”最准确的英文释义：",
+    "options": [
+      "a view, opinion, or standpoint on a particular issue",
+      "practice: applying ideas or knowledge in real action to gain experience or test understanding",
+      "to master knowledge or a skill; to have a grasp of or control over a situation",
+      "to adjust or modify an existing arrangement, condition, or amount to make it more suitable"
+    ],
+    "answer": 2,
+    "explanation": "“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。\n其他释义对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n其他释义对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。",
+    "relatedIds": [
+      "v-3470"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3470-th",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nเข้าใจและใช้ความรู้หรือทักษะได้อย่างคล่องแคล่ว หรือรู้และควบคุมสถานการณ์ได้",
+    "options": [
+      "观点",
+      "实践",
+      "掌握",
+      "调整"
+    ],
+    "answer": 2,
+    "explanation": "答案是“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。\n“观点”：一个人对某件事或某个问题所持的看法。\n“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n“调整”：根据需要改变原有的安排、状态或数量，使之更合适。",
+    "relatedIds": [
+      "v-3470"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3470-th-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“掌握”最准确的泰语释义：",
+    "options": [
+      "ความคิดเห็นหรือมุมมองที่มีต่อเรื่องหรือปัญหาใดปัญหาหนึ่ง",
+      "การปฏิบัติจริงโดยนำความคิดหรือความรู้ไปใช้เพื่อหาประสบการณ์หรือทดสอบความเข้าใจ",
+      "เข้าใจและใช้ความรู้หรือทักษะได้อย่างคล่องแคล่ว หรือรู้และควบคุมสถานการณ์ได้",
+      "ปรับเปลี่ยนแผน สภาพ หรือจำนวนเดิมให้เหมาะสมยิ่งขึ้น"
+    ],
+    "answer": 2,
+    "explanation": "“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。\n其他释义对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n其他释义对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。",
+    "relatedIds": [
+      "v-3470"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3508-en",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto formulate or draw up a plan, rule, policy, or standard",
+    "options": [
+      "制定",
+      "协调",
+      "坚持",
+      "解决"
+    ],
+    "answer": 0,
+    "explanation": "答案是“制定”：经过研究和讨论，确定计划、规则、政策等内容。\n“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。\n“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+    "relatedIds": [
+      "v-3508"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3508-en-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“制定”最准确的英文释义：",
+    "options": [
+      "to formulate or draw up a plan, rule, policy, or standard",
+      "to coordinate people, departments, or activities; harmonious or well matched",
+      "to persist in doing something or stand by a position despite difficulties",
+      "to solve a problem or resolve a difficulty or disagreement"
+    ],
+    "answer": 0,
+    "explanation": "“制定”：经过研究和讨论，确定计划、规则、政策等内容。\n其他释义对应“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n其他释义对应“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。\n其他释义对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+    "relatedIds": [
+      "v-3508"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3508-th",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nจัดทำหรือกำหนดแผน กฎ นโยบาย หรือมาตรฐานหลังจากศึกษาและพิจารณาแล้ว",
+    "options": [
+      "制定",
+      "协调",
+      "坚持",
+      "解决"
+    ],
+    "answer": 0,
+    "explanation": "答案是“制定”：经过研究和讨论，确定计划、规则、政策等内容。\n“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。\n“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+    "relatedIds": [
+      "v-3508"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3508-th-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“制定”最准确的泰语释义：",
+    "options": [
+      "จัดทำหรือกำหนดแผน กฎ นโยบาย หรือมาตรฐานหลังจากศึกษาและพิจารณาแล้ว",
+      "ประสานให้คน หน่วยงาน หรือกิจกรรมทำงานร่วมกัน หรือมีความสอดคล้องกลมกลืน",
+      "ทำสิ่งใดต่อเนื่องแม้มีอุปสรรค หรือยืนหยัดในความคิดเห็นของตน",
+      "แก้ปัญหาหรือข้อขัดแย้งให้ได้ผลที่เหมาะสม"
+    ],
+    "answer": 0,
+    "explanation": "“制定”：经过研究和讨论，确定计划、规则、政策等内容。\n其他释义对应“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n其他释义对应“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。\n其他释义对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+    "relatedIds": [
+      "v-3508"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3516-en",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto carry out or implement a plan, order, regulation, or decision",
+    "options": [
+      "执行",
+      "改善",
+      "贡献",
+      "沟通"
+    ],
+    "answer": 0,
+    "explanation": "答案是“执行”：按照计划、命令、规定或决定去实际行动。\n“改善”：使原来不够好的情况、条件或关系变得更好。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+    "relatedIds": [
+      "v-3516"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3516-en-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“执行”最准确的英文释义：",
+    "options": [
+      "to carry out or implement a plan, order, regulation, or decision",
+      "to improve a condition, situation, or relationship",
+      "to contribute effort, knowledge, or resources; a contribution made to a cause or group",
+      "to communicate and exchange information or views to reach mutual understanding"
+    ],
+    "answer": 0,
+    "explanation": "“执行”：按照计划、命令、规定或决定去实际行动。\n其他释义对应“改善”：使原来不够好的情况、条件或关系变得更好。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+    "relatedIds": [
+      "v-3516"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3516-th",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nดำเนินการตามแผน คำสั่ง ข้อกำหนด หรือมติที่ได้กำหนดไว้",
+    "options": [
+      "执行",
+      "改善",
+      "贡献",
+      "沟通"
+    ],
+    "answer": 0,
+    "explanation": "答案是“执行”：按照计划、命令、规定或决定去实际行动。\n“改善”：使原来不够好的情况、条件或关系变得更好。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+    "relatedIds": [
+      "v-3516"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3516-th-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“执行”最准确的泰语释义：",
+    "options": [
+      "ดำเนินการตามแผน คำสั่ง ข้อกำหนด หรือมติที่ได้กำหนดไว้",
+      "ปรับปรุงสภาพ สถานการณ์ หรือความสัมพันธ์ให้ดีขึ้น",
+      "อุทิศแรงกาย ความรู้ หรือทรัพยากรให้ส่วนรวมหรือกิจการ และหมายถึงผลงานจากการอุทิศนั้น",
+      "สื่อสารแลกเปลี่ยนข้อมูลหรือความคิดเห็นเพื่อให้เข้าใจกัน"
+    ],
+    "answer": 0,
+    "explanation": "“执行”：按照计划、命令、规定或决定去实际行动。\n其他释义对应“改善”：使原来不够好的情况、条件或关系变得更好。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+    "relatedIds": [
+      "v-3516"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3557-en",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\ngradually; little by little over time",
+    "options": [
+      "观点",
+      "逐渐",
+      "实践",
+      "调整"
+    ],
+    "answer": 1,
+    "explanation": "答案是“逐渐”：表示情况随着时间一点一点地发生变化。\n“观点”：一个人对某件事或某个问题所持的看法。\n“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n“调整”：根据需要改变原有的安排、状态或数量，使之更合适。",
+    "relatedIds": [
+      "v-3557"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3557-en-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“逐渐”最准确的英文释义：",
+    "options": [
+      "a view, opinion, or standpoint on a particular issue",
+      "gradually; little by little over time",
+      "practice: applying ideas or knowledge in real action to gain experience or test understanding",
+      "to adjust or modify an existing arrangement, condition, or amount to make it more suitable"
+    ],
+    "answer": 1,
+    "explanation": "“逐渐”：表示情况随着时间一点一点地发生变化。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。\n其他释义对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n其他释义对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。",
+    "relatedIds": [
+      "v-3557"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3557-th",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nค่อย ๆ เปลี่ยนแปลงไปทีละน้อยตามเวลา",
+    "options": [
+      "观点",
+      "逐渐",
+      "实践",
+      "调整"
+    ],
+    "answer": 1,
+    "explanation": "答案是“逐渐”：表示情况随着时间一点一点地发生变化。\n“观点”：一个人对某件事或某个问题所持的看法。\n“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n“调整”：根据需要改变原有的安排、状态或数量，使之更合适。",
+    "relatedIds": [
+      "v-3557"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-3557-th-reverse",
+    "level": 5,
+    "type": "vocabulary",
+    "prompt": "请选择“逐渐”最准确的泰语释义：",
+    "options": [
+      "ความคิดเห็นหรือมุมมองที่มีต่อเรื่องหรือปัญหาใดปัญหาหนึ่ง",
+      "ค่อย ๆ เปลี่ยนแปลงไปทีละน้อยตามเวลา",
+      "การปฏิบัติจริงโดยนำความคิดหรือความรู้ไปใช้เพื่อหาประสบการณ์หรือทดสอบความเข้าใจ",
+      "ปรับเปลี่ยนแผน สภาพ หรือจำนวนเดิมให้เหมาะสมยิ่งขึ้น"
+    ],
+    "answer": 1,
+    "explanation": "“逐渐”：表示情况随着时间一点一点地发生变化。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。\n其他释义对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n其他释义对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。",
+    "relatedIds": [
+      "v-3557"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 5
+    }
+  },
+  {
+    "id": "practice-v-4972-en",
+    "level": 6,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto safeguard rights, relationships, or order; to maintain equipment or a system",
+    "options": [
+      "维护",
+      "贡献",
+      "沟通",
+      "观点"
+    ],
+    "answer": 0,
+    "explanation": "答案是“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“观点”：一个人对某件事或某个问题所持的看法。",
+    "relatedIds": [
+      "v-4972"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 6
+    }
+  },
+  {
+    "id": "practice-v-4972-en-reverse",
+    "level": 6,
+    "type": "vocabulary",
+    "prompt": "请选择“维护”最准确的英文释义：",
+    "options": [
+      "to safeguard rights, relationships, or order; to maintain equipment or a system",
+      "to contribute effort, knowledge, or resources; a contribution made to a cause or group",
+      "to communicate and exchange information or views to reach mutual understanding",
+      "a view, opinion, or standpoint on a particular issue"
+    ],
+    "answer": 0,
+    "explanation": "“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。",
+    "relatedIds": [
+      "v-4972"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 6
+    }
+  },
+  {
+    "id": "practice-v-4972-th",
+    "level": 6,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nปกป้องสิทธิ ความสัมพันธ์ หรือระเบียบ และหมายถึงการบำรุงรักษาอุปกรณ์หรือระบบให้ใช้งานได้ตามปกติ",
+    "options": [
+      "维护",
+      "贡献",
+      "沟通",
+      "观点"
+    ],
+    "answer": 0,
+    "explanation": "答案是“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“观点”：一个人对某件事或某个问题所持的看法。",
+    "relatedIds": [
+      "v-4972"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 6
+    }
+  },
+  {
+    "id": "practice-v-4972-th-reverse",
+    "level": 6,
+    "type": "vocabulary",
+    "prompt": "请选择“维护”最准确的泰语释义：",
+    "options": [
+      "ปกป้องสิทธิ ความสัมพันธ์ หรือระเบียบ และหมายถึงการบำรุงรักษาอุปกรณ์หรือระบบให้ใช้งานได้ตามปกติ",
+      "อุทิศแรงกาย ความรู้ หรือทรัพยากรให้ส่วนรวมหรือกิจการ และหมายถึงผลงานจากการอุทิศนั้น",
+      "สื่อสารแลกเปลี่ยนข้อมูลหรือความคิดเห็นเพื่อให้เข้าใจกัน",
+      "ความคิดเห็นหรือมุมมองที่มีต่อเรื่องหรือปัญหาใดปัญหาหนึ่ง"
+    ],
+    "answer": 0,
+    "explanation": "“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。",
+    "relatedIds": [
+      "v-4972"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 6
+    }
+  },
+  {
+    "id": "practice-v-5048-en",
+    "level": 6,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下英文释义的中文词语：\nto coordinate people, departments, or activities; harmonious or well matched",
+    "options": [
+      "协调",
+      "负责",
+      "积极",
+      "适合"
+    ],
+    "answer": 0,
+    "explanation": "答案是“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "relatedIds": [
+      "v-5048"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "wordLevel": 6
+    }
+  },
+  {
+    "id": "practice-v-5048-en-reverse",
+    "level": 6,
+    "type": "vocabulary",
+    "prompt": "请选择“协调”最准确的英文释义：",
+    "options": [
+      "to coordinate people, departments, or activities; harmonious or well matched",
+      "to be responsible for or in charge of something; conscientious and responsible",
+      "active, enthusiastic, or proactive; positive in effect or significance",
+      "to suit or be suitable for a person, purpose, or situation"
+    ],
+    "answer": 0,
+    "explanation": "“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n其他释义对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n其他释义对应“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "relatedIds": [
+      "v-5048"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "en",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 6
+    }
+  },
+  {
+    "id": "practice-v-5048-th",
+    "level": 6,
+    "type": "vocabulary",
+    "prompt": "请选择符合以下泰语释义的中文词语：\nประสานให้คน หน่วยงาน หรือกิจกรรมทำงานร่วมกัน หรือมีความสอดคล้องกลมกลืน",
+    "options": [
+      "协调",
+      "负责",
+      "积极",
+      "适合"
+    ],
+    "answer": 0,
+    "explanation": "答案是“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "relatedIds": [
+      "v-5048"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "wordLevel": 6
+    }
+  },
+  {
+    "id": "practice-v-5048-th-reverse",
+    "level": 6,
+    "type": "vocabulary",
+    "prompt": "请选择“协调”最准确的泰语释义：",
+    "options": [
+      "ประสานให้คน หน่วยงาน หรือกิจกรรมทำงานร่วมกัน หรือมีความสอดคล้องกลมกลืน",
+      "รับผิดชอบหรือดูแลงานใดงานหนึ่ง และใช้บรรยายคนที่ทำงานอย่างรับผิดชอบ",
+      "กระตือรือร้นและลงมือทำอย่างตั้งใจ หรือมีผลและความหมายในทางบวก",
+      "เหมาะสมกับบุคคล จุดประสงค์ หรือสถานการณ์"
+    ],
+    "answer": 0,
+    "explanation": "“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n其他释义对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n其他释义对应“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "relatedIds": [
+      "v-5048"
+    ],
+    "sourceKind": "original",
+    "generatedBy": "authored-gloss-choice-v1",
+    "source": {
+      "kind": "authored-gloss",
+      "language": "th",
+      "direction": "Chinese-to-meaning",
+      "wordLevel": 6
+    }
+  }
+]

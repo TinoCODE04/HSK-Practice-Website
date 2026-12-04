@@ -1,0 +1,3937 @@
+[
+  {
+    "id": "g6-001-f-03d7d7b01b",
+    "topicId": "g6-001",
+    "level": 6,
+    "sourceForm": "超—",
+    "title": "超—：超过一般标准",
+    "pattern": "超+名词/形容词性语素",
+    "zh": "类前缀“超—”表示超过某种标准或达到很高程度，常构成科技、经济等领域的词；不能任意加在所有词前。",
+    "en": "The prefix-like 超— means beyond a standard or at an exceptionally high degree. It forms established words and cannot be freely added to every word.",
+    "th": "หน่วยคำเติมหน้า 超— หมายถึงเกินเกณฑ์หรือมีระดับสูงมาก ใช้สร้างคำที่มีการใช้จริง ไม่สามารถเติมหน้าทุกคำได้",
+    "examples": [
+      {
+        "zh": "这种材料在超低温环境下仍能保持弹性。",
+        "en": "This material remains flexible even in an extremely low-temperature environment.",
+        "th": "วัสดุชนิดนี้ยังคงยืดหยุ่นได้แม้ในสภาพแวดล้อมที่มีอุณหภูมิต่ำมาก",
+        "focus": [
+          "超低温"
+        ]
+      },
+      {
+        "zh": "这座城市正在建设一条超高速铁路。",
+        "en": "The city is building an ultra-high-speed railway.",
+        "th": "เมืองนี้กำลังก่อสร้างทางรถไฟความเร็วสูงพิเศษสายหนึ่ง",
+        "focus": [
+          "超高速"
+        ]
+      },
+      {
+        "zh": "这台相机能拍摄超高清的视频。",
+        "en": "This camera can record ultra-high-definition video.",
+        "th": "กล้องนี้สามารถถ่ายวิดีโอความละเอียดสูงพิเศษได้",
+        "focus": [
+          "超高清"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-001-f-7da1807256",
+    "topicId": "g6-001",
+    "level": 6,
+    "sourceForm": "多—",
+    "title": "多—：具有多种或多个",
+    "pattern": "多+名词性语素",
+    "zh": "类前缀“多—”表示组成、功能或方面不止一种，常构成修饰名词的词语，如“多功能”；区别于单纯表示数量的“很多”。",
+    "en": "The prefix-like 多— forms words meaning multi- or many-sided, such as 多功能. It describes multiple features or components rather than simply saying “a lot.”",
+    "th": "หน่วยคำเติมหน้า 多— สร้างคำที่หมายถึงหลายรูปแบบ หลายหน้าที่ หรือหลายด้าน เช่น 多功能 ต่างจากการบอกปริมาณว่า 很多",
+    "examples": [
+      {
+        "zh": "图书馆提供多语言的借书指南。",
+        "en": "The library provides a multilingual borrowing guide.",
+        "th": "ห้องสมุดมีคู่มือการยืมหนังสือหลายภาษา",
+        "focus": [
+          "多语言"
+        ]
+      },
+      {
+        "zh": "我们买了一台多功能打印机。",
+        "en": "We bought a multifunction printer.",
+        "th": "เราซื้อเครื่องพิมพ์อเนกประสงค์มาหนึ่งเครื่อง",
+        "focus": [
+          "多功能"
+        ]
+      },
+      {
+        "zh": "这个项目需要多学科团队共同研究。",
+        "en": "This project requires joint research by a multidisciplinary team.",
+        "th": "โครงการนี้ต้องใช้ทีมจากหลายสาขาวิชาร่วมกันวิจัย",
+        "focus": [
+          "多学科"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-001-f-6848808025",
+    "topicId": "g6-001",
+    "level": 6,
+    "sourceForm": "反—",
+    "title": "反—：反对某种事物",
+    "pattern": "反+名词性语素",
+    "zh": "类前缀“反—”可构成表示反对、防止某种现象的词，常用于立场、行动或政策名称，如“反腐败”。",
+    "en": "The prefix-like 反— forms words for opposition to or prevention of a phenomenon, often in names of positions, campaigns or policies.",
+    "th": "หน่วยคำเติมหน้า 反— สร้างคำที่แสดงการต่อต้านหรือป้องกันปรากฏการณ์หนึ่ง มักใช้กับจุดยืน การรณรงค์ หรือนโยบาย",
+    "examples": [
+      {
+        "zh": "学校举行了反欺凌主题班会。",
+        "en": "The school held a class meeting on preventing bullying.",
+        "th": "โรงเรียนจัดกิจกรรมประจำชั้นในหัวข้อการต่อต้านการกลั่นแกล้ง",
+        "focus": [
+          "反欺凌"
+        ]
+      },
+      {
+        "zh": "这份报告介绍了反垄断调查的进展。",
+        "en": "This report describes the progress of the antitrust investigation.",
+        "th": "รายงานนี้อธิบายความคืบหน้าของการสอบสวนการผูกขาด",
+        "focus": [
+          "反垄断"
+        ]
+      },
+      {
+        "zh": "许多市民参加了反战游行。",
+        "en": "Many residents took part in an anti-war march.",
+        "th": "ประชาชนจำนวนมากเข้าร่วมการเดินขบวนต่อต้านสงคราม",
+        "focus": [
+          "反战"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-001-f-9eb2432612",
+    "topicId": "g6-001",
+    "level": 6,
+    "sourceForm": "无—",
+    "title": "无—：没有某种成分或条件",
+    "pattern": "无+名词性语素",
+    "zh": "类前缀“无—”表示不含、不需要或不存在某种事物，构成“无糖、无人”等词；具体意义由后面的语素决定。",
+    "en": "The prefix-like 无— means free of, without or not requiring something. Its exact interpretation depends on the following element.",
+    "th": "หน่วยคำเติมหน้า 无— หมายถึงไม่มี ปราศจาก หรือไม่ต้องใช้สิ่งหนึ่ง ความหมายเฉพาะขึ้นอยู่กับหน่วยคำที่ตามมา",
+    "examples": [
+      {
+        "zh": "这家咖啡店也提供无糖饮料。",
+        "en": "This café also serves sugar-free drinks.",
+        "th": "ร้านกาแฟนี้มีเครื่องดื่มไม่มีน้ำตาลด้วย",
+        "focus": [
+          "无糖"
+        ]
+      },
+      {
+        "zh": "港口正在试用无人运输车。",
+        "en": "The port is testing driverless transport vehicles.",
+        "th": "ท่าเรือกำลังทดลองใช้รถขนส่งไร้คนขับ",
+        "focus": [
+          "无人"
+        ]
+      },
+      {
+        "zh": "旅客可以通过无接触方式办理入住。",
+        "en": "Travelers can check in using a contactless process.",
+        "th": "ผู้เดินทางสามารถเช็กอินด้วยวิธีไร้การสัมผัสได้",
+        "focus": [
+          "无接触"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-001-f-f901dc509c",
+    "topicId": "g6-001",
+    "level": 6,
+    "sourceForm": "亚—",
+    "title": "亚—：次一级或接近某类别",
+    "pattern": "亚+名词性语素",
+    "zh": "类前缀“亚—”表示次一级或接近而未完全达到某类别，如“亚热带、亚健康”；这些词有固定含义，不能按字面任意创造。",
+    "en": "The prefix-like 亚— marks a subordinate category or a state approaching a category, as in “subtropical” and 亚健康. Such words have established meanings.",
+    "th": "หน่วยคำเติมหน้า 亚— แสดงระดับรองหรือสภาพที่ใกล้เคียงประเภทหนึ่ง เช่น กึ่งเขตร้อนและภาวะสุขภาพก้ำกึ่ง คำเหล่านี้มีความหมายเฉพาะ",
+    "examples": [
+      {
+        "zh": "这种植物适合在亚热带地区生长。",
+        "en": "This plant grows well in subtropical regions.",
+        "th": "พืชชนิดนี้เหมาะกับการเติบโตในเขตกึ่งร้อน",
+        "focus": [
+          "亚热带"
+        ]
+      },
+      {
+        "zh": "影片展示了亚寒带森林的四季变化。",
+        "en": "The film shows seasonal changes in subarctic forests.",
+        "th": "ภาพยนตร์แสดงการเปลี่ยนแปลงของป่าในเขตกึ่งหนาวตลอดสี่ฤดู",
+        "focus": [
+          "亚寒带"
+        ]
+      },
+      {
+        "zh": "这篇文章讨论了人们常说的亚健康状态。",
+        "en": "This article discusses what people commonly call a suboptimal state of health.",
+        "th": "บทความนี้อภิปรายภาวะสุขภาพก้ำกึ่งที่คนมักเรียกกัน",
+        "focus": [
+          "亚健康"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-001-f-82e9c523cd",
+    "topicId": "g6-001",
+    "level": 6,
+    "sourceForm": "准—",
+    "title": "准—：即将或接近成为",
+    "pattern": "准+身份/资格名词",
+    "zh": "类前缀“准—”表示即将获得某种身份，或接近某种资格、标准；它不等于已经正式取得该身份。",
+    "en": "The prefix-like 准— describes someone about to gain a status, or something approaching a qualification or standard. The full status has not necessarily been attained.",
+    "th": "หน่วยคำเติมหน้า 准— หมายถึงผู้ที่กำลังจะได้สถานะหนึ่ง หรือใกล้เคียงคุณสมบัติหรือมาตรฐานนั้น ยังไม่จำเป็นต้องได้รับสถานะอย่างเป็นทางการ",
+    "examples": [
+      {
+        "zh": "这些准大学生正在了解校园生活。",
+        "en": "These soon-to-be university students are learning about campus life.",
+        "th": "นักศึกษามหาวิทยาลัยในอนาคตเหล่านี้กำลังเรียนรู้เรื่องชีวิตในมหาวิทยาลัย",
+        "focus": [
+          "准大学生"
+        ]
+      },
+      {
+        "zh": "社区为准妈妈们开设了育儿课程。",
+        "en": "The community offers parenting classes for expectant mothers.",
+        "th": "ชุมชนเปิดหลักสูตรการเลี้ยงลูกให้คุณแม่ที่กำลังตั้งครรภ์",
+        "focus": [
+          "准妈妈"
+        ]
+      },
+      {
+        "zh": "这位准新郎亲手设计了婚礼请柬。",
+        "en": "The groom-to-be designed the wedding invitations himself.",
+        "th": "ว่าที่เจ้าบ่าวคนนี้ออกแบบการ์ดเชิญงานแต่งด้วยตัวเอง",
+        "focus": [
+          "准新郎"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-002-f-acf4462995",
+    "topicId": "g6-002",
+    "level": 6,
+    "sourceForm": "—化",
+    "title": "—化：成为某种状态",
+    "pattern": "名词/形容词性语素+化",
+    "zh": "类后缀“—化”表示变成某种状态或使其具有某种性质，常组成动词；“数字化”等也可作名词性修饰语。",
+    "en": "The suffix-like —化 forms words for becoming a state or giving something a particular quality. These are often verbs, though forms such as 数字化 can also modify nouns.",
+    "th": "หน่วยคำเติมท้าย —化 สร้างคำที่หมายถึงการเปลี่ยนเป็นสภาพหนึ่งหรือทำให้มีคุณสมบัตินั้น มักเป็นคำกริยา และบางคำใช้ขยายคำนามได้",
+    "examples": [
+      {
+        "zh": "图书馆正在把旧报纸数字化。",
+        "en": "The library is digitizing old newspapers.",
+        "th": "ห้องสมุดกำลังแปลงหนังสือพิมพ์เก่าเป็นดิจิทัล",
+        "focus": [
+          "数字化"
+        ]
+      },
+      {
+        "zh": "我们需要简化申请手续。",
+        "en": "We need to simplify the application procedure.",
+        "th": "เราจำเป็นต้องทำขั้นตอนการสมัครให้ง่ายขึ้น",
+        "focus": [
+          "简化"
+        ]
+      },
+      {
+        "zh": "这条生产线已经实现自动化。",
+        "en": "This production line has already been automated.",
+        "th": "สายการผลิตนี้เปลี่ยนเป็นระบบอัตโนมัติแล้ว",
+        "focus": [
+          "自动化"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-002-f-8597cb728b",
+    "topicId": "g6-002",
+    "level": 6,
+    "sourceForm": "—式",
+    "title": "—式：方式与样式",
+    "pattern": "名词/动词性语素+式",
+    "zh": "类后缀“—式”表示某种样式、方式或类型，组成的词常在名词前作定语，如“开放式厨房”。",
+    "en": "The suffix-like —式 marks a style, format or mode. The resulting word often modifies a following noun, as in “open-plan kitchen.”",
+    "th": "หน่วยคำเติมท้าย —式 แสดงรูปแบบ ลักษณะ หรือวิธี คำที่ได้มักวางหน้าคำนามเพื่อขยาย เช่น ครัวแบบเปิด",
+    "examples": [
+      {
+        "zh": "这套房子采用开放式厨房设计。",
+        "en": "This apartment has an open-plan kitchen design.",
+        "th": "อพาร์ตเมนต์นี้ใช้การออกแบบครัวแบบเปิด",
+        "focus": [
+          "开放式"
+        ]
+      },
+      {
+        "zh": "博物馆增加了互动式展览。",
+        "en": "The museum has added interactive exhibitions.",
+        "th": "พิพิธภัณฑ์เพิ่มนิทรรศการแบบมีปฏิสัมพันธ์",
+        "focus": [
+          "互动式"
+        ]
+      },
+      {
+        "zh": "公司提供一站式维修服务。",
+        "en": "The company provides a one-stop repair service.",
+        "th": "บริษัทให้บริการซ่อมแบบครบวงจรในที่เดียว",
+        "focus": [
+          "一站式"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-002-f-ba3c2bcd77",
+    "topicId": "g6-002",
+    "level": 6,
+    "sourceForm": "—型",
+    "title": "—型：具有某类特点",
+    "pattern": "名词/形容词性语素+型",
+    "zh": "类后缀“—型”用于划分具有共同特征的类型，常构成修饰人的发展方向、产品或机构的词。",
+    "en": "The suffix-like —型 classifies something by a defining feature, often in words describing people, products or organizations.",
+    "th": "หน่วยคำเติมท้าย —型 ใช้จัดประเภทตามลักษณะร่วม มักสร้างคำที่ขยายคน ผลิตภัณฑ์ หรือองค์กร",
+    "examples": [
+      {
+        "zh": "这所学校重视培养应用型人才。",
+        "en": "This school emphasizes training professionals with practical skills.",
+        "th": "โรงเรียนนี้ให้ความสำคัญกับการพัฒนาบุคลากรที่เน้นการนำความรู้ไปใช้",
+        "focus": [
+          "应用型"
+        ]
+      },
+      {
+        "zh": "他们开发了一款节能型空调。",
+        "en": "They developed an energy-efficient air conditioner.",
+        "th": "พวกเขาพัฒนาเครื่องปรับอากาศแบบประหยัดพลังงานรุ่นหนึ่ง",
+        "focus": [
+          "节能型"
+        ]
+      },
+      {
+        "zh": "当地正在支持创新型企业的发展。",
+        "en": "The local area is supporting the growth of innovation-driven businesses.",
+        "th": "ท้องถิ่นกำลังสนับสนุนการเติบโตของธุรกิจที่ขับเคลื่อนด้วยนวัตกรรม",
+        "focus": [
+          "创新型"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-002-f-eb6f2e95b0",
+    "topicId": "g6-002",
+    "level": 6,
+    "sourceForm": "—性",
+    "title": "—性：性质与可能性",
+    "pattern": "名词/形容词性语素+性",
+    "zh": "类后缀“—性”构成表示性质、程度或可能性的抽象名词，如“安全性、可行性”，常与“提高、具有”等搭配。",
+    "en": "The suffix-like —性 forms abstract nouns for a quality, degree or possibility, such as safety and feasibility. They often follow verbs such as 提高 or 具有.",
+    "th": "หน่วยคำเติมท้าย —性 สร้างคำนามนามธรรมเกี่ยวกับคุณสมบัติ ระดับ หรือความเป็นไปได้ เช่น ความปลอดภัยและความเป็นไปได้ในการปฏิบัติ",
+    "examples": [
+      {
+        "zh": "工程师正在测试设备的安全性。",
+        "en": "The engineers are testing the safety of the equipment.",
+        "th": "วิศวกรกำลังทดสอบความปลอดภัยของอุปกรณ์",
+        "focus": [
+          "安全性"
+        ]
+      },
+      {
+        "zh": "这个方案的可行性还需要讨论。",
+        "en": "The feasibility of this plan still needs discussion.",
+        "th": "ความเป็นไปได้ในการดำเนินแผนนี้ยังต้องหารือกัน",
+        "focus": [
+          "可行性"
+        ]
+      },
+      {
+        "zh": "志愿活动能增强学生的主动性。",
+        "en": "Volunteer work can help students become more proactive.",
+        "th": "กิจกรรมอาสาช่วยเพิ่มความกระตือรือร้นในการริเริ่มของนักเรียนได้",
+        "focus": [
+          "主动性"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-003-f-a1d85120f3",
+    "topicId": "g6-003",
+    "level": 6,
+    "sourceForm": "人家",
+    "title": "人家：别人或亲昵的自称",
+    "pattern": "人家+谓语 / 指称对象+人家+谓语",
+    "zh": "“人家”在口语中可指别人或已知的第三者；也可作带亲昵、撒娇语气的自称，此时依赖关系和语境，不宜用于正式自我介绍。",
+    "en": "In speech, 人家 can refer to other people or a known third person. It can also mean “I” in an intimate or coy tone, depending on the relationship and context.",
+    "th": "ในภาษาพูด 人家 อาจหมายถึงคนอื่นหรือบุคคลที่สามที่รู้กันอยู่แล้ว และอาจใช้แทนตัวเองแบบสนิทหรืออ้อน ต้องดูความสัมพันธ์และบริบท",
+    "examples": [
+      {
+        "zh": "别总拿自己跟人家比，每个人都有自己的进度。",
+        "en": "Do not keep comparing yourself with others; everyone moves at their own pace.",
+        "th": "อย่าเปรียบเทียบตัวเองกับคนอื่นอยู่เรื่อย ทุกคนมีจังหวะของตัวเอง",
+        "focus": [
+          "跟人家比"
+        ]
+      },
+      {
+        "zh": "小周已经请过假了，人家今天不会来开会。",
+        "en": "Xiao Zhou has already taken leave; he will not be at the meeting today.",
+        "th": "เสี่ยวโจวลางานไว้แล้ว วันนี้เขาจะไม่มาประชุม",
+        "focus": [
+          "人家今天不会来"
+        ]
+      },
+      {
+        "zh": "她拉着姐姐的手说：“人家也想跟你一起去嘛。”",
+        "en": "Holding her older sister’s hand, she said coyly, “I want to go with you too.”",
+        "th": "เธอจับมือพี่สาวแล้วพูดอ้อนว่า “หนูก็อยากไปกับพี่ด้วยนี่นา”",
+        "focus": [
+          "人家也想"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-004-f-c68871aa95",
+    "topicId": "g6-004",
+    "level": 6,
+    "sourceForm": "串",
+    "title": "串：成串的物品",
+    "pattern": "数词+串+名词",
+    "zh": "名量词“串”用于连在一起或穿在一起的一组东西，如葡萄、钥匙、糖葫芦；重点是物品成串。",
+    "en": "串 counts things joined or threaded together, such as bunches of grapes, sets of keys and skewers of candied fruit.",
+    "th": "ลักษณนาม 串 ใช้นับสิ่งที่เชื่อม ร้อย หรืออยู่รวมเป็นพวง เช่น องุ่น กุญแจ และผลไม้เสียบไม้",
+    "examples": [
+      {
+        "zh": "桌上放着两串葡萄，洗好后就能吃。",
+        "en": "There are two bunches of grapes on the table; they can be eaten after washing.",
+        "th": "บนโต๊ะมีองุ่นสองพวง ล้างแล้วก็กินได้",
+        "focus": [
+          "两串葡萄"
+        ]
+      },
+      {
+        "zh": "我在楼梯口捡到了一串钥匙。",
+        "en": "I found a set of keys by the stairs.",
+        "th": "ฉันเก็บกุญแจได้หนึ่งพวงตรงทางขึ้นบันได",
+        "focus": [
+          "一串钥匙"
+        ]
+      },
+      {
+        "zh": "孩子举着一串糖葫芦，笑得很开心。",
+        "en": "The child held up a skewer of candied hawthorn with a happy smile.",
+        "th": "เด็กชูถังหูลู่หนึ่งไม้และยิ้มอย่างมีความสุข",
+        "focus": [
+          "一串糖葫芦"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-004-f-222b650c77",
+    "topicId": "g6-004",
+    "level": 6,
+    "sourceForm": "滴",
+    "title": "滴：少量液体",
+    "pattern": "数词+滴+液体名词",
+    "zh": "名量词“滴”用于液体落下或聚成的小点，可计量水、油等；不能代替表示整杯或整瓶的量词。",
+    "en": "滴 counts small drops of liquid such as water or oil. It does not measure a whole glass or bottle.",
+    "th": "ลักษณนาม 滴 ใช้นับหยดของเหลว เช่น น้ำหรือน้ำมัน ไม่ได้ใช้แทนปริมาณทั้งแก้วหรือทั้งขวด",
+    "examples": [
+      {
+        "zh": "叶尖上挂着一滴露水。",
+        "en": "A drop of dew hangs from the tip of the leaf.",
+        "th": "มีหยดน้ำค้างหนึ่งหยดเกาะอยู่ที่ปลายใบ",
+        "focus": [
+          "一滴露水"
+        ]
+      },
+      {
+        "zh": "请在温水中加入两滴食用色素。",
+        "en": "Please add two drops of food coloring to the warm water.",
+        "th": "กรุณาเติมสีผสมอาหารสองหยดลงในน้ำอุ่น",
+        "focus": [
+          "两滴食用色素"
+        ]
+      },
+      {
+        "zh": "他不小心把几滴墨水洒在了桌上。",
+        "en": "He accidentally spilled a few drops of ink on the table.",
+        "th": "เขาทำหมึกหกลงบนโต๊ะสองสามหยดโดยไม่ตั้งใจ",
+        "focus": [
+          "几滴墨水"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-004-f-565a2781a7",
+    "topicId": "g6-004",
+    "level": 6,
+    "sourceForm": "枝",
+    "title": "枝：带枝的花与细长物",
+    "pattern": "数词+枝+名词",
+    "zh": "名量词“枝”常用于带枝的花、树枝等细长物；此处是量词，不是“树枝”中的名词语素。",
+    "en": "The classifier 枝 commonly counts flowers on stems, branches and similar slender objects. Here it is a classifier rather than the noun element in 树枝.",
+    "th": "ลักษณนาม 枝 มักใช้กับดอกไม้ที่มีก้าน กิ่งไม้ และสิ่งเรียวยาว ในที่นี้เป็นลักษณนาม ไม่ใช่ส่วนคำนามในคำว่า 树枝",
+    "examples": [
+      {
+        "zh": "她把一枝玫瑰插进了花瓶。",
+        "en": "She put a single rose in the vase.",
+        "th": "เธอปักกุหลาบหนึ่งก้านลงในแจกัน",
+        "focus": [
+          "一枝玫瑰"
+        ]
+      },
+      {
+        "zh": "窗边的瓶子里有三枝梅花。",
+        "en": "There are three sprigs of plum blossom in the vase by the window.",
+        "th": "ในแจกันริมหน้าต่างมีกิ่งดอกเหมยสามกิ่ง",
+        "focus": [
+          "三枝梅花"
+        ]
+      },
+      {
+        "zh": "园丁剪下两枝柳条，用来编小篮子。",
+        "en": "The gardener cut two willow twigs to weave a small basket.",
+        "th": "คนสวนตัดกิ่งหลิวสองกิ่งเพื่อใช้สานตะกร้าใบเล็ก",
+        "focus": [
+          "两枝柳条"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-004-f-ac91fc11e9",
+    "topicId": "g6-004",
+    "level": 6,
+    "sourceForm": "扇",
+    "title": "扇：门窗等平面物",
+    "pattern": "数词+扇+门/窗等",
+    "zh": "名量词“扇”读shàn，常用于门、窗及屏风等平面物；不要与动词“扇风”的shān混淆。",
+    "en": "The classifier 扇 (shàn) counts doors, windows and similar flat objects. Distinguish it from the verb 扇 (shān), “to fan.”",
+    "th": "ลักษณนาม 扇 อ่านว่า shàn ใช้นับประตู หน้าต่าง และสิ่งแบนคล้ายกัน ต่างจากคำกริยา 扇 อ่านว่า shān ที่แปลว่าพัด",
+    "examples": [
+      {
+        "zh": "走廊尽头有一扇木门。",
+        "en": "There is a wooden door at the end of the corridor.",
+        "th": "สุดทางเดินมีประตูไม้หนึ่งบาน",
+        "focus": [
+          "一扇木门"
+        ]
+      },
+      {
+        "zh": "请把教室里的两扇窗打开。",
+        "en": "Please open the two windows in the classroom.",
+        "th": "กรุณาเปิดหน้าต่างสองบานในห้องเรียน",
+        "focus": [
+          "两扇窗"
+        ]
+      },
+      {
+        "zh": "这间老屋的四扇门都保留着原来的花纹。",
+        "en": "All four doors of this old house retain their original carved patterns.",
+        "th": "ประตูทั้งสี่บานของบ้านเก่าหลังนี้ยังคงลวดลายดั้งเดิมไว้",
+        "focus": [
+          "四扇门"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-004-f-70f34813e6",
+    "topicId": "g6-004",
+    "level": 6,
+    "sourceForm": "卷1",
+    "title": "卷（juǎn）：卷起来的物品",
+    "pattern": "数词+卷（juǎn）+名词",
+    "zh": "名量词“卷”读juǎn，用于卷成圆筒状的纸、胶带、胶卷等；与计算书卷的juàn读音和用法不同。",
+    "en": "卷 (juǎn) counts rolls of material such as paper, tape or film. It differs in pronunciation and use from 卷 (juàn), which counts book volumes.",
+    "th": "ลักษณนาม 卷 อ่านว่า juǎn ใช้นับสิ่งที่ม้วนเป็นทรงกระบอก เช่น กระดาษ เทป หรือฟิล์ม ต่างจาก juàn ที่ใช้นับเล่มหนังสือ",
+    "examples": [
+      {
+        "zh": "仓库里还剩三卷包装纸。",
+        "en": "There are three rolls of wrapping paper left in the storeroom.",
+        "th": "ในห้องเก็บของยังเหลือกระดาษห่อของสามม้วน",
+        "focus": [
+          "三卷包装纸"
+        ]
+      },
+      {
+        "zh": "搬家前，我买了两卷胶带封箱。",
+        "en": "Before moving, I bought two rolls of tape to seal the boxes.",
+        "th": "ก่อนย้ายบ้าน ฉันซื้อเทปสองม้วนมาปิดกล่อง",
+        "focus": [
+          "两卷胶带"
+        ]
+      },
+      {
+        "zh": "摄影师把一卷胶卷装进了老相机。",
+        "en": "The photographer loaded a roll of film into the old camera.",
+        "th": "ช่างภาพใส่ฟิล์มหนึ่งม้วนลงในกล้องเก่า",
+        "focus": [
+          "一卷胶卷"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-004-f-67e97bcd78",
+    "topicId": "g6-004",
+    "level": 6,
+    "sourceForm": "卷2",
+    "title": "卷（juàn）：书的分卷",
+    "pattern": "数词+卷（juàn） / 第+数词+卷",
+    "zh": "名量词“卷”读juàn，用于书籍、典籍的分卷，常见于“一卷、上卷、第三卷”等；不用于一卷纸的卷状计量。",
+    "en": "卷 (juàn) counts volumes or divisions of books and classical works, including numbered volumes. It is distinct from rolls of paper, pronounced juǎn.",
+    "th": "ลักษณนาม 卷 อ่านว่า juàn ใช้นับเล่มหรือภาคที่แบ่งของหนังสือและตำราโบราณ รวมถึงเลขลำดับเล่ม ต่างจาก juǎn ที่นับม้วนกระดาษ",
+    "examples": [
+      {
+        "zh": "这部历史著作一共分为四卷。",
+        "en": "This historical work is divided into four volumes.",
+        "th": "หนังสือประวัติศาสตร์ชุดนี้แบ่งเป็นสี่เล่ม",
+        "focus": [
+          "四卷"
+        ]
+      },
+      {
+        "zh": "我刚读完这套小说的第一卷。",
+        "en": "I have just finished the first volume of this novel series.",
+        "th": "ฉันเพิ่งอ่านเล่มแรกของนิยายชุดนี้จบ",
+        "focus": [
+          "第一卷"
+        ]
+      },
+      {
+        "zh": "古籍修复师今天修好了两卷旧书。",
+        "en": "The book conservator finished restoring two volumes of old books today.",
+        "th": "วันนี้ผู้อนุรักษ์หนังสือโบราณซ่อมหนังสือเก่าเสร็จสองเล่ม",
+        "focus": [
+          "两卷旧书"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-004-f-2add44d3f7",
+    "topicId": "g6-004",
+    "level": 6,
+    "sourceForm": "番",
+    "title": "番：一段完整的行动或话语",
+    "pattern": "动词+一番+名词 / 一番+名词",
+    "zh": "动量词“番”常指经过一段过程的行动或话语，常用“一番、几番”，如“讨论一番、解释一番”；不宜替代所有“一次”。",
+    "en": "The action classifier 番 often measures a sustained round of activity or speech, as in discussing or explaining something at some length. It cannot replace every 一次.",
+    "th": "ลักษณนามกริยา 番 มักนับการกระทำหรือคำพูดที่มีขั้นตอนต่อเนื่องช่วงหนึ่ง เช่น การหารือหรืออธิบายอย่างละเอียด ไม่สามารถแทน 一次 ได้ทุกกรณี",
+    "examples": [
+      {
+        "zh": "大家讨论了一番，最后决定先做小规模试验。",
+        "en": "After a round of discussion, everyone decided to start with a small-scale trial.",
+        "th": "ทุกคนหารือกันอยู่พักหนึ่ง แล้วตัดสินใจเริ่มทดลองในขนาดเล็กก่อน",
+        "focus": [
+          "讨论了一番"
+        ]
+      },
+      {
+        "zh": "他仔细解释了一番，我才明白这条规定。",
+        "en": "Only after he explained it at some length did I understand the rule.",
+        "th": "เขาอธิบายอย่างละเอียดอยู่พักหนึ่ง ฉันจึงเข้าใจกฎข้อนี้",
+        "focus": [
+          "解释了一番"
+        ]
+      },
+      {
+        "zh": "出发前，我们认真准备了一番。",
+        "en": "We made thorough preparations before setting off.",
+        "th": "ก่อนออกเดินทาง เราเตรียมตัวกันอย่างจริงจังอยู่ช่วงหนึ่ง",
+        "focus": [
+          "准备了一番"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-005-f-2c16c43d04",
+    "topicId": "g6-005",
+    "level": 6,
+    "sourceForm": "特",
+    "title": "特：口语中的程度很高",
+    "pattern": "特+形容词/心理动词",
+    "zh": "程度副词“特”相当于口语的“特别、很”，放在形容词或心理动词前；此处不是“特殊、特产”中的构词语素。",
+    "en": "As a degree adverb, 特 is a colloquial equivalent of “very” or “especially,” preceding adjectives or mental-state verbs. This is separate from its use inside compounds.",
+    "th": "เมื่อเป็นคำวิเศษณ์บอกระดับ 特 เป็นภาษาพูดที่หมายถึงมากหรือเป็นพิเศษ วางหน้าคำคุณศัพท์หรือกริยาที่แสดงความรู้สึก ไม่ใช่ส่วนของคำประสม",
+    "examples": [
+      {
+        "zh": "今天的西瓜特甜，你尝一块。",
+        "en": "The watermelon is really sweet today; try a piece.",
+        "th": "แตงโมวันนี้หวานมาก ลองชิมสักชิ้นสิ",
+        "focus": [
+          "特甜"
+        ]
+      },
+      {
+        "zh": "孩子们特喜欢这位会讲故事的老师。",
+        "en": "The children really like this teacher, who tells great stories.",
+        "th": "เด็ก ๆ ชอบครูที่เล่าเรื่องเก่งคนนี้มาก",
+        "focus": [
+          "特喜欢"
+        ]
+      },
+      {
+        "zh": "这双鞋走长路也特舒服。",
+        "en": "These shoes are really comfortable even on long walks.",
+        "th": "รองเท้าคู่นี้ใส่เดินไกลก็ยังสบายมาก",
+        "focus": [
+          "特舒服"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-005-f-d34dcd629a",
+    "topicId": "g6-005",
+    "level": 6,
+    "sourceForm": "异常",
+    "title": "异常：程度格外高",
+    "pattern": "异常+形容词",
+    "zh": "程度副词“异常”表示程度特别高，语气较强，常见于书面描写；这里不作“发现异常”中表示异常情况的名词。",
+    "en": "As a degree adverb, 异常 means exceptionally or extremely, often in written descriptions. This is distinct from the noun meaning an irregularity.",
+    "th": "คำวิเศษณ์บอกระดับ 异常 หมายถึงอย่างยิ่งหรือมากเป็นพิเศษ น้ำเสียงค่อนข้างหนัก มักพบในภาษาเขียน ต่างจากคำนามที่หมายถึงความผิดปกติ",
+    "examples": [
+      {
+        "zh": "得知孩子平安，母亲异常激动。",
+        "en": "The mother was extremely moved when she learned her child was safe.",
+        "th": "เมื่อรู้ว่าลูกปลอดภัย แม่ก็ตื้นตันอย่างยิ่ง",
+        "focus": [
+          "异常激动"
+        ]
+      },
+      {
+        "zh": "暴风雨过后，山村异常安静。",
+        "en": "After the storm, the mountain village was exceptionally quiet.",
+        "th": "หลังพายุผ่านไป หมู่บ้านบนภูเขาเงียบสงบเป็นพิเศษ",
+        "focus": [
+          "异常安静"
+        ]
+      },
+      {
+        "zh": "这段山路异常陡峭，大家放慢了脚步。",
+        "en": "This stretch of mountain trail was extremely steep, so everyone slowed down.",
+        "th": "ทางขึ้นเขาช่วงนี้ชันมาก ทุกคนจึงเดินช้าลง",
+        "focus": [
+          "异常陡峭"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-005-f-1006cf0ff6",
+    "topicId": "g6-005",
+    "level": 6,
+    "sourceForm": "较为",
+    "title": "较为：较温和的程度判断",
+    "pattern": "较为+形容词",
+    "zh": "“较为”多用于书面语，表示相对而言达到某种程度，语气比“非常”温和；可有比较背景，但不必明说比较对象。",
+    "en": "较为 is a formal degree adverb meaning relatively or fairly. It is milder than 非常 and need not state an explicit comparison target.",
+    "th": "较为 เป็นคำวิเศษณ์บอกระดับที่มักใช้ในภาษาเขียน หมายถึงค่อนข้างหรือเมื่อเทียบแล้ว น้ำเสียงเบากว่า 非常 และไม่จำเป็นต้องระบุสิ่งที่ใช้เปรียบเทียบ",
+    "examples": [
+      {
+        "zh": "地铁站附近的交通较为便利。",
+        "en": "Transport near the metro station is fairly convenient.",
+        "th": "การเดินทางบริเวณใกล้สถานีรถไฟฟ้าค่อนข้างสะดวก",
+        "focus": [
+          "较为便利"
+        ]
+      },
+      {
+        "zh": "这份报告对原因作了较为详细的分析。",
+        "en": "This report provides a fairly detailed analysis of the causes.",
+        "th": "รายงานนี้วิเคราะห์สาเหตุไว้ค่อนข้างละเอียด",
+        "focus": [
+          "较为详细"
+        ]
+      },
+      {
+        "zh": "与旧设备相比，新机器的运行较为稳定。",
+        "en": "Compared with the old equipment, the new machine runs relatively steadily.",
+        "th": "เมื่อเทียบกับอุปกรณ์เก่า เครื่องใหม่ทำงานได้ค่อนข้างเสถียร",
+        "focus": [
+          "较为稳定"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-005-f-78fd5c43d7",
+    "topicId": "g6-005",
+    "level": 6,
+    "sourceForm": "净",
+    "title": "净：全是或总做某事",
+    "pattern": "净+动词/是+名词",
+    "zh": "范围副词“净”表示“全、只、总是”，口语中常带不满，突出行为或内容单一；不是“干净”或“净重”的净。",
+    "en": "The scope adverb 净 means only, all or always doing something, often with a complaining tone in speech. It is not the 净 in “clean” or “net weight.”",
+    "th": "คำวิเศษณ์บอกขอบเขต 净 หมายถึงล้วนแต่ เอาแต่ หรือทำอยู่แต่สิ่งนั้น ภาษาพูดมักสื่อความไม่พอใจ ต่างจาก 净 ที่แปลว่าสะอาดหรือสุทธิ",
+    "examples": [
+      {
+        "zh": "你别净说困难，也提一点解决办法。",
+        "en": "Do not just talk about the difficulties; suggest some solutions too.",
+        "th": "อย่าเอาแต่พูดถึงปัญหา เสนอวิธีแก้บ้างสิ",
+        "focus": [
+          "净说困难"
+        ]
+      },
+      {
+        "zh": "这两天他净忙着搬家，连饭都顾不上做。",
+        "en": "He has been doing nothing but moving these past two days, with no time even to cook.",
+        "th": "สองวันนี้เขามัวแต่ยุ่งกับการย้ายบ้าน จนไม่มีเวลาทำกับข้าว",
+        "focus": [
+          "净忙着搬家"
+        ]
+      },
+      {
+        "zh": "打开抽屉一看，里面净是旧发票。",
+        "en": "When I opened the drawer, I found it was full of old receipts.",
+        "th": "พอเปิดลิ้นชักดูก็พบว่าข้างในมีแต่ใบเสร็จเก่า",
+        "focus": [
+          "净是旧发票"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-005-f-0239a1c9e4",
+    "topicId": "g6-005",
+    "level": 6,
+    "sourceForm": "一同",
+    "title": "一同：共同参加行动",
+    "pattern": "主语+一同+动词",
+    "zh": "“一同”表示两个或多个参与者一起行动，常放在动词前；主语或上下文要能确定共同参与的人。",
+    "en": "一同 means together and precedes a verb describing a shared action. The subject or context should identify the participants.",
+    "th": "一同 หมายถึงร่วมกันหรือด้วยกัน วางหน้าคำกริยาที่หลายคนทำร่วมกัน ประธานหรือบริบทควรบอกได้ว่าใครร่วมทำ",
+    "examples": [
+      {
+        "zh": "周末，我们一同去探望退休的老师。",
+        "en": "At the weekend, we went together to visit our retired teacher.",
+        "th": "สุดสัปดาห์เราไปเยี่ยมครูที่เกษียณแล้วด้วยกัน",
+        "focus": [
+          "一同去探望"
+        ]
+      },
+      {
+        "zh": "两家博物馆将一同举办这次展览。",
+        "en": "The two museums will jointly host this exhibition.",
+        "th": "พิพิธภัณฑ์ทั้งสองแห่งจะร่วมกันจัดนิทรรศการครั้งนี้",
+        "focus": [
+          "一同举办"
+        ]
+      },
+      {
+        "zh": "请家长和孩子一同完成这项手工活动。",
+        "en": "Parents and children are asked to complete this craft activity together.",
+        "th": "ขอให้ผู้ปกครองและเด็กทำกิจกรรมงานประดิษฐ์นี้ร่วมกัน",
+        "focus": [
+          "一同完成"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-005-f-855eea591d",
+    "topicId": "g6-005",
+    "level": 6,
+    "sourceForm": "大都",
+    "title": "大都：范围中的大部分",
+    "pattern": "复数对象+大都+谓语",
+    "zh": "“大都”表示某个范围中的大部分成员具有同一情况，不等于全部；所谈的成员范围应在句中或语境中明确。",
+    "en": "大都 means most members of a given group, rather than every member. The relevant group should be clear from the sentence or context.",
+    "th": "大都 หมายถึงสมาชิกส่วนใหญ่ในขอบเขตหนึ่ง ไม่ใช่ทุกคนหรือทุกสิ่ง ขอบเขตของกลุ่มควรชัดเจนในประโยคหรือบริบท",
+    "examples": [
+      {
+        "zh": "这次参加培训的人大都有工作经验。",
+        "en": "Most of the people attending this training have work experience.",
+        "th": "ผู้เข้าร่วมการอบรมครั้งนี้ส่วนใหญ่มีประสบการณ์ทำงาน",
+        "focus": [
+          "大都有工作经验"
+        ]
+      },
+      {
+        "zh": "老街两旁的店铺大都保留了木门。",
+        "en": "Most shops along the old street have kept their wooden doors.",
+        "th": "ร้านค้าสองฝั่งถนนเก่าส่วนใหญ่ยังคงประตูไม้ไว้",
+        "focus": [
+          "大都保留了木门"
+        ]
+      },
+      {
+        "zh": "这些建议大都可以直接采用。",
+        "en": "Most of these suggestions can be adopted directly.",
+        "th": "ข้อเสนอแนะเหล่านี้ส่วนใหญ่นำไปใช้ได้ทันที",
+        "focus": [
+          "大都可以直接采用"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-006-f-e99b605c63",
+    "topicId": "g6-006",
+    "level": 6,
+    "sourceForm": "一时",
+    "title": "一时：短时间内或暂时",
+    "pattern": "一时+谓语 / 一时+没/不+动词",
+    "zh": "时间副词“一时”表示短时间内或暂时，常说明当时来不及、想不到或难以做到；不要把它当作某个钟点。",
+    "en": "As a time adverb, 一时 means for the moment or within a short time. It often explains a temporary inability or lack of an immediate response, not a clock time.",
+    "th": "คำวิเศษณ์บอกเวลา 一时 หมายถึงชั่วครู่หรือในขณะนั้น มักใช้บอกว่าทำไม่ทัน คิดไม่ออก หรือยังทำไม่ได้ชั่วคราว ไม่ใช่เวลาในนาฬิกา",
+    "examples": [
+      {
+        "zh": "问题来得太突然，我一时不知道怎么回答。",
+        "en": "The question was so unexpected that for a moment I did not know how to answer.",
+        "th": "คำถามมาอย่างกะทันหัน ฉันจึงไม่รู้จะตอบอย่างไรในทันที",
+        "focus": [
+          "一时不知道"
+        ]
+      },
+      {
+        "zh": "系统正在维修，一时还不能恢复使用。",
+        "en": "The system is being repaired and cannot be restored just yet.",
+        "th": "ระบบกำลังซ่อมอยู่ ตอนนี้ยังกลับมาใช้งานไม่ได้",
+        "focus": [
+          "一时还不能恢复使用"
+        ]
+      },
+      {
+        "zh": "他一时想不起那位作家的名字。",
+        "en": "He could not recall the writer’s name for the moment.",
+        "th": "เขานึกชื่อของนักเขียนคนนั้นไม่ออกอยู่ชั่วครู่",
+        "focus": [
+          "一时想不起"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-006-f-ec82ea6d8c",
+    "topicId": "g6-006",
+    "level": 6,
+    "sourceForm": "不时",
+    "title": "不时：间或发生",
+    "pattern": "不时+动词",
+    "zh": "“不时”表示某动作在一段时间内间或发生，间隔不一定固定；与“时时”的持续、高频意味不同。",
+    "en": "不时 means from time to time during a period, without fixed intervals. It does not suggest the near-continuity of 时时.",
+    "th": "不时 หมายถึงเกิดขึ้นเป็นระยะในช่วงเวลาหนึ่ง โดยช่วงห่างไม่จำเป็นต้องแน่นอน ต่างจาก 时时 ที่สื่อว่าตลอดหรือบ่อยมาก",
+    "examples": [
+      {
+        "zh": "讲解时，老师不时停下来让学生提问。",
+        "en": "While explaining, the teacher paused from time to time for questions.",
+        "th": "ระหว่างอธิบาย ครูหยุดเป็นระยะให้นักเรียนถาม",
+        "focus": [
+          "不时停下来"
+        ]
+      },
+      {
+        "zh": "树林里不时传来鸟叫声。",
+        "en": "Bird calls came from the woods from time to time.",
+        "th": "มีเสียงนกร้องดังมาจากในป่าเป็นระยะ",
+        "focus": [
+          "不时传来"
+        ]
+      },
+      {
+        "zh": "值班员不时查看屏幕上的温度变化。",
+        "en": "The attendant checked the temperature changes on the screen from time to time.",
+        "th": "เจ้าหน้าที่เวรดูการเปลี่ยนแปลงอุณหภูมิบนหน้าจอเป็นระยะ",
+        "focus": [
+          "不时查看"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-006-f-f4d2a5f380",
+    "topicId": "g6-006",
+    "level": 6,
+    "sourceForm": "仍旧",
+    "title": "仍旧：与原来一样",
+    "pattern": "仍旧+谓语",
+    "zh": "“仍旧”表示原有情况到现在或所说时点还没有变化，常在出现新条件后强调状态延续；后面一般接谓语。",
+    "en": "仍旧 means still or as before, emphasizing that a situation continues unchanged at the reference time, often despite new circumstances.",
+    "th": "仍旧 หมายถึงยังคงเหมือนเดิม เน้นว่าสภาพเดิมยังไม่เปลี่ยน ณ เวลาที่กล่าวถึง มักใช้เมื่อมีเงื่อนไขใหม่แล้วแต่สภาพยังต่อเนื่อง",
+    "examples": [
+      {
+        "zh": "搬到新家以后，他仍旧每天骑车上班。",
+        "en": "After moving to his new home, he still cycles to work every day.",
+        "th": "หลังย้ายบ้าน เขายังคงขี่จักรยานไปทำงานทุกวัน",
+        "focus": [
+          "仍旧每天骑车上班"
+        ]
+      },
+      {
+        "zh": "雨已经停了，山顶仍旧被云雾笼罩着。",
+        "en": "The rain has stopped, but the summit is still covered in mist.",
+        "th": "ฝนหยุดแล้ว แต่ยอดเขายังคงมีหมอกปกคลุม",
+        "focus": [
+          "仍旧被云雾笼罩着"
+        ]
+      },
+      {
+        "zh": "虽然换了包装，这种饼干的味道仍旧没变。",
+        "en": "Although the packaging has changed, these biscuits still taste the same.",
+        "th": "แม้จะเปลี่ยนบรรจุภัณฑ์ แต่รสชาติของคุกกี้ชนิดนี้ยังคงเดิม",
+        "focus": [
+          "仍旧没变"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-006-f-09d6e218b5",
+    "topicId": "g6-006",
+    "level": 6,
+    "sourceForm": "依旧",
+    "title": "依旧：原有状态继续",
+    "pattern": "依旧+谓语",
+    "zh": "“依旧”表示情况照原来的样子持续，常用于描写状态或习惯；与“仍旧”近义，语气较适合叙述和描写。",
+    "en": "依旧 means still or as before, describing the continuation of a state or habit. It is close to 仍旧 and is common in narrative and descriptive writing.",
+    "th": "依旧 หมายถึงยังคงเป็นเช่นเดิม ใช้บอกสภาพหรือนิสัยที่ดำเนินต่อไป ความหมายใกล้กับ 仍旧 และพบได้บ่อยในงานบรรยาย",
+    "examples": [
+      {
+        "zh": "多年以后再见面，她的笑容依旧那么亲切。",
+        "en": "When we met again years later, her smile was still just as warm.",
+        "th": "เมื่อพบกันอีกครั้งหลายปีต่อมา รอยยิ้มของเธอยังคงอบอุ่นเช่นเดิม",
+        "focus": [
+          "依旧那么亲切"
+        ]
+      },
+      {
+        "zh": "入秋了，阳台上的花依旧开得很旺。",
+        "en": "Autumn has arrived, but the flowers on the balcony are still blooming profusely.",
+        "th": "เข้าฤดูใบไม้ร่วงแล้ว แต่ดอกไม้บนระเบียงยังคงบานสะพรั่ง",
+        "focus": [
+          "依旧开得很旺"
+        ]
+      },
+      {
+        "zh": "即使工作很忙，爷爷依旧坚持每天读报。",
+        "en": "Even when he is busy with work, Grandpa still reads the newspaper every day.",
+        "th": "แม้จะยุ่งกับงาน คุณปู่ก็ยังคงอ่านหนังสือพิมพ์ทุกวัน",
+        "focus": [
+          "依旧坚持"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-006-f-350f4072c8",
+    "topicId": "g6-006",
+    "level": 6,
+    "sourceForm": "一向",
+    "title": "一向：长期以来的习惯或态度",
+    "pattern": "一向+谓语",
+    "zh": "“一向”表示从过去到所说时点始终如此，常用于较稳定的态度、习惯或表现；通常不描述一次性的短暂动作。",
+    "en": "一向 describes a longstanding attitude, habit or pattern continuing from the past. It normally does not describe a single brief event.",
+    "th": "一向 บอกท่าที นิสัย หรือพฤติกรรมที่เป็นเช่นนั้นมาตลอดตั้งแต่อดีต โดยทั่วไปไม่ใช้บอกการกระทำสั้น ๆ ที่เกิดครั้งเดียว",
+    "examples": [
+      {
+        "zh": "她一向守时，今天迟到一定有原因。",
+        "en": "She has always been punctual, so there must be a reason she is late today.",
+        "th": "เธอตรงเวลามาตลอด วันนี้มาสายต้องมีเหตุผลแน่",
+        "focus": [
+          "一向守时"
+        ]
+      },
+      {
+        "zh": "我们家一向重视一起吃晚饭。",
+        "en": "Our family has always valued having dinner together.",
+        "th": "ครอบครัวเราให้ความสำคัญกับการกินมื้อเย็นด้วยกันมาตลอด",
+        "focus": [
+          "一向重视"
+        ]
+      },
+      {
+        "zh": "这位编辑一向对文字要求很严格。",
+        "en": "This editor has always held writing to a very high standard.",
+        "th": "บรรณาธิการคนนี้เข้มงวดเรื่องการใช้ภาษามาตลอด",
+        "focus": [
+          "一向对文字要求很严格"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-006-f-f45573c024",
+    "topicId": "g6-006",
+    "level": 6,
+    "sourceForm": "一再",
+    "title": "一再：同一行为反复发生",
+    "pattern": "一再+动词",
+    "zh": "“一再”表示同一行为重复多次，常带强调、坚持或不满语气；一般用于已经发生或持续发生的反复行为。",
+    "en": "一再 means repeatedly, often conveying insistence, emphasis or dissatisfaction. It usually refers to repetition that has occurred or is continuing.",
+    "th": "一再 หมายถึงซ้ำแล้วซ้ำอีก มักเน้นความยืนกรานหรือความไม่พอใจ โดยทั่วไปใช้กับการกระทำที่เกิดซ้ำมาแล้วหรือยังเกิดอยู่",
+    "examples": [
+      {
+        "zh": "工作人员一再提醒游客不要越过护栏。",
+        "en": "The staff repeatedly reminded visitors not to cross the barrier.",
+        "th": "เจ้าหน้าที่เตือนนักท่องเที่ยวซ้ำแล้วซ้ำอีกว่าอย่าข้ามรั้วกั้น",
+        "focus": [
+          "一再提醒"
+        ]
+      },
+      {
+        "zh": "他一再推迟交稿，影响了后面的安排。",
+        "en": "He repeatedly postponed submitting his manuscript, disrupting the later arrangements.",
+        "th": "เขาเลื่อนการส่งต้นฉบับครั้งแล้วครั้งเล่า จนกระทบแผนงานถัดไป",
+        "focus": [
+          "一再推迟"
+        ]
+      },
+      {
+        "zh": "在孩子一再请求下，父亲同意再讲一个故事。",
+        "en": "After the child asked repeatedly, the father agreed to tell one more story.",
+        "th": "หลังจากลูกขอซ้ำหลายครั้ง พ่อก็ยอมเล่านิทานให้อีกเรื่อง",
+        "focus": [
+          "一再请求"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-006-f-98a72d1ef0",
+    "topicId": "g6-006",
+    "level": 6,
+    "sourceForm": "再三",
+    "title": "再三：反复多次",
+    "pattern": "再三+动词 / 动词+再三",
+    "zh": "“再三”强调反复多次，不是恰好三次；常用于考虑、核实、叮嘱等，既可放动词前，也可在部分动词后。",
+    "en": "再三 means repeatedly, not exactly three times. It often modifies thinking, checking or urging, and can precede a verb or follow certain verbs.",
+    "th": "再三 เน้นการทำหลายครั้ง ไม่ได้หมายถึงสามครั้งพอดี มักใช้กับการคิด ตรวจสอบ หรือกำชับ วางหน้ากริยาได้ และวางหลังกริยาบางคำได้",
+    "examples": [
+      {
+        "zh": "医生再三叮嘱他按时复查。",
+        "en": "The doctor repeatedly reminded him to return for checkups on time.",
+        "th": "หมอกำชับเขาหลายครั้งให้มาตรวจติดตามตามนัด",
+        "focus": [
+          "再三叮嘱"
+        ]
+      },
+      {
+        "zh": "我们再三核对名单，确认没有遗漏。",
+        "en": "We checked the list repeatedly to make sure no one had been left out.",
+        "th": "เราตรวจรายชื่อซ้ำหลายรอบเพื่อยืนยันว่าไม่มีใครตกหล่น",
+        "focus": [
+          "再三核对"
+        ]
+      },
+      {
+        "zh": "她考虑再三，决定接受外地的工作机会。",
+        "en": "After much deliberation, she decided to accept the job opportunity in another city.",
+        "th": "เธอคิดทบทวนหลายครั้งแล้วจึงตัดสินใจรับโอกาสทำงานต่างเมือง",
+        "focus": [
+          "考虑再三"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-007-f-65f3677252",
+    "topicId": "g6-007",
+    "level": 6,
+    "sourceForm": "不禁",
+    "title": "不禁：不由自主地产生反应",
+    "pattern": "不禁+心理/反应动词",
+    "zh": "“不禁”表示受到触动后不由自主地产生情绪或反应，常接“想、笑、感叹”等；不是“禁止”的否定形式。",
+    "en": "不禁 means being unable to help a spontaneous feeling or reaction, often before verbs such as thinking, laughing or exclaiming. It is not the negation of “prohibit.”",
+    "th": "不禁 หมายถึงเกิดความรู้สึกหรือปฏิกิริยาขึ้นมาอย่างอดไม่ได้ มักตามด้วยคิด หัวเราะ หรืออุทาน ไม่ใช่การปฏิเสธคำว่าห้าม",
+    "examples": [
+      {
+        "zh": "看到童年的照片，我不禁笑了起来。",
+        "en": "Seeing the childhood photos, I could not help laughing.",
+        "th": "เมื่อเห็นรูปสมัยเด็ก ฉันก็อดหัวเราะออกมาไม่ได้",
+        "focus": [
+          "不禁笑了起来"
+        ]
+      },
+      {
+        "zh": "听到熟悉的歌声，她不禁想起了故乡。",
+        "en": "Hearing the familiar song, she could not help thinking of her hometown.",
+        "th": "เมื่อได้ยินเพลงที่คุ้นเคย เธอก็อดนึกถึงบ้านเกิดไม่ได้",
+        "focus": [
+          "不禁想起了故乡"
+        ]
+      },
+      {
+        "zh": "站在山顶，游客们不禁赞叹眼前的景色。",
+        "en": "Standing on the summit, the visitors could not help admiring the view.",
+        "th": "เมื่อยืนอยู่บนยอดเขา นักท่องเที่ยวก็อดชื่นชมวิวตรงหน้าไม่ได้",
+        "focus": [
+          "不禁赞叹"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-007-f-55df5966c4",
+    "topicId": "g6-007",
+    "level": 6,
+    "sourceForm": "赶忙",
+    "title": "赶忙：立即加快行动",
+    "pattern": "赶忙+动词",
+    "zh": "“赶忙”表示因为情况紧迫而立刻行动，常用于叙述；后接可以主动实施的动作。",
+    "en": "赶忙 means to hurry and act immediately in response to an urgent situation. It often appears in narration before a deliberate action.",
+    "th": "赶忙 หมายถึงรีบลงมือทันทีเพราะสถานการณ์เร่งด่วน มักใช้ในเรื่องเล่าและตามด้วยการกระทำที่ผู้ทำตั้งใจทำได้",
+    "examples": [
+      {
+        "zh": "听见门铃响，她赶忙去开门。",
+        "en": "Hearing the doorbell, she hurried to open the door.",
+        "th": "พอได้ยินเสียงกริ่ง เธอก็รีบไปเปิดประตู",
+        "focus": [
+          "赶忙去开门"
+        ]
+      },
+      {
+        "zh": "发现水龙头没关，我赶忙跑回厨房。",
+        "en": "When I realized the tap was still running, I hurried back to the kitchen.",
+        "th": "พอรู้ว่ายังไม่ได้ปิดก๊อกน้ำ ฉันก็รีบวิ่งกลับเข้าครัว",
+        "focus": [
+          "赶忙跑回厨房"
+        ]
+      },
+      {
+        "zh": "列车快进站了，乘务员赶忙提醒大家拿好行李。",
+        "en": "As the train was about to enter the station, the attendant hurried to remind everyone to gather their luggage.",
+        "th": "รถไฟใกล้เข้าสถานีแล้ว พนักงานจึงรีบเตือนทุกคนให้เตรียมสัมภาระ",
+        "focus": [
+          "赶忙提醒"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-007-f-e27bb08bb1",
+    "topicId": "g6-007",
+    "level": 6,
+    "sourceForm": "特地",
+    "title": "特地：专为一个目的",
+    "pattern": "特地+动词",
+    "zh": "“特地”表示专门为某个目的作出行动或安排，常带特意花时间、跑一趟等意味；不能修饰纯粹偶然发生的事。",
+    "en": "特地 marks an action taken especially for a purpose, often involving an extra trip, time or arrangement. It does not describe a purely accidental event.",
+    "th": "特地 แสดงว่าตั้งใจทำเป็นพิเศษเพื่อจุดประสงค์หนึ่ง มักสื่อว่ายอมสละเวลาหรือเดินทางไปโดยเฉพาะ ไม่ใช้กับเหตุบังเอิญล้วน ๆ",
+    "examples": [
+      {
+        "zh": "为了参加姐姐的毕业典礼，他特地请了一天假。",
+        "en": "He took a day off especially to attend his sister’s graduation ceremony.",
+        "th": "เขาลางานหนึ่งวันเป็นพิเศษเพื่อไปร่วมพิธีจบการศึกษาของพี่สาว",
+        "focus": [
+          "特地请了一天假"
+        ]
+      },
+      {
+        "zh": "这家餐厅特地为素食客人准备了新菜单。",
+        "en": "The restaurant prepared a new menu especially for vegetarian guests.",
+        "th": "ร้านอาหารนี้จัดเมนูใหม่ไว้เป็นพิเศษสำหรับลูกค้าที่กินมังสวิรัติ",
+        "focus": [
+          "特地为素食客人准备"
+        ]
+      },
+      {
+        "zh": "老师特地留下来，帮我修改申请信。",
+        "en": "The teacher stayed behind especially to help me revise my application letter.",
+        "th": "ครูอยู่ต่อเป็นพิเศษเพื่อช่วยฉันแก้จดหมายสมัคร",
+        "focus": [
+          "特地留下来"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-007-f-c6fb4694e5",
+    "topicId": "g6-007",
+    "level": 6,
+    "sourceForm": "特意",
+    "title": "特意：有明确意图地做",
+    "pattern": "特意+动词",
+    "zh": "“特意”强调某个动作是有意安排、专门去做的，不是顺便或碰巧；常用来说明体贴、提醒或其他具体意图。",
+    "en": "特意 emphasizes that an action is intentional and specially arranged, rather than incidental. It often highlights consideration, a reminder or another specific intention.",
+    "th": "特意 เน้นว่าตั้งใจจัดหรือทำสิ่งหนึ่งโดยเฉพาะ ไม่ใช่ทำผ่าน ๆ หรือบังเอิญ มักสื่อเจตนา เช่น ความใส่ใจหรือการเตือน",
+    "examples": [
+      {
+        "zh": "知道你怕冷，我特意多带了一件外套。",
+        "en": "Knowing you feel the cold, I deliberately brought an extra coat for you.",
+        "th": "รู้ว่าเธอขี้หนาว ฉันจึงตั้งใจเอาเสื้อคลุมมาเผื่ออีกตัว",
+        "focus": [
+          "特意多带了一件外套"
+        ]
+      },
+      {
+        "zh": "编辑特意把容易误解的地方标了出来。",
+        "en": "The editor made a point of marking the passages that could be misunderstood.",
+        "th": "บรรณาธิการตั้งใจทำเครื่องหมายตรงส่วนที่อาจเข้าใจผิด",
+        "focus": [
+          "特意把容易误解的地方标了出来"
+        ]
+      },
+      {
+        "zh": "他特意提前到场，想测试一下音响。",
+        "en": "He came early on purpose to test the sound system.",
+        "th": "เขาตั้งใจมาถึงก่อนเวลาเพื่อทดสอบระบบเสียง",
+        "focus": [
+          "特意提前到场"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-007-f-e6220d6278",
+    "topicId": "g6-007",
+    "level": 6,
+    "sourceForm": "偷偷",
+    "title": "偷偷：不让别人察觉",
+    "pattern": "偷偷+动词",
+    "zh": "“偷偷”表示动作悄悄进行，目的通常是不让别人发现；是否带负面意味要看具体情境。",
+    "en": "偷偷 describes doing something secretly or unnoticed. Whether it is disapproving depends on the situation.",
+    "th": "偷偷 บอกว่าทำอย่างแอบ ๆ หรือเงียบ ๆ เพื่อไม่ให้คนอื่นรู้ จะมีความหมายเชิงลบหรือไม่ขึ้นอยู่กับบริบท",
+    "examples": [
+      {
+        "zh": "孩子偷偷把生日卡片放进了妈妈的包里。",
+        "en": "The child secretly slipped a birthday card into his mother’s bag.",
+        "th": "เด็กแอบใส่การ์ดวันเกิดไว้ในกระเป๋าของแม่",
+        "focus": [
+          "偷偷把生日卡片放进了妈妈的包里"
+        ]
+      },
+      {
+        "zh": "上课时别偷偷玩手机。",
+        "en": "Do not secretly play with your phone during class.",
+        "th": "อย่าแอบเล่นโทรศัพท์ในเวลาเรียน",
+        "focus": [
+          "偷偷玩手机"
+        ]
+      },
+      {
+        "zh": "怕吵醒室友，她偷偷走出了房间。",
+        "en": "Afraid of waking her roommate, she slipped out of the room quietly.",
+        "th": "กลัวเพื่อนร่วมห้องตื่น เธอจึงค่อย ๆ แอบออกจากห้อง",
+        "focus": [
+          "偷偷走出了房间"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-008-f-8ba8f0eba7",
+    "topicId": "g6-008",
+    "level": 6,
+    "sourceForm": "未必",
+    "title": "未必：不一定成立",
+    "pattern": "未必+谓语",
+    "zh": "“未必”否定某种判断的必然性，意思是“不一定”，并不直接断言相反情况一定成立；常用于谨慎判断或反驳推测。",
+    "en": "未必 means not necessarily: it denies certainty without asserting that the opposite must be true. It often qualifies a judgment or challenges an assumption.",
+    "th": "未必 หมายถึงไม่แน่เสมอไป ปฏิเสธความแน่นอนของข้อสรุป แต่ไม่ได้ยืนยันว่าตรงกันข้ามต้องจริง มักใช้ประเมินอย่างระมัดระวังหรือแย้งข้อคาดเดา",
+    "examples": [
+      {
+        "zh": "价格高的东西未必更耐用。",
+        "en": "More expensive things are not necessarily more durable.",
+        "th": "ของราคาแพงไม่ได้ทนทานกว่าเสมอไป",
+        "focus": [
+          "未必更耐用"
+        ]
+      },
+      {
+        "zh": "他没马上回复，未必就是不同意。",
+        "en": "His not replying immediately does not necessarily mean he disagrees.",
+        "th": "เขาไม่ได้ตอบทันที ก็ไม่ได้แปลว่าไม่เห็นด้วยเสมอไป",
+        "focus": [
+          "未必就是不同意"
+        ]
+      },
+      {
+        "zh": "照搬别人的学习方法，未必适合你。",
+        "en": "Copying someone else’s study method may not suit you.",
+        "th": "การทำตามวิธีเรียนของคนอื่นทั้งหมดอาจไม่เหมาะกับเธอ",
+        "focus": [
+          "未必适合你"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-009-f-eba48dd32b",
+    "topicId": "g6-009",
+    "level": 6,
+    "sourceForm": "恰好",
+    "title": "恰好：时间或条件正相合",
+    "pattern": "恰好+谓语",
+    "zh": "“恰好”表示时间、数量或条件正好符合某种需要或巧合，常用于“正巧、正合适”的判断。",
+    "en": "恰好 means that a time, amount or circumstance happens to coincide exactly or fit a need just right.",
+    "th": "恰好 บอกว่าเวลา จำนวน หรือเงื่อนไขตรงกันพอดีหรือพอเหมาะ มักมีความหมายว่าบังเอิญตรงจังหวะหรือเหมาะพอดี",
+    "examples": [
+      {
+        "zh": "我到车站时，公交车恰好进站。",
+        "en": "The bus happened to pull in just as I reached the stop.",
+        "th": "ตอนฉันถึงป้าย รถเมล์ก็เข้าป้ายพอดี",
+        "focus": [
+          "恰好进站"
+        ]
+      },
+      {
+        "zh": "这个盒子的大小恰好适合装相机。",
+        "en": "This box is just the right size for the camera.",
+        "th": "กล่องนี้มีขนาดพอเหมาะสำหรับใส่กล้อง",
+        "focus": [
+          "恰好适合"
+        ]
+      },
+      {
+        "zh": "你要找的那本书，我恰好带在身边。",
+        "en": "I happen to have the book you are looking for with me.",
+        "th": "หนังสือที่เธอกำลังหา ฉันบังเอิญพกติดตัวมาพอดี",
+        "focus": [
+          "恰好带在身边"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-009-f-1df1989abc",
+    "topicId": "g6-009",
+    "level": 6,
+    "sourceForm": "倒是",
+    "title": "倒是：转折或有所保留的肯定",
+    "pattern": "主语+倒是+谓语",
+    "zh": "“倒是”常引出与预期相反的情况，也可先肯定一方面再补充顾虑，或委婉提出建议；语气和前后文紧密相关。",
+    "en": "倒是 often marks something contrary to expectations. It can also introduce a qualified concession or a tentative suggestion, depending on the context.",
+    "th": "倒是 มักนำสิ่งที่สวนทางกับความคาดหมาย อาจใช้ยอมรับด้านหนึ่งก่อนบอกข้อกังวล หรือเสนอแนะอย่างนุ่มนวล ต้องดูบริบท",
+    "examples": [
+      {
+        "zh": "我以为弟弟会害怕，他倒是第一个走上了舞台。",
+        "en": "I thought my younger brother would be nervous, but he was actually the first to step on stage.",
+        "th": "ฉันนึกว่าน้องชายจะกลัว แต่เขากลับขึ้นเวทีเป็นคนแรก",
+        "focus": [
+          "倒是第一个走上了舞台"
+        ]
+      },
+      {
+        "zh": "房间倒是很干净，就是离车站有点远。",
+        "en": "The room is certainly clean; it is just a little far from the station.",
+        "th": "ห้องก็สะอาดดีอยู่หรอก เพียงแต่อยู่ไกลสถานีไปหน่อย",
+        "focus": [
+          "倒是很干净"
+        ]
+      },
+      {
+        "zh": "附近没有饭店，我们倒是可以自己做点吃的。",
+        "en": "There are no restaurants nearby; we could perhaps make something ourselves.",
+        "th": "แถวนี้ไม่มีร้านอาหาร เราจะทำอะไรกินเองก็น่าจะได้นะ",
+        "focus": [
+          "倒是可以自己做点吃的"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-009-f-0e9940f1c6",
+    "topicId": "g6-009",
+    "level": 6,
+    "sourceForm": "干脆",
+    "title": "干脆：索性作出决定",
+    "pattern": "干脆+动词/别+动词",
+    "zh": "作副词的“干脆”表示索性选择一个直接、明确的办法，常在犹豫、比较或遇到困难后使用；区别于形容做事利落的“很干脆”。",
+    "en": "As an adverb, 干脆 introduces a decisive, straightforward choice, often after hesitation or difficulty. It differs from the adjective meaning brisk or decisive.",
+    "th": "เมื่อเป็นคำวิเศษณ์ 干脆 ใช้เสนอหรือตัดสินใจเลือกทางที่ตรงและชัดเจน มักหลังลังเลหรือพบปัญหา ต่างจากคำคุณศัพท์ที่หมายถึงเด็ดขาด",
+    "examples": [
+      {
+        "zh": "雨越下越大，我们干脆改成线上开会。",
+        "en": "The rain kept getting heavier, so we simply switched to an online meeting.",
+        "th": "ฝนยิ่งตกหนัก เราเลยเปลี่ยนไปประชุมออนไลน์เสียเลย",
+        "focus": [
+          "干脆改成线上开会"
+        ]
+      },
+      {
+        "zh": "这台旧电脑修了几次都没好，干脆换一台吧。",
+        "en": "This old computer still does not work after several repairs; let us just replace it.",
+        "th": "คอมพิวเตอร์เก่าซ่อมหลายครั้งก็ยังไม่ดี เปลี่ยนเครื่องใหม่ไปเลยเถอะ",
+        "focus": [
+          "干脆换一台"
+        ]
+      },
+      {
+        "zh": "既然大家都喜欢散步，咱们干脆走回家。",
+        "en": "Since we all like walking, let us just walk home.",
+        "th": "ไหน ๆ ทุกคนก็ชอบเดินเล่น งั้นเดินกลับบ้านกันเลยเถอะ",
+        "focus": [
+          "干脆走回家"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-009-f-1eb2f74794",
+    "topicId": "g6-009",
+    "level": 6,
+    "sourceForm": "明明",
+    "title": "明明：强调事实与现实不符",
+    "pattern": "明明+事实，却/还+相反情况",
+    "zh": "“明明”强调说话人认为十分清楚的事实，常与“却、还”等构成反差，表达不解、反驳或责备。",
+    "en": "明明 stresses a fact the speaker considers obvious, often contrasting it with an inconsistent action using 却 or 还. It can convey puzzlement, rebuttal or blame.",
+    "th": "明明 เน้นข้อเท็จจริงที่ผู้พูดเห็นว่าชัดเจน มักใช้คู่กับ 却 หรือ 还 เพื่อแสดงความขัดแย้ง และสื่อความไม่เข้าใจ การโต้แย้ง หรือการตำหนิ",
+    "examples": [
+      {
+        "zh": "他明明已经看过通知，却说自己不知道。",
+        "en": "He had clearly already read the notice, yet he said he did not know.",
+        "th": "เขาอ่านประกาศแล้วชัด ๆ แต่กลับบอกว่าไม่รู้",
+        "focus": [
+          "明明已经看过通知"
+        ]
+      },
+      {
+        "zh": "这道题明明有两种解法，你怎么说只有一种？",
+        "en": "This problem plainly has two solutions; why do you say there is only one?",
+        "th": "โจทย์ข้อนี้มีวิธีแก้สองวิธีชัด ๆ ทำไมเธอบอกว่ามีวิธีเดียว",
+        "focus": [
+          "明明有两种解法"
+        ]
+      },
+      {
+        "zh": "明明很累了，她还坚持把最后一段译完。",
+        "en": "Although she was clearly exhausted, she insisted on finishing the last paragraph of the translation.",
+        "th": "ทั้งที่เหนื่อยมากอยู่แล้ว เธอก็ยังฝืนแปลย่อหน้าสุดท้ายให้เสร็จ",
+        "focus": [
+          "明明很累了"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-009-f-d4b143cb21",
+    "topicId": "g6-009",
+    "level": 6,
+    "sourceForm": "总算",
+    "title": "总算：经过等待终于达到",
+    "pattern": "总算+谓语",
+    "zh": "“总算”表示经过努力、等待或曲折后终于出现期待的结果，常有松一口气的意味，也可表示基本达到要求。",
+    "en": "总算 marks a welcome result finally reached after effort, delay or difficulty, often with relief. It can also express that a minimum expectation has been met.",
+    "th": "总算 บอกว่าในที่สุดก็ได้ผลที่รอคอยหลังพยายาม รอ หรือผ่านอุปสรรค มักสื่อความโล่งใจ และอาจหมายถึงอย่างน้อยก็พอถึงเกณฑ์",
+    "examples": [
+      {
+        "zh": "找了半天，我总算找到了丢失的钥匙。",
+        "en": "After searching for ages, I finally found the missing keys.",
+        "th": "หาตั้งนาน ในที่สุดฉันก็เจอกุญแจที่หายไป",
+        "focus": [
+          "总算找到了"
+        ]
+      },
+      {
+        "zh": "连续修改了五次，方案总算通过了。",
+        "en": "After five rounds of revisions, the proposal was finally approved.",
+        "th": "แก้ไขต่อเนื่องห้ารอบ ในที่สุดข้อเสนอก็ผ่าน",
+        "focus": [
+          "总算通过了"
+        ]
+      },
+      {
+        "zh": "虽然只提前了两分钟，我们总算赶上了末班车。",
+        "en": "Although we made it with only two minutes to spare, at least we caught the last bus.",
+        "th": "แม้จะเหลือแค่สองนาที อย่างน้อยเราก็ขึ้นรถเที่ยวสุดท้ายทัน",
+        "focus": [
+          "总算赶上了末班车"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-010-f-89e1f12f12",
+    "topicId": "g6-010",
+    "level": 6,
+    "sourceForm": "于",
+    "title": "于：正式引出时间或地点",
+    "pattern": "于+时间/地点+动词 / 动词+于+时间/地点",
+    "zh": "介词“于”在正式语体中引出时间或处所，可相当于“在”；常见于“于某日举行、出生于某地”等，搭配和位置受动词限制。",
+    "en": "The formal preposition 于 introduces a time or place, often corresponding to 在. Its position depends on the verb, as in an event held on a date or being born in a place.",
+    "th": "บุพบท 于 ใช้นำเวลาหรือสถานที่ในภาษาที่เป็นทางการ มักเทียบได้กับ 在 ตำแหน่งขึ้นอยู่กับคำกริยา เช่น จัดงานในวันหนึ่งหรือเกิดที่สถานที่หนึ่ง",
+    "examples": [
+      {
+        "zh": "讲座将于下周三下午举行。",
+        "en": "The lecture will be held next Wednesday afternoon.",
+        "th": "การบรรยายจะจัดขึ้นในบ่ายวันพุธหน้า",
+        "focus": [
+          "于下周三下午举行"
+        ]
+      },
+      {
+        "zh": "这位画家出生于一座海边小城。",
+        "en": "This painter was born in a small seaside town.",
+        "th": "จิตรกรคนนี้เกิดในเมืองเล็กริมทะเลแห่งหนึ่ง",
+        "focus": [
+          "出生于一座海边小城"
+        ]
+      },
+      {
+        "zh": "新实验室位于教学楼的北侧。",
+        "en": "The new laboratory is located on the north side of the teaching building.",
+        "th": "ห้องปฏิบัติการใหม่ตั้งอยู่ทางทิศเหนือของอาคารเรียน",
+        "focus": [
+          "位于教学楼的北侧"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-010-f-247d4c4549",
+    "topicId": "g6-010",
+    "level": 6,
+    "sourceForm": "至于",
+    "title": "至于：转换讨论对象",
+    "pattern": "已谈事项，至于+另一对象，说明",
+    "zh": "“至于”引出接下来要单独说明的对象，常在先谈过一个方面后转向另一个方面；不是表示程度结果的“至于这样”。",
+    "en": "至于 introduces another topic for separate discussion, usually after one aspect has been addressed. This is distinct from its use concerning an extreme consequence.",
+    "th": "至于 ใช้นำอีกประเด็นหนึ่งที่จะกล่าวแยกต่างหาก มักหลังพูดถึงด้านหนึ่งไปแล้ว ต่างจากการใช้เพื่อพูดถึงระดับหรือผลที่รุนแรง",
+    "examples": [
+      {
+        "zh": "车票已经订好了，至于住宿，我们明天再商量。",
+        "en": "The tickets are booked; as for accommodation, we will discuss it tomorrow.",
+        "th": "จองตั๋วแล้ว ส่วนเรื่องที่พัก พรุ่งนี้ค่อยคุยกัน",
+        "focus": [
+          "至于住宿"
+        ]
+      },
+      {
+        "zh": "材料由我准备，至于谁来主持，还没有确定。",
+        "en": "I will prepare the materials; as for who will chair the meeting, that has not been decided.",
+        "th": "ฉันจะเตรียมเอกสาร ส่วนใครจะเป็นประธานประชุมยังไม่ได้ตัดสินใจ",
+        "focus": [
+          "至于谁来主持"
+        ]
+      },
+      {
+        "zh": "这款相机的画质不错，至于电池能用多久，还得实际测试。",
+        "en": "This camera has good image quality; as for battery life, it still needs testing in practice.",
+        "th": "กล้องรุ่นนี้ภาพดี ส่วนแบตเตอรี่ใช้ได้นานแค่ไหน ยังต้องทดสอบจริง",
+        "focus": [
+          "至于电池能用多久"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-010-f-b5567b9cf7",
+    "topicId": "g6-010",
+    "level": 6,
+    "sourceForm": "因",
+    "title": "因：正式引出原因",
+    "pattern": "因+原因+谓语",
+    "zh": "介词“因”在书面语中引出原因，后面可接名词性短语或简短的原因说明，常见于通知、说明；不要把原因误写成尚未实现的目的。",
+    "en": "The formal preposition 因 introduces a cause, followed by a noun phrase or brief reason. It is common in notices and explanations and should not be used for an unrealized purpose.",
+    "th": "บุพบท 因 ใช้นำสาเหตุในภาษาเขียน ตามด้วยนามวลีหรือข้อความบอกเหตุสั้น ๆ มักพบในประกาศและคำชี้แจง ไม่ใช้แทนจุดประสงค์ที่ยังไม่เกิด",
+    "examples": [
+      {
+        "zh": "航班因大雾暂时延误。",
+        "en": "The flight has been temporarily delayed because of dense fog.",
+        "th": "เที่ยวบินล่าช้าชั่วคราวเนื่องจากหมอกหนา",
+        "focus": [
+          "因大雾"
+        ]
+      },
+      {
+        "zh": "她因工作需要搬到了另一座城市。",
+        "en": "She moved to another city because her work required it.",
+        "th": "เธอย้ายไปอีกเมืองหนึ่งเนื่องจากความจำเป็นด้านงาน",
+        "focus": [
+          "因工作需要"
+        ]
+      },
+      {
+        "zh": "场馆因设备检修暂停开放一天。",
+        "en": "The venue will close for one day for equipment maintenance.",
+        "th": "สถานที่นี้จะปิดให้บริการหนึ่งวันเนื่องจากการตรวจซ่อมอุปกรณ์",
+        "focus": [
+          "因设备检修"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-010-f-9e5713e4b9",
+    "topicId": "g6-010",
+    "level": 6,
+    "sourceForm": "除",
+    "title": "除：排除某个对象",
+    "pattern": "除+对象+外，其他对象+都/均+谓语",
+    "zh": "介词“除”引出要排除的对象，常与“外、以外”呼应；本用法中，后面的判断针对剩余对象，区别于“除……还……”的追加。",
+    "en": "The preposition 除 marks an exception, usually paired with 外 or 以外. In this use, the following statement applies to the remaining members, unlike the additive 除…还… pattern.",
+    "th": "บุพบท 除 นำสิ่งที่ยกเว้น มักใช้คู่กับ 外 หรือ 以外 ในการใช้นี้ข้อความถัดไปใช้กับส่วนที่เหลือ ต่างจากโครงเพิ่มข้อมูล 除…还…",
+    "examples": [
+      {
+        "zh": "除小王外，其他人都已经到齐了。",
+        "en": "Everyone has arrived except Xiao Wang.",
+        "th": "ยกเว้นเสี่ยวหวัง คนอื่นมาครบแล้ว",
+        "focus": [
+          "除小王外"
+        ]
+      },
+      {
+        "zh": "除法定节假日外，服务窗口每天开放。",
+        "en": "The service counter is open daily except on statutory holidays.",
+        "th": "เคาน์เตอร์บริการเปิดทุกวัน ยกเว้นวันหยุดตามกฎหมาย",
+        "focus": [
+          "除法定节假日外"
+        ]
+      },
+      {
+        "zh": "除最后一题以外，这张试卷的题目都不难。",
+        "en": "The questions on this paper are all fairly easy except the last one.",
+        "th": "ข้อสอบชุดนี้ทุกข้อไม่ยาก ยกเว้นข้อสุดท้าย",
+        "focus": [
+          "除最后一题以外"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-011-f-bc598b3751",
+    "topicId": "g6-011",
+    "level": 6,
+    "sourceForm": "不料",
+    "title": "不料：引出意外的转折",
+    "pattern": "预期/先前情况，不料+意外情况",
+    "zh": "连词“不料”引出没有预想到的情况，后项通常与先前预期形成反差，多用于叙述已经发生的事情。",
+    "en": "不料 introduces an unforeseen turn that usually contrasts with an earlier expectation. It is common in narratives about events that have already occurred.",
+    "th": "คำเชื่อม 不料 นำเหตุการณ์ที่ไม่คาดคิด โดยมักสวนทางกับสิ่งที่คาดไว้ก่อนหน้า ใช้บ่อยในการเล่าเหตุการณ์ที่เกิดขึ้นแล้ว",
+    "examples": [
+      {
+        "zh": "我们提前一小时出门，不料路上遇到了严重堵车。",
+        "en": "We left an hour early, but unexpectedly ran into a major traffic jam.",
+        "th": "เราออกจากบ้านก่อนเวลาหนึ่งชั่วโมง ไม่นึกว่าจะเจอรถติดหนักระหว่างทาง",
+        "focus": [
+          "不料路上遇到了严重堵车"
+        ]
+      },
+      {
+        "zh": "她原以为没人记得生日，不料同事们准备了蛋糕。",
+        "en": "She thought no one remembered her birthday, but her colleagues had prepared a cake.",
+        "th": "เธอนึกว่าไม่มีใครจำวันเกิดได้ ไม่นึกว่าเพื่อนร่วมงานเตรียมเค้กไว้",
+        "focus": [
+          "不料同事们准备了蛋糕"
+        ]
+      },
+      {
+        "zh": "孩子只是试着投稿，不料作品竟被杂志选中了。",
+        "en": "The child submitted the piece just to try, but unexpectedly it was selected by the magazine.",
+        "th": "เด็กลองส่งผลงานไปดูเท่านั้น ไม่นึกว่านิตยสารจะเลือกผลงานนั้น",
+        "focus": [
+          "不料作品竟被杂志选中了"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-011-f-718d11abdd",
+    "topicId": "g6-011",
+    "level": 6,
+    "sourceForm": "所",
+    "title": "所：把动词结构名词化",
+    "pattern": "施事+所+及物动词+的+名词 / 所+动词",
+    "zh": "结构助词“所”放在及物动词前，组成指代该动作对象的名词性结构，常见于书面语“所见、所提出的问题”；这里不是处所量词。",
+    "en": "The structural particle 所 precedes a transitive verb to form a nominal expression referring to its object, as in “what one has seen” or “the issues raised.” It is not the building classifier 所.",
+    "th": "คำช่วยโครงสร้าง 所 วางหน้ากริยาสกรรมเพื่อสร้างวลีที่ทำหน้าที่เป็นนามและชี้ถึงสิ่งที่เป็นกรรม เช่น สิ่งที่เห็นหรือปัญหาที่เสนอ ต่างจากลักษณนามอาคาร 所",
+    "examples": [
+      {
+        "zh": "这是我所见过的最完整的资料。",
+        "en": "This is the most complete set of materials I have ever seen.",
+        "th": "นี่คือข้อมูลที่ครบถ้วนที่สุดเท่าที่ฉันเคยเห็น",
+        "focus": [
+          "我所见过的"
+        ]
+      },
+      {
+        "zh": "你所关心的问题，我们会逐一回应。",
+        "en": "We will respond one by one to the issues you are concerned about.",
+        "th": "เราจะตอบประเด็นที่คุณห่วงใยทีละข้อ",
+        "focus": [
+          "你所关心的问题"
+        ]
+      },
+      {
+        "zh": "会议记录应准确反映大家所提出的意见。",
+        "en": "The minutes should accurately reflect the views everyone put forward.",
+        "th": "บันทึกการประชุมควรสะท้อนความคิดเห็นที่ทุกคนเสนออย่างถูกต้อง",
+        "focus": [
+          "大家所提出的意见"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-011-f-7275f14417",
+    "topicId": "g6-011",
+    "level": 6,
+    "sourceForm": "啦",
+    "title": "啦：带情绪地告知或催促",
+    "pattern": "句末+啦",
+    "zh": "语气助词“啦”常带“了”和“啊”融合的意味，表示新情况、兴奋告知或催促，多用于轻松口语；不作拟声词使用。",
+    "en": "The sentence-final particle 啦 often combines the force of 了 and 啊, marking news, excitement or urging in informal speech. It is not an imitation of a sound here.",
+    "th": "คำช่วยท้ายประโยค 啦 มักรวมความหมายของ 了 และ 啊 ใช้บอกสถานการณ์ใหม่ด้วยอารมณ์ตื่นเต้นหรือเร่งเร้าในภาษาพูดสบาย ๆ ไม่ใช่คำเลียนเสียง",
+    "examples": [
+      {
+        "zh": "开饭啦，大家快来洗手！",
+        "en": "Dinner is ready! Everyone, come and wash your hands!",
+        "th": "อาหารเสร็จแล้วจ้า ทุกคนรีบมาล้างมือกัน!",
+        "focus": [
+          "开饭啦"
+        ]
+      },
+      {
+        "zh": "我们终于到家啦！",
+        "en": "We are finally home!",
+        "th": "ในที่สุดเราก็ถึงบ้านแล้ว!",
+        "focus": [
+          "到家啦"
+        ]
+      },
+      {
+        "zh": "别等啦，电影已经开始了。",
+        "en": "Stop waiting; the film has already started.",
+        "th": "ไม่ต้องรอแล้ว หนังเริ่มแล้วนะ",
+        "focus": [
+          "别等啦"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-011-f-59f1c5af92",
+    "topicId": "g6-011",
+    "level": 6,
+    "sourceForm": "嘛",
+    "title": "嘛：提示显然的理由或事实",
+    "pattern": "理由/事实+嘛，说明 / 句末+嘛",
+    "zh": "语气助词“嘛”提示说话人认为容易理解或已经明白的理由、事实，口语中可带解释、劝说意味；区别于疑问助词“吗”。",
+    "en": "The particle 嘛 presents a reason or fact as obvious or understandable, often in explanation or persuasion. It differs from the question particle 吗.",
+    "th": "คำช่วย 嘛 ชี้ว่าผู้พูดเห็นเหตุผลหรือข้อเท็จจริงนั้นว่าเข้าใจได้ง่ายหรือรู้กันอยู่แล้ว มักใช้เพื่ออธิบายหรือเกลี้ยกล่อม ต่างจากคำช่วยคำถาม 吗",
+    "examples": [
+      {
+        "zh": "第一次上台嘛，紧张一点很正常。",
+        "en": "It is your first time on stage, after all; being a little nervous is normal.",
+        "th": "ขึ้นเวทีครั้งแรกนี่นา จะตื่นเต้นหน่อยก็เป็นเรื่องปกติ",
+        "focus": [
+          "第一次上台嘛"
+        ]
+      },
+      {
+        "zh": "有不懂的地方就问嘛，别不好意思。",
+        "en": "If there is something you do not understand, just ask; there is no need to feel embarrassed.",
+        "th": "ไม่เข้าใจตรงไหนก็ถามสิ ไม่ต้องเกรงใจ",
+        "focus": [
+          "问嘛"
+        ]
+      },
+      {
+        "zh": "我们是朋友嘛，互相帮忙是应该的。",
+        "en": "We are friends, after all; of course we should help each other.",
+        "th": "เราก็เป็นเพื่อนกันนี่นา ช่วยเหลือกันเป็นเรื่องที่ควรทำ",
+        "focus": [
+          "我们是朋友嘛"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-011-f-b68828b843",
+    "topicId": "g6-011",
+    "level": 6,
+    "sourceForm": "也好",
+    "title": "也好：并列列举可接受的选择",
+    "pattern": "A也好，B也好，都/总之+共同判断",
+    "zh": "“也好”接在并列的词语或短语后，列举不同选择并引出共同结论，常有“不管哪一种都可以”的意味；不是“也+好看”等谓语组合。",
+    "en": "也好 follows parallel alternatives and leads to a shared conclusion, often conveying that either is acceptable or that the conclusion applies to both. It is not simply 也 followed by an adjective.",
+    "th": "也好 วางหลังตัวเลือกที่ขนานกันเพื่อนำไปสู่ข้อสรุปร่วม มักหมายถึงจะเป็นแบบไหนก็ได้หรือข้อสรุปใช้กับทั้งสอง ไม่ใช่เพียง 也 ตามด้วยคำคุณศัพท์",
+    "examples": [
+      {
+        "zh": "坐火车也好，坐飞机也好，我们都能准时到达。",
+        "en": "Whether we take the train or fly, we can arrive on time.",
+        "th": "จะนั่งรถไฟหรือนั่งเครื่องบิน เราก็ไปถึงตรงเวลาได้",
+        "focus": [
+          "坐火车也好",
+          "坐飞机也好"
+        ]
+      },
+      {
+        "zh": "大人也好，孩子也好，进馆前都要出示门票。",
+        "en": "Adults and children alike must show a ticket before entering.",
+        "th": "ไม่ว่าจะผู้ใหญ่หรือเด็ก ทุกคนต้องแสดงตั๋วก่อนเข้าชม",
+        "focus": [
+          "大人也好",
+          "孩子也好"
+        ]
+      },
+      {
+        "zh": "你写信也好，打电话也好，总得把情况告诉家里。",
+        "en": "Whether you write or call, you need to let your family know what is happening.",
+        "th": "เธอจะเขียนจดหมายหรือโทรศัพท์ก็ได้ แต่ต้องบอกทางบ้านให้รู้เรื่อง",
+        "focus": [
+          "写信也好",
+          "打电话也好"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-012-f-9d3993c836",
+    "topicId": "g6-012",
+    "level": 6,
+    "sourceForm": "A这A那",
+    "title": "A这A那：对各种对象反复做",
+    "pattern": "同一动词+这+同一动词+那",
+    "zh": "“A这A那”重复同一动词，表示动作涉及各种对象或琐事，常带忙碌、好奇或不满意味；A不能随意换成无关的两个动词。",
+    "en": "A这A那 repeats the same verb across various objects or details, often suggesting busyness, curiosity or complaint. The two verb positions are normally identical.",
+    "th": "A这A那 ใช้กริยาเดิมซ้ำเพื่อบอกว่าทำกับสิ่งหรือเรื่องจุกจิกหลายอย่าง มักสื่อความยุ่ง ความอยากรู้ หรือความไม่พอใจ ตำแหน่งกริยาทั้งสองมักใช้คำเดียวกัน",
+    "examples": [
+      {
+        "zh": "第一次进实验室，他问这问那，对每台仪器都很好奇。",
+        "en": "On his first visit to the laboratory, he asked about everything, curious about every instrument.",
+        "th": "เข้าแล็บครั้งแรก เขาก็ถามนั่นถามนี่ สนใจเครื่องมือทุกเครื่อง",
+        "focus": [
+          "问这问那"
+        ]
+      },
+      {
+        "zh": "出发前，妈妈忙着买这买那，准备了满满一箱东西。",
+        "en": "Before departure, Mom was busy buying all sorts of things and packed a full suitcase.",
+        "th": "ก่อนออกเดินทาง แม่ยุ่งกับการซื้อนั่นซื้อนี่จนเตรียมของเต็มกระเป๋า",
+        "focus": [
+          "买这买那"
+        ]
+      },
+      {
+        "zh": "你别总挑这挑那，先把真正的问题说清楚。",
+        "en": "Do not keep finding fault with everything; first explain the real problem clearly.",
+        "th": "อย่าเอาแต่ตินั่นตินี่ บอกปัญหาที่แท้จริงให้ชัดก่อน",
+        "focus": [
+          "挑这挑那"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-012-f-c35b5b9ff5",
+    "topicId": "g6-012",
+    "level": 6,
+    "sourceForm": "左A右B",
+    "title": "左A右B：反复或多方动作",
+    "pattern": "左+动词A+右+动词B",
+    "zh": "“左A右B”常组成四字固定表达，用对称方向词表示反复思量、多方动作或应付；应整体学习“左思右想”等常用搭配。",
+    "en": "左A右B often forms fixed four-character expressions for repeated thought, actions in different directions or evasive responses. Learn established combinations as whole expressions.",
+    "th": "左A右B มักเป็นสำนวนสี่ตัวอักษร ใช้คำทิศที่สมมาตรแสดงการคิดซ้ำ การทำหลายด้าน หรือการบ่ายเบี่ยง ควรเรียนคำที่ใช้จริงเป็นชุด",
+    "examples": [
+      {
+        "zh": "她左思右想，最后还是决定当面道歉。",
+        "en": "After thinking it over repeatedly, she decided to apologize in person.",
+        "th": "เธอคิดแล้วคิดอีก สุดท้ายก็ตัดสินใจขอโทษต่อหน้า",
+        "focus": [
+          "左思右想"
+        ]
+      },
+      {
+        "zh": "小狗在门口左顾右盼，等着主人回来。",
+        "en": "The dog looked around by the door, waiting for its owner to return.",
+        "th": "สุนัขมองซ้ายมองขวาอยู่หน้าประตู รอเจ้าของกลับมา",
+        "focus": [
+          "左顾右盼"
+        ]
+      },
+      {
+        "zh": "一谈到谁来负责，他就左推右挡，不肯明确回答。",
+        "en": "Whenever responsibility came up, he dodged the issue and refused to give a clear answer.",
+        "th": "พอพูดว่าใครจะรับผิดชอบ เขาก็บ่ายเบี่ยงไม่ยอมตอบให้ชัด",
+        "focus": [
+          "左推右挡"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-013-f-c4ac954125",
+    "topicId": "g6-013",
+    "level": 6,
+    "sourceForm": "好（不）容易",
+    "title": "好（不）容易：费力后终于成功",
+    "pattern": "好不容易/好容易+才/终于+达到的结果",
+    "zh": "固定短语“好不容易”和带相应语境的“好容易”都可表示费了很大力气才成功，“不”不否定成功。另在“好容易啊”等直接评价中，“好容易”也可真指很容易，必须看语境。",
+    "en": "The fixed 好不容易 and, in suitable contexts, 好容易 both mean “only after great difficulty”; 不 does not negate success. In a direct evaluation such as 好容易啊, 好容易 can instead literally mean “so easy.” Context determines the reading.",
+    "th": "สำนวน 好不容易 และ 好容易 ในบริบทที่เหมาะสมต่างหมายถึงกว่าจะสำเร็จก็ยากมาก โดย 不 ไม่ได้ปฏิเสธผลสำเร็จ แต่ 好容易 ในการประเมินตรง ๆ เช่น 好容易啊 อาจแปลว่าง่ายมากจริง ๆ ต้องดูบริบท",
+    "examples": [
+      {
+        "zh": "我们排了两个小时的队，好不容易才买到票。",
+        "en": "We queued for two hours and only then finally managed to get tickets.",
+        "th": "เราต่อแถวสองชั่วโมง กว่าจะซื้อตั๋วได้ไม่ง่ายเลย",
+        "focus": [
+          "好不容易才买到票"
+        ]
+      },
+      {
+        "zh": "修理师傅忙了一上午，好容易才把机器修好。",
+        "en": "The technician worked all morning before finally getting the machine repaired.",
+        "th": "ช่างซ่อมทำงานทั้งเช้า กว่าจะซ่อมเครื่องเสร็จได้ก็ลำบากมาก",
+        "focus": [
+          "好容易才把机器修好"
+        ]
+      },
+      {
+        "zh": "她好不容易说服了家人，不想轻易放弃这次机会。",
+        "en": "After finally persuading her family with great effort, she did not want to give up this opportunity easily.",
+        "th": "เธอพยายามอย่างมากกว่าจะโน้มน้าวครอบครัวได้ จึงไม่อยากปล่อยโอกาสนี้ไปง่าย ๆ",
+        "focus": [
+          "好不容易说服了家人"
+        ]
+      },
+      {
+        "zh": "这道题好容易啊，我一眼就看出了答案。",
+        "en": "This problem is so easy; I could see the answer at a glance.",
+        "th": "โจทย์ข้อนี้ง่ายจัง ฉันมองแวบเดียวก็รู้คำตอบ",
+        "focus": [
+          "好容易啊"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-013-f-29c53e5943",
+    "topicId": "g6-013",
+    "level": 6,
+    "sourceForm": "那倒（也）是",
+    "title": "那倒（也）是：承认对方有理",
+    "pattern": "对方提出理由；那倒是/那倒也是+回应",
+    "zh": "“那倒是、那倒也是”在对话中承认对方刚说的一点有道理，常带思考后让步的意味；可以继续保留其他意见。",
+    "en": "那倒是 and 那倒也是 concede that the other person has a valid point, often after reconsideration. The speaker may still have other reservations.",
+    "th": "那倒是 และ 那倒也是 ใช้ยอมรับในบทสนทนาว่าสิ่งที่อีกฝ่ายเพิ่งพูดมีเหตุผล มักสื่อว่ายอมรับหลังคิดแล้ว และยังอาจมีข้อเห็นต่างอื่นได้",
+    "examples": [
+      {
+        "zh": "“雨天走山路不安全。”“那倒也是，我们改天再去吧。”",
+        "en": "“Mountain paths are unsafe in the rain.” “That is true; let us go another day.”",
+        "th": "“วันฝนตกเดินทางบนเขาไม่ปลอดภัย” “ก็จริงนะ งั้นไปวันอื่นกันเถอะ”",
+        "focus": [
+          "那倒也是"
+        ]
+      },
+      {
+        "zh": "“这家店虽然远，修得却很专业。”“那倒是，上次修的表一直没出问题。”",
+        "en": "“That shop is far away, but the repairs are very professional.” “True; the watch they repaired last time has worked perfectly since.”",
+        "th": "“ร้านนั้นถึงจะไกล แต่ซ่อมได้มืออาชีพมาก” “ก็จริง นาฬิกาที่ซ่อมครั้งก่อนยังไม่มีปัญหาเลย”",
+        "focus": [
+          "那倒是"
+        ]
+      },
+      {
+        "zh": "“先做小规模测试，风险会低一些。”“那倒也是，不过时间要重新安排。”",
+        "en": "“A small-scale test first would reduce the risk.” “That is a fair point, but we will need to revise the schedule.”",
+        "th": "“ทดลองขนาดเล็กก่อนจะเสี่ยงน้อยกว่า” “ก็มีเหตุผลนะ แต่ต้องจัดเวลาใหม่”",
+        "focus": [
+          "那倒也是"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-013-f-81d8af8a3b",
+    "topicId": "g6-013",
+    "level": 6,
+    "sourceForm": "算了",
+    "title": "算了：放弃或不再追究",
+    "pattern": "算了，后续说明 / 事情+就算了",
+    "zh": "“算了”作为固定说法，表示放弃计划、停止争论或不再追究，语气可宽慰也可失望；这里不是完成计算的“算了”。",
+    "en": "The fixed expression 算了 means let it go, give up the plan or stop pursuing a matter. Its tone can be reassuring or disappointed; it does not refer to completing a calculation.",
+    "th": "สำนวน 算了 หมายถึงช่างเถอะ เลิกแผน หยุดเถียง หรือไม่เอาเรื่องต่อ น้ำเสียงอาจปลอบใจหรือผิดหวัง ไม่ใช่คำว่าคำนวณเสร็จแล้ว",
+    "examples": [
+      {
+        "zh": "算了，店已经关门了，我们明天再来。",
+        "en": "Forget it; the shop is closed. We will come back tomorrow.",
+        "th": "ช่างเถอะ ร้านปิดแล้ว พรุ่งนี้ค่อยมาใหม่",
+        "focus": [
+          "算了"
+        ]
+      },
+      {
+        "zh": "杯子是不小心打破的，这件事就算了。",
+        "en": "The cup was broken by accident; let us leave it at that.",
+        "th": "แก้วแตกโดยไม่ตั้งใจ เรื่องนี้ก็ปล่อยไปเถอะ",
+        "focus": [
+          "这件事就算了"
+        ]
+      },
+      {
+        "zh": "“还要继续争下去吗？”“算了，先听听老师怎么说。”",
+        "en": "“Are we going to keep arguing?” “Let it go; let us hear what the teacher says first.”",
+        "th": "“จะเถียงกันต่อไหม” “พอเถอะ ฟังครูก่อนว่าอย่างไร”",
+        "focus": [
+          "算了"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-013-f-5fb11f37f4",
+    "topicId": "g6-013",
+    "level": 6,
+    "sourceForm": "得了",
+    "title": "得了：制止或结束话题",
+    "pattern": "得了（吧），别/不要+动词",
+    "zh": "独立使用的“得了”读dé le，表示“行了、够了”，常用来制止夸张、争论或继续某种动作，可能显得不耐烦；区别于“做得了”的liǎo。",
+    "en": "The independent expression 得了 (dé le) means “enough” or “come on,” often stopping exaggeration, argument or an action. It may sound impatient and differs from the potential complement 得了 (de liǎo).",
+    "th": "得了 เมื่อใช้เป็นสำนวนอิสระอ่าน dé le หมายถึงพอเถอะหรือพอแล้ว มักใช้หยุดคำพูดเกินจริง การเถียง หรือการกระทำ อาจฟังหงุดหงิด ต่างจาก 得了 ที่อ่าน de liǎo",
+    "examples": [
+      {
+        "zh": "得了，别再夸我了，这次是大家一起做成的。",
+        "en": "Enough praise for me; we all made this happen together.",
+        "th": "พอเถอะ ไม่ต้องชมฉันแล้ว ครั้งนี้ทุกคนช่วยกันทำจนสำเร็จ",
+        "focus": [
+          "得了"
+        ]
+      },
+      {
+        "zh": "“我一天就能写完这本书！”“得了吧，你先把提纲写好。”",
+        "en": "“I can write the whole book in a day!” “Come on; finish the outline first.”",
+        "th": "“ฉันเขียนหนังสือทั้งเล่มเสร็จในวันเดียวได้!” “พอเถอะ เขียนโครงเรื่องให้เสร็จก่อน”",
+        "focus": [
+          "得了吧"
+        ]
+      },
+      {
+        "zh": "得了，别争了，我们按原来的约定办。",
+        "en": "Enough, stop arguing. We will follow the original agreement.",
+        "th": "พอแล้ว อย่าเถียงกันเลย ทำตามที่ตกลงกันไว้เดิมเถอะ",
+        "focus": [
+          "得了"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-014-f-38c786e09c",
+    "topicId": "g6-014",
+    "level": 6,
+    "sourceForm": "A一+量词，B一+量词",
+    "title": "A一量词B一量词：多人零星参与",
+    "pattern": "参与者A+一+量词，参与者B+一+量词",
+    "zh": "这个格式并列不同参与者各自的一点话语、钱物或动作，常表现七嘴八舌、凑集或零星合作；量词必须与语境中的动作或对象相配。",
+    "en": "This frame pairs small contributions from different people, such as remarks, money or actions, suggesting overlapping talk, pooling or piecemeal collaboration. Choose a classifier suited to the contribution.",
+    "th": "โครงนี้วางส่วนเล็ก ๆ ที่แต่ละคนพูด ให้ หรือทำคู่กัน มักสื่อว่าพูดแทรกกัน ช่วยกันรวบรวม หรือผลัดกันทำทีละนิด ต้องเลือกลักษณนามให้เหมาะ",
+    "examples": [
+      {
+        "zh": "孩子们你一言我一语，兴奋地讲着旅行见闻。",
+        "en": "The children excitedly chimed in with one remark after another about their trip.",
+        "th": "เด็ก ๆ ต่างพูดคนละคำสองคำอย่างตื่นเต้น เล่าเรื่องที่พบระหว่างเดินทาง",
+        "focus": [
+          "你一言我一语"
+        ]
+      },
+      {
+        "zh": "同学们你一块我一块，很快凑够了买球的钱。",
+        "en": "The students each chipped in a little money and soon had enough to buy the ball.",
+        "th": "เพื่อน ๆ ช่วยกันออกเงินคนละนิด ไม่นานก็ได้เงินพอซื้อลูกบอล",
+        "focus": [
+          "你一块我一块"
+        ]
+      },
+      {
+        "zh": "大家你一笔我一笔，合画了一张欢迎海报。",
+        "en": "Everyone added a stroke here and there, creating a welcome poster together.",
+        "th": "ทุกคนช่วยกันวาดคนละนิด จนได้โปสเตอร์ต้อนรับหนึ่งแผ่น",
+        "focus": [
+          "你一笔我一笔"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-014-f-8f17da072e",
+    "topicId": "g6-014",
+    "level": 6,
+    "sourceForm": "东一A，西一A",
+    "title": "东一A西一A：零散分布",
+    "pattern": "东一+量词/短语，西一+同类量词/短语",
+    "zh": "“东一A，西一A”表示事物散在不同位置或行为缺乏条理，“东、西”不一定是真实方向；前后应是同类对象或动作。",
+    "en": "东一A，西一A describes items scattered around or actions carried out without order. 东 and 西 need not be literal directions, and the two parts should concern comparable items or actions.",
+    "th": "东一A，西一A บอกว่าสิ่งของกระจายอยู่หลายจุดหรือทำอย่างไม่เป็นระเบียบ 东 และ 西 ไม่จำเป็นต้องเป็นทิศจริง ส่วนหน้าหลังควรกล่าวถึงสิ่งหรือการกระทำประเภทเดียวกัน",
+    "examples": [
+      {
+        "zh": "资料东一张，西一张，找起来很费时间。",
+        "en": "The papers are scattered here and there, making them time-consuming to find.",
+        "th": "เอกสารวางอยู่ตรงนี้แผ่นตรงนั้นแผ่น หาแล้วเสียเวลามาก",
+        "focus": [
+          "东一张",
+          "西一张"
+        ]
+      },
+      {
+        "zh": "草地上东一堆，西一堆，散着游客留下的垃圾。",
+        "en": "Piles of litter left by visitors are scattered across the lawn.",
+        "th": "บนสนามหญ้ามีขยะที่นักท่องเที่ยวทิ้งไว้กระจัดกระจายเป็นกอง ๆ",
+        "focus": [
+          "东一堆",
+          "西一堆"
+        ]
+      },
+      {
+        "zh": "他的文章东一句，西一句，始终没有说清楚中心意思。",
+        "en": "His article jumps from one disconnected remark to another without making its main point clear.",
+        "th": "บทความของเขาเขียนตรงนี้ประโยคตรงนั้นประโยค จนไม่บอกใจความหลักให้ชัดสักที",
+        "focus": [
+          "东一句",
+          "西一句"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-015-f-80af3033be",
+    "topicId": "g6-015",
+    "level": 6,
+    "sourceForm": "到……为止",
+    "title": "到……为止：明确终点",
+    "pattern": "到+时间/位置/数量界限+为止",
+    "zh": "“到……为止”明确时间、位置或数量的终点，可总结截至某时的情况，也可规定做到哪里就停；“到”后要给出终点。",
+    "en": "到…为止 sets an endpoint in time, position or quantity. It can summarize results up to a point or specify where an action must stop.",
+    "th": "到…为止 กำหนดจุดสิ้นสุดด้านเวลา ตำแหน่ง หรือจำนวน ใช้สรุปผลจนถึงจุดหนึ่งหรือกำหนดว่าทำถึงไหนแล้วหยุด โดยหลัง 到 ต้องเป็นจุดสิ้นสุด",
+    "examples": [
+      {
+        "zh": "到今天为止，我们已经收到三十份申请。",
+        "en": "As of today, we have received thirty applications.",
+        "th": "จนถึงวันนี้ เราได้รับใบสมัครแล้วสามสิบฉบับ",
+        "focus": [
+          "到今天为止"
+        ]
+      },
+      {
+        "zh": "今天先读到第三章为止，不必继续往后看。",
+        "en": "For today, read through chapter three and stop there; there is no need to continue.",
+        "th": "วันนี้อ่านถึงบทที่สามก็พอ ไม่ต้องอ่านต่อ",
+        "focus": [
+          "到第三章为止"
+        ]
+      },
+      {
+        "zh": "这次报名到本周五下午五点为止。",
+        "en": "Registration closes at five o’clock this Friday afternoon.",
+        "th": "การสมัครครั้งนี้สิ้นสุดวันศุกร์นี้เวลาห้าโมงเย็น",
+        "focus": [
+          "到本周五下午五点为止"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-016-f-6c66b007b9",
+    "topicId": "g6-016",
+    "level": 6,
+    "sourceForm": "X到Y头上来了",
+    "title": "X到Y头上来了：事情落到某人身上",
+    "pattern": "动作+到+某人+头上来了",
+    "zh": "这个格式把“头上”作比喻，表示责怪、责任、玩笑等落到或指向某人，常带不满、惊讶等情绪；不必有真实的头部动作。",
+    "en": "This figurative frame directs blame, responsibility, teasing or something similar at a person, often with surprise or dissatisfaction. It need not involve anyone’s physical head.",
+    "th": "โครงนี้ใช้คำว่าบนหัวในเชิงเปรียบ หมายถึงคำตำหนิ ความรับผิดชอบ หรือการล้อเล่นมาถึงใคร มักสื่อความไม่พอใจหรือประหลาดใจ ไม่จำเป็นต้องเกี่ยวกับศีรษะจริง",
+    "examples": [
+      {
+        "zh": "这不是我的失误，怎么又怪到我头上来了？",
+        "en": "This was not my mistake; why am I being blamed again?",
+        "th": "นี่ไม่ใช่ความผิดฉัน ทำไมมาโทษฉันอีกแล้ว",
+        "focus": [
+          "怪到我头上来了"
+        ]
+      },
+      {
+        "zh": "明明是流程出了问题，责任却推到新人头上来了。",
+        "en": "The process was clearly at fault, but the responsibility was pushed onto the new employee.",
+        "th": "ทั้งที่ขั้นตอนมีปัญหา แต่กลับโยนความรับผิดชอบมาให้พนักงานใหม่",
+        "focus": [
+          "推到新人头上来了"
+        ]
+      },
+      {
+        "zh": "你们越说越起劲，玩笑都开到老师头上来了。",
+        "en": "You are getting so carried away that you have started teasing the teacher too.",
+        "th": "พวกเธอพูดกันเพลินใหญ่ จนล้อเล่นมาถึงครูแล้ว",
+        "focus": [
+          "开到老师头上来了"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-016-f-682da6a86a",
+    "topicId": "g6-016",
+    "level": 6,
+    "sourceForm": "不X不……，一X……",
+    "title": "不X不……一X……：行动后才发现",
+    "pattern": "不+同一动作+不+认识/反应，一+同一动作+就/才+新认识/反应",
+    "zh": "这个格式对比行动前后的认识或感受，突出一做某事就发现显著情况。X前后重复，后面应有值得强调的新发现或变化。",
+    "en": "This frame contrasts awareness or feelings before and after an action, highlighting a striking discovery once the action is taken. X is repeated in both clauses.",
+    "th": "โครงนี้เปรียบเทียบความรู้หรือความรู้สึกก่อนและหลังลงมือ เน้นว่าพอทำแล้วจึงพบสิ่งเด่นชัด โดย X ใช้การกระทำเดิมซ้ำทั้งสองส่วน",
+    "examples": [
+      {
+        "zh": "这些开支不算不知道，一算才发现比预算多了一半。",
+        "en": "We did not realize it until we added up the expenses and found they were fifty percent over budget.",
+        "th": "ค่าใช้จ่ายพวกนี้ไม่คำนวณก็ไม่รู้ พอคำนวณถึงพบว่าเกินงบไปครึ่งหนึ่ง",
+        "focus": [
+          "不算不知道",
+          "一算才发现"
+        ]
+      },
+      {
+        "zh": "这台旧电脑不比不觉得，一比就发现速度差得很远。",
+        "en": "The old computer did not seem so slow until a comparison revealed a huge difference in speed.",
+        "th": "คอมพิวเตอร์เก่านี้ไม่เทียบก็ไม่รู้สึก พอเทียบแล้วจึงเห็นว่าความเร็วต่างกันมาก",
+        "focus": [
+          "不比不觉得",
+          "一比就发现"
+        ]
+      },
+      {
+        "zh": "这件事不问不知道，一问才知道大家都遇到过。",
+        "en": "We only learned that everyone had encountered this problem after we asked about it.",
+        "th": "เรื่องนี้ไม่ถามก็ไม่รู้ พอถามจึงรู้ว่าทุกคนเคยเจอเหมือนกัน",
+        "focus": [
+          "不问不知道",
+          "一问才知道"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-017-f-0f03792079",
+    "topicId": "g6-017",
+    "level": 6,
+    "sourceForm": "好你个X",
+    "title": "好你个X：对熟人的强烈感叹",
+    "pattern": "好你个+称呼/名词",
+    "zh": "“好你个X”直接对对方表达突然的责备、惊讶或戏谑赞赏，“好”不一定褒义；常用于熟人间，正式场合不作礼貌称呼。",
+    "en": "好你个X directly addresses someone with surprise, reproach or playful admiration. 好 is not always positive; the expression usually relies on familiarity.",
+    "th": "好你个X ใช้เรียกอีกฝ่ายด้วยความประหลาดใจ ตำหนิ หรือชมแบบหยอก โดย 好 ไม่จำเป็นต้องเป็นคำชม มักใช้กับคนสนิท ไม่ใช่คำเรียกสุภาพในสถานการณ์ทางการ",
+    "examples": [
+      {
+        "zh": "好你个小林，原来生日惊喜是你安排的！",
+        "en": "Xiao Lin, you rascal—so you arranged the birthday surprise!",
+        "th": "เสี่ยวหลินตัวดี ที่แท้เธอเป็นคนจัดเซอร์ไพรส์วันเกิดนี่เอง!",
+        "focus": [
+          "好你个小林"
+        ]
+      },
+      {
+        "zh": "好你个调皮鬼，竟然把我的帽子藏起来了！",
+        "en": "You little troublemaker—you actually hid my hat!",
+        "th": "เจ้าตัวแสบ ถึงกับเอาหมวกฉันไปซ่อนเชียว!",
+        "focus": [
+          "好你个调皮鬼"
+        ]
+      },
+      {
+        "zh": "“好你个老朋友，回来了也不提前说一声！”他笑着说。",
+        "en": "“You old rascal, coming back without telling me!” he said to his old friend with a smile.",
+        "th": "เขาหัวเราะแล้วพูดว่า “เพื่อนตัวดี กลับมาก็ไม่บอกล่วงหน้าสักคำ!”",
+        "focus": [
+          "好你个老朋友"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-018-f-e44b1f2107",
+    "topicId": "g6-018",
+    "level": 6,
+    "sourceForm": "早（也）不X，晚（也）不X",
+    "title": "早不X晚不X：抱怨时机不合适",
+    "pattern": "早（也）不+动作，晚（也）不+同一动作，偏偏+不合适的时机",
+    "zh": "这个格式重复同一动作，抱怨它偏在最不合适的时刻发生，后面常用“偏偏”；不是客观说明早晚都不发生。",
+    "en": "This frame repeats an action to complain that it happened at the worst possible moment, often followed by 偏偏. It is not a neutral statement about morning and evening.",
+    "th": "โครงนี้ซ้ำการกระทำเดิมเพื่อบ่นว่าดันเกิดในเวลาที่ไม่เหมาะที่สุด มักตามด้วย 偏偏 ไม่ใช่การบอกตามจริงว่าเช้าหรือเย็นไม่เกิด",
+    "examples": [
+      {
+        "zh": "早不下雨，晚不下雨，偏偏我们出门时下起雨来。",
+        "en": "Of all times, it had to start raining just as we went out.",
+        "th": "ไม่ตกเวลาอื่น ดันมาตกตอนเราออกจากบ้านพอดี",
+        "focus": [
+          "早不下雨",
+          "晚不下雨"
+        ]
+      },
+      {
+        "zh": "打印机早也不坏，晚也不坏，偏偏在交报告前坏了。",
+        "en": "The printer chose the worst moment to break down, just before the report was due.",
+        "th": "เครื่องพิมพ์ไม่เสียตอนไหน ดันเสียก่อนส่งรายงานพอดี",
+        "focus": [
+          "早也不坏",
+          "晚也不坏"
+        ]
+      },
+      {
+        "zh": "你早不说，晚不说，怎么等到大家出发了才说？",
+        "en": "Why did you choose to mention it only after everyone had set off?",
+        "th": "ไม่บอกเวลาอื่น ทำไมต้องรอทุกคนออกเดินทางแล้วค่อยบอก",
+        "focus": [
+          "早不说",
+          "晚不说"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-019-f-641da84a32",
+    "topicId": "g6-019",
+    "level": 6,
+    "sourceForm": "看/瞧+把+宾语（施事）+X得",
+    "title": "看/瞧把……X得：感叹强烈状态",
+    "pattern": "看/瞧+把+某人+状态词+得，具体表现",
+    "zh": "这个口语感叹格式突出某人显露的强烈状态，常带关切或调侃。把后的宾语是后面状态的主体，“得”后可接表现，也可停顿省略。",
+    "en": "This spoken exclamation highlights someone’s intense visible state, often with concern or teasing. The person after 把 experiences the following state; a description may follow 得 or be left implied.",
+    "th": "โครงอุทานภาษาพูดนี้เน้นสภาพที่แสดงออกอย่างรุนแรงของใคร มักสื่อความห่วงใยหรือหยอก คนหลัง 把 เป็นผู้มีสภาพนั้น หลัง 得 อาจบอกอาการต่อหรือเว้นไว้",
+    "examples": [
+      {
+        "zh": "看把你急得，话都说不清了！",
+        "en": "Look how flustered you are—you cannot even get your words out clearly!",
+        "th": "ดูเธอร้อนใจเข้า พูดแทบไม่รู้เรื่องแล้ว!",
+        "focus": [
+          "看把你急得"
+        ]
+      },
+      {
+        "zh": "瞧把孩子乐得，嘴都合不拢了！",
+        "en": "Look how delighted the child is—he cannot stop grinning!",
+        "th": "ดูเด็กดีใจสิ ยิ้มจนหุบปากไม่ลงแล้ว!",
+        "focus": [
+          "瞧把孩子乐得"
+        ]
+      },
+      {
+        "zh": "看把他忙得，连午饭都顾不上吃！",
+        "en": "Look how busy he is—he has not even had time for lunch!",
+        "th": "ดูเขายุ่งเข้า แม้แต่มื้อเที่ยงก็ยังไม่มีเวลากิน!",
+        "focus": [
+          "看把他忙得"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 312,
+      "printedPage": 310
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-020-f-d432ef2f83",
+    "topicId": "g6-020",
+    "level": 6,
+    "sourceForm": "放着X不Y",
+    "title": "放着X不Y：有条件却不利用",
+    "pattern": "放着+可用资源/条件+不+相应用途的动词",
+    "zh": "“放着X不Y”强调有现成的资源或条件却不利用，常带不解或责备；X与Y之间必须有自然的用途关系。",
+    "en": "放着X不Y questions or criticizes the failure to use an available resource or opportunity. X must naturally be something used for action Y.",
+    "th": "放着X不Y เน้นว่ามีทรัพยากรหรือเงื่อนไขพร้อมแต่กลับไม่ใช้ มักสื่อความไม่เข้าใจหรือตำหนิ โดย X ต้องมีความสัมพันธ์ด้านการใช้กับ Y ตามธรรมชาติ",
+    "examples": [
+      {
+        "zh": "你放着现成的地图不用，为什么还要到处问路？",
+        "en": "Why keep asking for directions when there is a map right here you could use?",
+        "th": "มีแผนที่พร้อมอยู่แล้วไม่ใช้ ทำไมยังเที่ยวถามทางอีก",
+        "focus": [
+          "放着现成的地图不用"
+        ]
+      },
+      {
+        "zh": "放着电梯不坐，他坚持爬了十二层楼。",
+        "en": "Although an elevator was available, he insisted on climbing twelve floors.",
+        "th": "มีลิฟต์แต่ไม่ขึ้น เขายืนยันจะเดินขึ้นบันไดสิบสองชั้น",
+        "focus": [
+          "放着电梯不坐"
+        ]
+      },
+      {
+        "zh": "放着这么好的机会不试一试，以后可能会后悔。",
+        "en": "You may regret it later if you let such a good opportunity pass without trying.",
+        "th": "มีโอกาสดีขนาดนี้แต่ไม่ลอง อาจเสียใจภายหลังได้",
+        "focus": [
+          "放着这么好的机会不试一试"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 313,
+      "printedPage": 311
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-021-f-cf49f751b5",
+    "topicId": "g6-021",
+    "level": 6,
+    "sourceForm": "X了就X了，（没）有……",
+    "title": "X了就X了：接受既成事实",
+    "pattern": "同一动词+了就+同一动词+了，没/有+后续说明",
+    "zh": "这个格式承认事情已经发生，表示不必继续纠结或追究，后面常用“没什么、没有必要、有……”说明；语气是否合适取决于后果轻重。",
+    "en": "This frame accepts a completed event and discourages further worry or blame, often followed by reassurance with 没 or 有. Its appropriateness depends on the seriousness of the consequences.",
+    "th": "โครงนี้ยอมรับว่าเรื่องเกิดขึ้นแล้วและชวนไม่ให้กังวลหรือเอาเรื่องต่อ มักตามด้วยคำอธิบายที่ใช้ 没 หรือ 有 ความเหมาะสมขึ้นอยู่กับความร้ายแรงของผล",
+    "examples": [
+      {
+        "zh": "杯子碎了就碎了，没什么大不了的，人没受伤就好。",
+        "en": "If the cup is broken, it is broken; it is not a big deal as long as no one was hurt.",
+        "th": "แก้วแตกก็แตกไป ไม่ใช่เรื่องใหญ่อะไร ขอแค่คนไม่เจ็บก็พอ",
+        "focus": [
+          "碎了就碎了"
+        ]
+      },
+      {
+        "zh": "这场演出错过了就错过了，没必要一直自责。",
+        "en": "We missed this performance; there is no need to keep blaming yourself.",
+        "th": "พลาดการแสดงครั้งนี้ก็พลาดไป ไม่จำเป็นต้องโทษตัวเองตลอด",
+        "focus": [
+          "错过了就错过了"
+        ]
+      },
+      {
+        "zh": "票根丢了就丢了，有电子记录可以查询。",
+        "en": "If the ticket stub is lost, let it go; there is an electronic record we can check.",
+        "th": "ต้นขั้วตั๋วหายก็หายไป ยังมีข้อมูลอิเล็กทรอนิกส์ให้ตรวจสอบได้",
+        "focus": [
+          "丢了就丢了"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 313,
+      "printedPage": 311
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-022-f-b31926339f",
+    "topicId": "g6-022",
+    "level": 6,
+    "sourceForm": "这/那也不X，那/这也不Y",
+    "title": "这也不X那也不Y：多项否定或不满",
+    "pattern": "这/那+也不+谓语A，那/这+也不+谓语B",
+    "zh": "这个格式连续否定不同对象或选择，常表达挑剔、不满或选择受限；“这、那”泛指不同事项，不要求真有近远区别。",
+    "en": "This frame rejects different items or options in succession, often conveying pickiness, dissatisfaction or limited choices. 这 and 那 refer to different matters rather than literal distance.",
+    "th": "โครงนี้ปฏิเสธสิ่งหรือตัวเลือกหลายอย่างต่อกัน มักสื่อความจู้จี้ ไม่พอใจ หรือมีทางเลือกจำกัด 这 และ 那 หมายถึงเรื่องต่าง ๆ ไม่จำเป็นต้องใกล้ไกลจริง",
+    "examples": [
+      {
+        "zh": "你这也不吃，那也不吃，我真不知道该做什么菜。",
+        "en": "You will not eat this or that; I really do not know what to cook.",
+        "th": "เธอไม่กินทั้งอันนี้อันนั้น ฉันไม่รู้จริง ๆ ว่าควรทำอาหารอะไร",
+        "focus": [
+          "这也不吃",
+          "那也不吃"
+        ]
+      },
+      {
+        "zh": "这也不许碰，那也不许动，孩子们只好站在门口看。",
+        "en": "They were not allowed to touch this or move that, so the children could only watch from the doorway.",
+        "th": "อันนี้ก็ห้ามแตะ อันนั้นก็ห้ามขยับ เด็ก ๆ จึงได้แต่ยืนดูอยู่ที่ประตู",
+        "focus": [
+          "这也不许碰",
+          "那也不许动"
+        ]
+      },
+      {
+        "zh": "选会场时，这也不合适，那也不方便，大家讨论了很久。",
+        "en": "When choosing a meeting venue, one option was unsuitable and another inconvenient, so the discussion went on for a long time.",
+        "th": "ตอนเลือกสถานที่ประชุม ที่นี่ก็ไม่เหมาะ ที่นั่นก็ไม่สะดวก ทุกคนจึงคุยกันอยู่นาน",
+        "focus": [
+          "这也不合适",
+          "那也不方便"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 313,
+      "printedPage": 311
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-022-f-dc058b9172",
+    "topicId": "g6-022",
+    "level": 6,
+    "sourceForm": "X归X，Y归Y",
+    "title": "X归X，Y归Y：把两件事分开",
+    "pattern": "事项X+归+事项X，事项Y+归+事项Y",
+    "zh": "这个格式把两件有关却应区别处理的事分开，强调不能因为一方面而混淆另一方面；X与Y各自重复。",
+    "en": "This frame separates two related matters that should be handled differently, insisting that one should not be confused with the other. Each item repeats around 归.",
+    "th": "โครงนี้แยกสองเรื่องที่เกี่ยวข้องกันแต่ควรจัดการต่างกัน เน้นว่าไม่ควรนำเรื่องหนึ่งมาปนกับอีกเรื่อง โดย X และ Y ซ้ำอยู่คนละฝั่งของ 归",
+    "examples": [
+      {
+        "zh": "玩笑归玩笑，工作归工作，正式报告里不能乱写。",
+        "en": "Joking is one thing and work is another; you cannot write carelessly in an official report.",
+        "th": "เรื่องเล่นก็ส่วนเล่น เรื่องงานก็ส่วนงาน จะเขียนรายงานทางการส่งเดชไม่ได้",
+        "focus": [
+          "玩笑归玩笑",
+          "工作归工作"
+        ]
+      },
+      {
+        "zh": "朋友归朋友，生意归生意，账目还是要写清楚。",
+        "en": "Friendship is one thing and business is another; the accounts still need to be clear.",
+        "th": "มิตรภาพก็ส่วนมิตรภาพ ธุรกิจก็ส่วนธุรกิจ บัญชีก็ยังต้องทำให้ชัด",
+        "focus": [
+          "朋友归朋友",
+          "生意归生意"
+        ]
+      },
+      {
+        "zh": "同情归同情，责任归责任，该承担的部分不能回避。",
+        "en": "Sympathy is one thing and responsibility is another; the duties involved cannot be avoided.",
+        "th": "ความเห็นใจก็ส่วนความเห็นใจ ความรับผิดชอบก็ส่วนความรับผิดชอบ จะหลีกเลี่ยงส่วนที่ต้องรับไม่ได้",
+        "focus": [
+          "同情归同情",
+          "责任归责任"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 313,
+      "printedPage": 311
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-022-f-c84bc9320c",
+    "topicId": "g6-022",
+    "level": 6,
+    "sourceForm": "看你X的/瞧他X的",
+    "title": "看你X的/瞧他X的：评价眼前表现",
+    "pattern": "看/瞧+人称代词+状态词+的",
+    "zh": "这个口语感叹格式针对眼前的状态或表现，可表达关心、调侃或责备。“的”带感叹语气，不要误写成后面必须接名词的定语。",
+    "en": "This spoken exclamation reacts to someone’s visible state or behavior, with concern, teasing or blame. Final 的 carries exclamatory force and does not require a following noun.",
+    "th": "โครงอุทานภาษาพูดนี้ตอบสนองต่อสภาพหรือท่าทีที่เห็น อาจสื่อความห่วงใย หยอก หรือตำหนิ 的 ท้ายวลีช่วยเน้นอารมณ์ ไม่จำเป็นต้องมีคำนามตาม",
+    "examples": [
+      {
+        "zh": "看你急的，钥匙不就在你手里吗？",
+        "en": "Look how flustered you are—the keys are right there in your hand!",
+        "th": "ดูเธอร้อนใจสิ กุญแจก็อยู่ในมือเธอไม่ใช่หรือ",
+        "focus": [
+          "看你急的"
+        ]
+      },
+      {
+        "zh": "瞧他美的，拿到奖状后一直笑个不停。",
+        "en": "Look how pleased with himself he is—he has not stopped smiling since getting the certificate.",
+        "th": "ดูเขาปลื้มสิ ได้เกียรติบัตรแล้วก็ยิ้มไม่หยุดเลย",
+        "focus": [
+          "瞧他美的"
+        ]
+      },
+      {
+        "zh": "看你忙的，先坐下来喝口水吧。",
+        "en": "Look how rushed you are; sit down and have some water first.",
+        "th": "ดูเธอยุ่งเข้า นั่งดื่มน้ำก่อนเถอะ",
+        "focus": [
+          "看你忙的"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 313,
+      "printedPage": 311
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-023-f-bb9257fba6",
+    "topicId": "g6-023",
+    "level": 6,
+    "sourceForm": "动词/形容词+透+了",
+    "title": "透了：达到彻底或极端程度",
+    "pattern": "动词/形容词+透+了",
+    "zh": "“透”作补语，表示状态彻底或程度达到极点，常见“湿透、熟透、糟透”等；搭配受词义限制，不能接在所有形容词后。",
+    "en": "The complement 透 marks completeness or an extreme degree, as in soaked through, fully ripe or absolutely awful. It is lexically restricted and cannot follow every adjective.",
+    "th": "透 เป็นส่วนเสริมที่บอกว่าสภาพทั่วถึงหรือถึงขีดสุด เช่น เปียกชุ่ม สุกงอม หรือแย่มาก ต้องดูการใช้คู่กับคำ ไม่สามารถเติมหลังคุณศัพท์ทุกคำ",
+    "examples": [
+      {
+        "zh": "没带伞走了十分钟，我的外套湿透了。",
+        "en": "After ten minutes walking without an umbrella, my coat was soaked through.",
+        "th": "เดินโดยไม่มีร่มสิบนาที เสื้อคลุมของฉันก็เปียกชุ่มไปหมด",
+        "focus": [
+          "湿透了"
+        ]
+      },
+      {
+        "zh": "这些桃子已经熟透了，最好今天就吃。",
+        "en": "These peaches are fully ripe; it is best to eat them today.",
+        "th": "ลูกท้อเหล่านี้สุกงอมแล้ว ควรกินวันนี้เลย",
+        "focus": [
+          "熟透了"
+        ]
+      },
+      {
+        "zh": "这次安排糟透了，大家在门外等了两个小时。",
+        "en": "The arrangements were absolutely awful; everyone waited outside for two hours.",
+        "th": "การจัดการครั้งนี้แย่มาก ทุกคนต้องรออยู่ข้างนอกสองชั่วโมง",
+        "focus": [
+          "糟透了"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 313,
+      "printedPage": 311
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-024-f-0f66595df6",
+    "topicId": "g6-024",
+    "level": 6,
+    "sourceForm": "主语（非生物体）+把+宾语+动词+其他成分",
+    "title": "非生物主语的把字句",
+    "pattern": "非生物主语+把+受影响对象+动词+结果等成分",
+    "zh": "“把”字句的主语可以是风、洪水、阳光等非生物，表示某种自然力量或原因使宾语发生变化；谓语应说明相应结果。",
+    "en": "A 把 sentence can have a non-living subject such as wind, floodwater or sunlight, presenting a cause that changes the object. The predicate should specify the resulting change.",
+    "th": "ประธานประโยค 把 อาจเป็นสิ่งไม่มีชีวิต เช่น ลม น้ำท่วม หรือแสงแดด ซึ่งทำให้กรรมเปลี่ยนแปลง ภาคแสดงควรบอกผลที่เกิดขึ้น",
+    "examples": [
+      {
+        "zh": "大风把院子里的树吹倒了。",
+        "en": "The strong wind blew down the tree in the yard.",
+        "th": "ลมแรงพัดต้นไม้ในลานล้มลง",
+        "focus": [
+          "大风把院子里的树吹倒了"
+        ]
+      },
+      {
+        "zh": "洪水把村口的木桥冲走了。",
+        "en": "The flood swept away the wooden bridge at the village entrance.",
+        "th": "น้ำท่วมพัดสะพานไม้ตรงทางเข้าหมู่บ้านหายไป",
+        "focus": [
+          "洪水把村口的木桥冲走了"
+        ]
+      },
+      {
+        "zh": "阳光把窗边的布帘晒褪色了。",
+        "en": "Sunlight faded the fabric curtain by the window.",
+        "th": "แสงแดดทำให้ผ้าม่านริมหน้าต่างสีซีดลง",
+        "focus": [
+          "阳光把窗边的布帘晒褪色了"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 313,
+      "printedPage": 311
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-024-f-f3756b18ff",
+    "topicId": "g6-024",
+    "level": 6,
+    "sourceForm": "主语+把+宾语（施事）+动词+其他成分",
+    "title": "施事宾语的把字句",
+    "pattern": "主语+把+宾语（后面动作的施事）+动词+结果等成分",
+    "zh": "这类“把”字句的宾语是后面动作的施事，主语常是引起该动作及其结果的人或事物。比如“小说把我看得……”中，是“我”看小说；不能按普通受事把字句理解。",
+    "en": "In this 把 pattern, the object performs the following action, while the subject triggers the action and its result. In “the novel 把 me read…,” I am the reader of the novel.",
+    "th": "ในโครง 把 นี้ กรรมเป็นผู้ทำกริยาที่ตามมา ส่วนประธานเป็นคนหรือสิ่งที่ทำให้เกิดการกระทำและผลนั้น เช่น 小说把我看得… ผู้ที่อ่านนิยายคือ 我 ไม่ใช่กรรมที่ถูกกระทำตามแบบทั่วไป",
+    "examples": [
+      {
+        "zh": "这本小说把我看得一夜没睡。",
+        "en": "I was so absorbed in reading this novel that I stayed up all night.",
+        "th": "นิยายเล่มนี้ทำให้ฉันอ่านเพลินจนไม่ได้นอนทั้งคืน",
+        "focus": [
+          "这本小说把我看得一夜没睡"
+        ]
+      },
+      {
+        "zh": "那盘辣椒把他吃得直冒汗。",
+        "en": "Eating that plate of chili peppers made him sweat profusely.",
+        "th": "เขากินพริกจานนั้นจนเหงื่อแตกไม่หยุด",
+        "focus": [
+          "那盘辣椒把他吃得直冒汗"
+        ]
+      },
+      {
+        "zh": "你可把我想坏了，终于回来了！",
+        "en": "I have missed you terribly—you are finally back!",
+        "th": "ฉันคิดถึงเธอแทบแย่ ในที่สุดก็กลับมาแล้ว!",
+        "focus": [
+          "你可把我想坏了"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 313,
+      "printedPage": 311
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-025-f-5d7e03ebfc",
+    "topicId": "g6-025",
+    "level": 6,
+    "sourceForm": "一时……一时……",
+    "title": "一时……一时……：交替变化",
+    "pattern": "一时＋状态1，一时＋状态2",
+    "zh": "“一时”重复使用，描述同一对象在不同短暂时段呈现的交替状态，不是“同时”的意思。",
+    "en": "Repeated 一时 describes alternating states at different short periods, not simultaneous actions.",
+    "th": "一时 ที่ใช้ซ้ำบอกสภาพที่สลับกันในช่วงเวลาสั้น ๆ ของสิ่งเดียวกัน ไม่ได้หมายถึงเกิดพร้อมกัน",
+    "examples": [
+      {
+        "zh": "海上的天气一时晴朗，一时阴沉，变化很快。",
+        "en": "The weather at sea quickly alternates between sunny and overcast.",
+        "th": "อากาศกลางทะเลเดี๋ยวแจ่มใสเดี๋ยวมืดครึ้ม เปลี่ยนเร็วมาก",
+        "focus": [
+          "一时晴朗",
+          "一时阴沉"
+        ]
+      },
+      {
+        "zh": "她的心情一时兴奋，一时紧张，直到上台才平静下来。",
+        "en": "She alternated between excitement and nervousness until she went onstage and calmed down.",
+        "th": "เธอเดี๋ยวตื่นเต้นเดี๋ยวประหม่า จนขึ้นเวทีแล้วจึงสงบลง",
+        "focus": [
+          "一时兴奋",
+          "一时紧张"
+        ]
+      },
+      {
+        "zh": "远处的灯光一时明亮，一时暗淡，像是在发出信号。",
+        "en": "The distant light alternates between bright and dim, as though sending a signal.",
+        "th": "แสงไฟไกล ๆ เดี๋ยวสว่างเดี๋ยวสลัว ราวกับกำลังส่งสัญญาณ",
+        "focus": [
+          "一时明亮",
+          "一时暗淡"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 313,
+      "printedPage": 311
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-025-f-e94c03218c",
+    "topicId": "g6-025",
+    "level": 6,
+    "sourceForm": "要么……，要么……",
+    "title": "要么……要么……：明确二选一",
+    "pattern": "要么＋选项1，要么＋选项2",
+    "zh": "提出两个互为替代的选项，常要求在当前范围内选其一；两项的句法层次应一致。",
+    "en": "要么…要么… presents two alternatives, often requiring a choice between them in the current context.",
+    "th": "要么…要么… เสนอทางเลือกสองอย่าง โดยมักต้องเลือกอย่างใดอย่างหนึ่งในบริบทนั้น โครงสร้างทั้งสองส่วนควรขนานกัน",
+    "examples": [
+      {
+        "zh": "这次会议你要么现场参加，要么提前提交书面意见。",
+        "en": "For this meeting, either attend in person or submit written comments in advance.",
+        "th": "การประชุมครั้งนี้คุณต้องเข้าร่วมด้วยตนเองหรือส่งความเห็นเป็นลายลักษณ์อักษรล่วงหน้า",
+        "focus": [
+          "要么",
+          "要么"
+        ]
+      },
+      {
+        "zh": "预算有限，我们要么缩小规模，要么推迟开工。",
+        "en": "With a limited budget, we must either reduce the scale or delay starting work.",
+        "th": "งบประมาณมีจำกัด เราต้องลดขนาดงานหรือเลื่อนการเริ่มงาน",
+        "focus": [
+          "要么",
+          "要么"
+        ]
+      },
+      {
+        "zh": "这个周末要么去看展览，要么留在家里整理照片。",
+        "en": "This weekend, either visit the exhibition or stay home and organize photos.",
+        "th": "สุดสัปดาห์นี้จะไปชมนิทรรศการหรืออยู่บ้านจัดรูปถ่ายก็ได้",
+        "focus": [
+          "要么",
+          "要么"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 313,
+      "printedPage": 311
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-026-f-9f83f059e9",
+    "topicId": "g6-026",
+    "level": 6,
+    "sourceForm": "虽……，但/可/却/也……",
+    "title": "虽……但／可／却／也……",
+    "pattern": "虽＋承认的事实，但／可／却／也＋补充判断",
+    "zh": "先承认事实，再提出转折或让步。单音节“虽”常见于较凝练的书面表达，作用接近“虽然”。",
+    "en": "虽 concedes a fact before a contrasting or concessive judgment. It is a concise, relatively written form of 虽然.",
+    "th": "虽 ใช้ยอมรับข้อเท็จจริงก่อน แล้วบอกความขัดแย้งหรือสิ่งที่ยังเป็นจริง เป็นรูปกระชับที่ค่อนข้างเป็นภาษาเขียนของ 虽然",
+    "examples": [
+      {
+        "zh": "这间书店虽小，却藏着不少珍贵的旧书。",
+        "en": "Though small, this bookshop holds many valuable old books.",
+        "th": "แม้ร้านหนังสือนี้จะเล็ก แต่มีหนังสือเก่าล้ำค่าอยู่ไม่น้อย",
+        "focus": [
+          "虽",
+          "却"
+        ]
+      },
+      {
+        "zh": "这个方案虽有风险，但仍值得认真讨论。",
+        "en": "Although the proposal involves risks, it still deserves serious discussion.",
+        "th": "แม้ข้อเสนอนี้มีความเสี่ยง แต่ก็ยังควรนำมาพิจารณาอย่างจริงจัง",
+        "focus": [
+          "虽",
+          "但"
+        ]
+      },
+      {
+        "zh": "她虽未获奖，也从这次比赛中积累了经验。",
+        "en": "Although she won no prize, she gained experience from the competition.",
+        "th": "แม้เธอไม่ได้รับรางวัล แต่ก็ได้ประสบการณ์จากการแข่งขันครั้งนี้",
+        "focus": [
+          "虽",
+          "也"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 313,
+      "printedPage": 311
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-026-f-87e5baec9c",
+    "topicId": "g6-026",
+    "level": 6,
+    "sourceForm": "凡是……，都……",
+    "title": "凡是……都……：全称条件",
+    "pattern": "凡是＋符合条件的人／事，都＋共同结论",
+    "zh": "把某条件范围内的人或事全部纳入同一判断，通常不留例外；注意条件范围要明确。",
+    "en": "凡是…都… applies a conclusion to every member satisfying a stated condition, normally without exceptions.",
+    "th": "凡是…都… ใช้ข้อสรุปเดียวกับทุกคนหรือทุกสิ่งที่เข้าเงื่อนไข โดยทั่วไปไม่เว้นข้อยกเว้น จึงต้องระบุขอบเขตให้ชัด",
+    "examples": [
+      {
+        "zh": "凡是参加志愿活动的同学，都要接受安全培训。",
+        "en": "All students joining the volunteer activity must receive safety training.",
+        "th": "นักเรียนทุกคนที่เข้าร่วมกิจกรรมอาสาสมัครต้องผ่านการอบรมความปลอดภัย",
+        "focus": [
+          "凡是",
+          "都"
+        ]
+      },
+      {
+        "zh": "凡是涉及个人信息的资料，都应妥善保管。",
+        "en": "All material involving personal information should be stored securely.",
+        "th": "เอกสารทุกอย่างที่เกี่ยวข้องกับข้อมูลส่วนบุคคลควรเก็บรักษาให้ปลอดภัย",
+        "focus": [
+          "凡是",
+          "都"
+        ]
+      },
+      {
+        "zh": "凡是答应过别人的事，他都会认真完成。",
+        "en": "He conscientiously fulfills every promise he makes.",
+        "th": "ทุกเรื่องที่เขารับปากคนอื่นไว้ เขาจะทำให้สำเร็จอย่างตั้งใจ",
+        "focus": [
+          "凡是",
+          "都"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 313,
+      "printedPage": 311
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-027-f-b1b3c5871a",
+    "topicId": "g6-027",
+    "level": 6,
+    "sourceForm": "除非……，才……",
+    "title": "除非……才……：必要条件",
+    "pattern": "除非＋必要条件，才＋可能的结果",
+    "zh": "“除非”提出达到后项所不可缺少的条件；“才”强调只有满足它，结果才有可能实现。条件满足不等于结果必定发生。",
+    "en": "除非…才… sets a necessary condition: only if it is met does the result become possible, not inevitable.",
+    "th": "除非…才… ระบุเงื่อนไขที่จำเป็น ต้องเป็นไปตามเงื่อนไขนั้นจึงมีโอกาสเกิดผล แต่ไม่ได้รับประกันว่าผลจะเกิดแน่นอน",
+    "examples": [
+      {
+        "zh": "除非取得作者许可，这篇文章才可以转载。",
+        "en": "Only with the author’s permission may this article be republished.",
+        "th": "ต้องได้รับอนุญาตจากผู้เขียนก่อน จึงจะนำบทความนี้ไปเผยแพร่ซ้ำได้",
+        "focus": [
+          "除非",
+          "才"
+        ]
+      },
+      {
+        "zh": "除非双方都同意，合同才可能提前终止。",
+        "en": "Only if both parties agree can the contract potentially end early.",
+        "th": "ต่อเมื่อทั้งสองฝ่ายยินยอม จึงจะมีโอกาสยุติสัญญาก่อนกำหนดได้",
+        "focus": [
+          "除非",
+          "才"
+        ]
+      },
+      {
+        "zh": "除非能提供可靠证据，结论才有说服力。",
+        "en": "Only with reliable evidence can the conclusion be convincing.",
+        "th": "ต้องมีหลักฐานที่น่าเชื่อถือ ข้อสรุปจึงจะมีน้ำหนัก",
+        "focus": [
+          "除非",
+          "才"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 313,
+      "printedPage": 311
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-027-f-71e52a836c",
+    "topicId": "g6-027",
+    "level": 6,
+    "sourceForm": "除非……，否则/不然……",
+    "title": "除非……否则……：唯一例外",
+    "pattern": "除非＋例外条件，否则／不然＋通常结果",
+    "zh": "先指出可排除后项的例外条件；没有这个例外，就会发生“否则”后的情况。不能机械照搬“除非……才……”的后句。",
+    "en": "The 除非 clause gives an exception; unless it applies, the consequence after 否则 or 不然 follows.",
+    "th": "ส่วน 除非 บอกข้อยกเว้น หากไม่มีข้อยกเว้นนั้น ก็จะเกิดผลหลัง 否则 หรือ 不然 อย่านำส่วนหลังของ 除非…才… มาใช้โดยไม่ปรับความหมาย",
+    "examples": [
+      {
+        "zh": "除非下大雨，否则活动照常进行。",
+        "en": "Unless it rains heavily, the event will proceed as scheduled.",
+        "th": "เว้นแต่ฝนจะตกหนัก มิฉะนั้นกิจกรรมจะดำเนินตามกำหนด",
+        "focus": [
+          "除非",
+          "否则"
+        ]
+      },
+      {
+        "zh": "除非你提前预约，不然很难当天见到医生。",
+        "en": "Unless you book in advance, it is difficult to see the doctor that day.",
+        "th": "หากไม่ได้นัดล่วงหน้า ก็ยากที่จะได้พบแพทย์ในวันนั้น",
+        "focus": [
+          "除非",
+          "不然"
+        ]
+      },
+      {
+        "zh": "除非发现新的证据，否则我们不会改变判断。",
+        "en": "Unless new evidence is found, we will not change our assessment.",
+        "th": "เว้นแต่จะพบหลักฐานใหม่ มิฉะนั้นเราจะไม่เปลี่ยนข้อวินิจฉัย",
+        "focus": [
+          "除非",
+          "否则"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 313,
+      "printedPage": 311
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-028-f-879e79a03f",
+    "topicId": "g6-028",
+    "level": 6,
+    "sourceForm": "就算……，也……",
+    "title": "就算……也……：退一步仍然成立",
+    "pattern": "就算＋假设，也＋不变的结论",
+    "zh": "将某情况作为让步性的假设，即便它成立，后项也不改变。“就算”通常不说明已经确认的事实。",
+    "en": "就算 concedes a hypothetical situation while keeping the conclusion unchanged, even if that situation holds.",
+    "th": "就算 ใช้สมมติยอมรับสถานการณ์หนึ่ง แม้สถานการณ์นั้นเป็นจริง ข้อสรุปส่วนหลังก็ไม่เปลี่ยน โดยทั่วไปไม่ได้บอกว่าข้อสมมติได้รับการยืนยันแล้ว",
+    "examples": [
+      {
+        "zh": "就算现在重新开始，也不算太晚。",
+        "en": "Even if we start again now, it is not too late.",
+        "th": "ถึงจะเริ่มต้นใหม่ตอนนี้ ก็ยังไม่ถือว่าสายเกินไป",
+        "focus": [
+          "就算",
+          "也"
+        ]
+      },
+      {
+        "zh": "就算对方不理解，我们也应该把理由解释清楚。",
+        "en": "Even if the other person does not understand, we should explain our reasons clearly.",
+        "th": "ถึงอีกฝ่ายจะไม่เข้าใจ เราก็ควรอธิบายเหตุผลให้ชัดเจน",
+        "focus": [
+          "就算",
+          "也"
+        ]
+      },
+      {
+        "zh": "就算只有很小的希望，他也愿意再试一次。",
+        "en": "Even with very little hope, he is willing to try again.",
+        "th": "ถึงจะมีความหวังเพียงเล็กน้อย เขาก็ยอมลองอีกครั้ง",
+        "focus": [
+          "就算",
+          "也"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 313,
+      "printedPage": 311
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  },
+  {
+    "id": "g6-028-f-393b85dd52",
+    "topicId": "g6-028",
+    "level": 6,
+    "sourceForm": "……，以便……",
+    "title": "以便：为后续行动创造方便",
+    "pattern": "先采取行动，以便＋后续目标",
+    "zh": "“以便”引出前一行动希望便利的后续行动或结果，常见于通知、安排等书面表达；目的不等于已经达成。",
+    "en": "以便 introduces a later action or result that an earlier action is intended to facilitate, often in formal arrangements.",
+    "th": "以便 ใช้บอกการกระทำหรือผลในภายหลังที่การกระทำแรกต้องการเอื้อให้เกิด มักใช้ในประกาศหรือการจัดการต่าง ๆ ไม่ได้ยืนยันว่าเป้าหมายสำเร็จแล้ว",
+    "examples": [
+      {
+        "zh": "请提前发送议程，以便参会者做好准备。",
+        "en": "Please send the agenda in advance so participants can prepare.",
+        "th": "กรุณาส่งกำหนดการล่วงหน้า เพื่อให้ผู้เข้าร่วมเตรียมตัวได้",
+        "focus": [
+          "以便"
+        ]
+      },
+      {
+        "zh": "研究人员详细记录了实验过程，以便日后复核。",
+        "en": "The researchers documented the experiment in detail to facilitate later verification.",
+        "th": "นักวิจัยบันทึกขั้นตอนการทดลองอย่างละเอียด เพื่อให้ตรวจสอบภายหลังได้",
+        "focus": [
+          "以便"
+        ]
+      },
+      {
+        "zh": "请留下一个有效的联系方式，以便我们及时通知您。",
+        "en": "Please leave valid contact information so we can notify you promptly.",
+        "th": "กรุณาให้ข้อมูลติดต่อที่ใช้งานได้ เพื่อให้เราแจ้งคุณได้ทันเวลา",
+        "focus": [
+          "以便"
+        ]
+      }
+    ],
+    "source": {
+      "id": "hsk-2026-syllabus",
+      "pdfPage": 313,
+      "printedPage": 311
+    },
+    "quality": {
+      "status": "authored-unreviewed",
+      "issues": [
+        "language-review-pending"
+      ]
+    }
+  }
+]
