@@ -1,4 +1,5 @@
 import type { LocalRecord, Mastery, ProgressDocument, Scope } from "./types";
+import { mergePracticeSession, validPracticeSession } from "./practice-core";
 
 export const MASTERY_LABELS: Record<Mastery, string> = {
   learning: "学习中",
@@ -20,6 +21,7 @@ export function emptyProgress(): ProgressDocument {
     drafts: {},
     sessions: {},
     activities: [],
+    practiceSessions: {},
     settings: {
       level: 5,
       scope: "base",
@@ -173,6 +175,15 @@ export function validateBackup(value: unknown): ProgressDocument {
   )
     fail("备份中的学习设置格式不正确。");
   const normalized = structuredClone(value) as unknown as ProgressDocument;
+  if (
+    value.practiceSessions !== undefined &&
+    (!object(value.practiceSessions) ||
+      !Object.entries(value.practiceSessions).every(
+        ([id, session]) => validPracticeSession(session) && session.id === id,
+      ))
+  )
+    fail("备份中的练习进度格式不正确。");
+  normalized.practiceSessions ??= {};
   // Keep only the current record fields. Retired flags from older browser
   // documents/backups must not reappear in memory, exports or later writes.
   normalized.records = Object.fromEntries(
@@ -214,6 +225,12 @@ export function mergeBackup(
   for (const [id, row] of Object.entries(valid.sessions))
     if (!out.sessions[id] || row.updatedAt >= out.sessions[id].updatedAt)
       out.sessions[id] = row;
+  for (const [id, row] of Object.entries(valid.practiceSessions ?? {}))
+    out.practiceSessions![id] = mergePracticeSession(
+      out.practiceSessions![id],
+      row,
+      [...out.attempts, ...valid.attempts],
+    );
   const attempts = new Map(out.attempts.map((row) => [row.id, row]));
   for (const row of valid.attempts)
     if (!attempts.has(row.id)) attempts.set(row.id, row);

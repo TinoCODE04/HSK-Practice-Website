@@ -1,5 +1,11 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import {
+  useEffect,
+  useImperativeHandle,
+  useRef,
+  useState,
+  type Ref,
+} from "react";
 import {
   Volume2,
   Star,
@@ -23,6 +29,11 @@ import { useStudy } from "./study-provider";
 import { headword } from "@/lib/headword";
 import { MASTERY_LABELS } from "@/lib/progress-core";
 import type { Example, Mastery, Scope } from "@/lib/types";
+import {
+  readNoteDraft,
+  writeNoteDraft,
+  acknowledgeNoteDraft,
+} from "@/lib/note-drafts";
 
 export function WordText({ word }: { word: string }) {
   return <>{headword(word).text}</>;
@@ -161,32 +172,52 @@ export function FavoriteButton({ id, level }: { id: string; level?: number }) {
     </Button>
   );
 }
+export type NoteEditorHandle = { flush: () => Promise<boolean> };
 export function NoteEditor({
   id,
   level,
   compact = false,
+  editorRef,
 }: {
   id: string;
   level?: number;
   compact?: boolean;
+  editorRef?: Ref<NoteEditorHandle>;
 }) {
   const { document, ready, updateRecord } = useStudy();
   const note = document.records[id]?.note ?? "";
-  const [text, setText] = useState(note),
+  const [text, setText] = useState(() =>
+      editorRef ? (readNoteDraft(id) ?? note) : note,
+    ),
     [saved, setSaved] = useState(false);
   const previous = useRef({ id, note });
+  const latestText = useRef(text);
+  latestText.current = text;
   useEffect(() => {
     const old = previous.current;
     setText((current) =>
-      id !== old.id || current === old.note ? note : current,
+      id !== old.id
+        ? editorRef
+          ? (readNoteDraft(id) ?? note)
+          : note
+        : current === old.note
+          ? note
+          : current,
     );
     previous.current = { id, note };
     setSaved(false);
-  }, [id, note]);
+  }, [id, note, editorRef]);
   async function save() {
-    const ok = await updateRecord(id, { note: text }, level);
-    setSaved(ok);
+    const snapshot = latestText.current;
+    const ok = await updateRecord(id, { note: snapshot }, level);
+    const unchanged = latestText.current === snapshot;
+    if (ok && editorRef) acknowledgeNoteDraft(id, snapshot);
+    setSaved(ok && unchanged);
+    return ok && unchanged;
   }
+  useImperativeHandle(editorRef, () => ({
+    flush: async () => ready && (latestText.current === note || (await save())),
+  }));
   return (
     <section
       className={compact ? "note-editor note-editor-compact" : "note-editor"}
@@ -205,6 +236,7 @@ export function NoteEditor({
         value={text}
         onChange={(e) => {
           setText(e.target.value);
+          if (editorRef) writeNoteDraft(id, e.target.value, note);
           setSaved(false);
         }}
         onBlur={() => {

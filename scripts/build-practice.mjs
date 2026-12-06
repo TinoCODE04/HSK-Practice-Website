@@ -38,53 +38,78 @@ const nearMeanings = [
 ];
 for (const v of selected) {
   const own = authored[v.word];
-  for (const language of ["en", "th"]) {
-    const others = selected.filter(
-      (w) =>
-        w.id !== v.id &&
-        authored[w.word][language] !== own[language] &&
-        !nearMeanings.some(
-          (group) => group.includes(v.word) && group.includes(w.word),
-        ),
-    );
-    const start = v.sourceNumber % others.length,
-      distractors = [0, 1, 2].map(
-        (offset) => others[(start + offset) % others.length],
-      );
-    const correct = v.sourceNumber % 4,
-      options = distractors.map((w) => w.word);
-    options.splice(correct, 0, v.word);
+  const others = selected.filter(
+    (w) =>
+      w.id !== v.id &&
+      authored[w.word].zh !== own.zh &&
+      !nearMeanings.some(
+        (group) => group.includes(v.word) && group.includes(w.word),
+      ),
+  );
+  const start = v.sourceNumber % others.length;
+  const optionWords = [0, 1, 2].map(
+    (offset) => others[(start + offset) % others.length].word,
+  );
+  const correct = v.sourceNumber % 4;
+  optionWords.splice(correct, 0, v.word);
+  const clue = own.zh.split(/[。；]/u)[0] + "。";
+  const example = own.examples[0].zh;
+  if (!example.includes(v.word))
+    throw new Error(`Missing target word in Chinese example: ${v.id}`);
+  // Legacy suffixes are opaque stable IDs, retained so previous answer indices,
+  // favorites and notes continue to refer to the same word and option meanings.
+  const formats = [
+    {
+      suffix: "en",
+      direction: "definition-to-word",
+      wordOptions: true,
+      prompt: `根据中文解释，选择对应的词语：\n${clue}`,
+    },
+    {
+      suffix: "en-reverse",
+      direction: "word-to-definition",
+      wordOptions: false,
+      prompt: `下面哪一项最准确地解释了“${v.word}”的意思？`,
+    },
+    {
+      suffix: "th",
+      direction: "context-to-word",
+      wordOptions: true,
+      prompt: `根据句子和中文意思提示，选择适合填入括号的词语。\n${example.replaceAll(v.word, "（　）")}\n意思提示：${clue}`,
+    },
+    {
+      suffix: "th-reverse",
+      direction: "example-to-definition",
+      wordOptions: false,
+      prompt: `结合例句，理解“${v.word}”的含义：\n${own.examples[1].zh}\n哪项解释与句中用法相符？`,
+    },
+  ];
+  for (const format of formats) {
     generated.push({
-      id: `practice-${v.id}-${language}`,
+      id: `practice-${v.id}-${format.suffix}`,
       level: Math.max(4, v.level),
       type: "vocabulary",
-      prompt: `请选择符合以下${language === "th" ? "泰语" : "英文"}释义的中文词语：\n${own[language]}`,
-      options,
+      skill: format.wordOptions ? "中文释义与语境选词" : "中文词义与例句理解",
+      prompt: format.prompt,
+      options: format.wordOptions
+        ? optionWords
+        : optionWords.map((word) => authored[word].zh),
       answer: correct,
-      explanation: `答案是“${v.word}”：${own.zh}\n${distractors.map((w) => `“${w.word}”：${authored[w.word].zh}`).join("\n")}`,
+      explanation: `答案对应“${v.word}”。${own.zh}${format.direction.includes("context") || format.direction.includes("example") ? `\n例句：${format.direction.includes("example") ? own.examples[1].zh : example}` : ""}`,
+      optionExplanations: optionWords.map((word, i) =>
+        i === correct
+          ? `“${word}”符合题意：${authored[word].zh}`
+          : `这一项对应“${word}”：${authored[word].zh}与题干所需的含义不同。`,
+      ),
       relatedIds: [v.id],
       sourceKind: "original",
-      generatedBy: "authored-gloss-choice-v1",
-      source: { kind: "authored-gloss", language, wordLevel: v.level },
-    });
-    const meanings = distractors.map((w) => authored[w.word][language]);
-    meanings.splice(correct, 0, own[language]);
-    generated.push({
-      id: `practice-${v.id}-${language}-reverse`,
-      level: Math.max(4, v.level),
-      type: "vocabulary",
-      prompt: `请选择“${v.word}”最准确的${language === "th" ? "泰语" : "英文"}释义：`,
-      options: meanings,
-      answer: correct,
-      explanation: `“${v.word}”：${own.zh}\n${distractors.map((w) => `其他释义对应“${w.word}”：${authored[w.word].zh}`).join("\n")}`,
-      relatedIds: [v.id],
-      sourceKind: "original",
-      generatedBy: "authored-gloss-choice-v1",
+      generatedBy: "authored-chinese-practice-v2",
       source: {
-        kind: "authored-gloss",
-        language,
-        direction: "Chinese-to-meaning",
+        kind: "authored-chinese-practice",
+        language: "zh",
+        direction: format.direction,
         wordLevel: v.level,
+        version: "hsk-practice-zh-2026-12-06",
       },
     });
   }

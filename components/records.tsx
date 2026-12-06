@@ -18,6 +18,7 @@ import { answerText, mistakeGroups, QUESTION_LABELS } from "@/lib/study-logic";
 import type {
   CharacterEntry,
   GrammarSummary,
+  IdiomSummary,
   Question,
   Vocabulary,
   VocabularySummary,
@@ -53,6 +54,7 @@ export function CollectionsPage() {
     level: 6,
     scope: "cumulative",
   });
+  const idioms = useCatalog<IdiomSummary[]>({ type: "idioms" });
   const grammar4 = useCatalog<GrammarSummary[]>({
       type: "grammar-rows",
       level: 4,
@@ -110,6 +112,10 @@ export function CollectionsPage() {
       ),
     [grammar4.data, grammar5.data, grammar6.data],
   );
+  const idiomMap = useMemo(
+    () => new Map(idioms.data?.map((idiom) => [idiom.id, idiom])),
+    [idioms.data],
+  );
   const questionMap = new Map(bank.data?.map((q) => [q.id, q]));
   const mistakes = mistakeGroups(
     document.attempts.filter((a) => a.level === s.level),
@@ -120,28 +126,33 @@ export function CollectionsPage() {
     .map(([id, record]) => {
       const word = wordMap.get(id),
         grammar = grammarMap.get(id),
+        idiom = idiomMap.get(id),
         char = charMap.get(id),
         question = questionMap.get(id);
-      const level =
-        word?.level ??
-        grammar?.level ??
-        char?.level ??
-        question?.level ??
-        (id.startsWith("c-")
-          ? Number(id.split("-")[2])
-          : Number(id.match(/^[qw](\d)/)?.[1]));
-      const kind = id.startsWith("v-")
-        ? "vocabulary"
-        : id.startsWith("g")
-          ? "grammar"
-          : id.startsWith("c-")
-            ? "character"
-            : id.startsWith("w")
-              ? "writing"
-              : "question";
+      const level = idiom
+        ? 0
+        : (word?.level ??
+          grammar?.level ??
+          char?.level ??
+          question?.level ??
+          (id.startsWith("c-")
+            ? Number(id.split("-")[2])
+            : Number(id.match(/^[qw](\d)/)?.[1])));
+      const kind = idiom
+        ? "idiom"
+        : id.startsWith("v-")
+          ? "vocabulary"
+          : id.startsWith("g")
+            ? "grammar"
+            : id.startsWith("c-")
+              ? "character"
+              : id.startsWith("w")
+                ? "writing"
+                : "question";
       const kindLabel = {
         vocabulary: "词汇",
         grammar: "语法",
+        idiom: "成语",
         character: id.startsWith("c-write") ? "汉字 · 书写" : "汉字 · 认读",
         writing: "写作",
         question: "练习",
@@ -149,14 +160,17 @@ export function CollectionsPage() {
       const title =
         word?.word ??
         grammar?.title ??
+        idiom?.term ??
         char?.char ??
         question?.prompt ??
         (kind === "writing" ? "写作任务" : "学习记录");
       const subtitle = word
         ? `${word.pinyin} · ${word.en}`
-        : char
-          ? char.pinyin.join(" / ")
-          : (grammar?.category ?? "");
+        : idiom
+          ? `${idiom.pinyin} · ${idiom.category}`
+          : char
+            ? char.pinyin.join(" / ")
+            : (grammar?.category ?? "");
       return {
         id,
         record,
@@ -168,10 +182,12 @@ export function CollectionsPage() {
         isWord: !!word,
       };
     })
-    .filter((item) =>
-      s.scope === "base"
-        ? item.level === s.level
-        : item.level >= 1 && item.level <= s.level,
+    .filter(
+      (item) =>
+        item.kind === "idiom" ||
+        (s.scope === "base"
+          ? item.level === s.level
+          : item.level >= 1 && item.level <= s.level),
     );
   const records = scopedRecords.filter(
     (item) =>
@@ -189,6 +205,7 @@ export function CollectionsPage() {
     grammar4,
     grammar5,
     grammar6,
+    idioms,
     readChars,
     writeChars,
     bank,
@@ -196,6 +213,7 @@ export function CollectionsPage() {
   const loading = !ready || sources.some((source) => source.loading);
   const error = sources.find((source) => source.error)?.error;
   function linkFor(id: string) {
+    if (idiomMap.has(id)) return `/idioms?id=${encodeURIComponent(id)}`;
     if (questionMap.has(id)) return `/practice?ids=${id}`;
     return id.startsWith("v-")
       ? `/vocabulary?id=${id}`
@@ -208,6 +226,10 @@ export function CollectionsPage() {
             : `/characters?id=${id}`;
   }
   async function openSaved(id: string) {
+    if (idiomMap.has(id)) {
+      router.push(linkFor(id));
+      return;
+    }
     const targetLevel =
       grammarMap.get(id)?.level ??
       charMap.get(id)?.level ??
@@ -234,7 +256,7 @@ export function CollectionsPage() {
     <div className="collections-page">
       <PageHeading
         title="笔记与收藏"
-        description={`HSK${s.level} · ${tab === "mistakes" ? "本级错题历史" : s.scope === "base" ? "本级内容" : "累计范围内容"}`}
+        description={`HSK${s.level} · ${tab === "mistakes" ? "本级错题历史" : s.scope === "base" ? "本级内容与通用成语" : "累计范围内容与通用成语"}`}
       >
         <ScopeControl
           value={s.scope}
@@ -273,6 +295,7 @@ export function CollectionsPage() {
               { value: "all", label: "全部内容" },
               { value: "vocabulary", label: "词汇" },
               { value: "grammar", label: "语法" },
+              { value: "idiom", label: "成语" },
               { value: "character", label: "汉字" },
               { value: "question", label: "练习" },
               { value: "writing", label: "写作" },
@@ -398,7 +421,7 @@ export function CollectionsPage() {
           description={
             query || contentKind !== "all"
               ? "试试其他关键词，或将内容切换为“全部内容”。"
-              : "可以在词汇、语法或汉字详情中添加，记录会保存在当前浏览器。"
+              : "可以在词汇、语法、成语或汉字详情中添加，记录会保存在当前浏览器。"
           }
         />
       ) : (

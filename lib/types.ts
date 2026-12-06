@@ -85,6 +85,35 @@ export type GrammarSummary = Pick<
   Grammar,
   "id" | "level" | "category" | "title" | "pattern" | "source"
 > & { pointCount: number; exampleCount: number; pointTitles: string[] };
+export type Idiom = {
+  id: string;
+  term: string;
+  expressionType: "成语" | "惯用语" | "谚语";
+  pinyin: string;
+  category: string;
+  tone: string;
+  definition: string;
+  definitionEn: string;
+  definitionTh: string;
+  usage: string;
+  caution: string;
+  collocations: string[];
+  aliases: string[];
+  examples: {
+    text: string;
+    scene: string;
+    explanation: string;
+    en: string;
+    th: string;
+  }[];
+  sources: { id: string; relation: string; locator?: string }[];
+  vocabularyIds: string[];
+  order: number;
+};
+export type IdiomSummary = Pick<
+  Idiom,
+  "id" | "term" | "pinyin" | "category" | "definition" | "order"
+>;
 export type CharacterEntry = {
   id: string;
   char: string;
@@ -107,6 +136,27 @@ export type Question = {
   passage?: string;
   image?: string;
   audio?: string;
+  optionExplanations?: string[];
+  skill?: string;
+};
+export type QuestionSummary = Pick<
+  Question,
+  "id" | "level" | "type" | "sourceKind" | "relatedIds" | "skill"
+>;
+export type PracticeSession = {
+  id: string;
+  level: number;
+  questionIds: string[];
+  index: number;
+  answers: Record<string, number | number[]>;
+  attemptIds: Record<string, string>;
+  answerAt?: Record<string, string>;
+  positionAt?: string;
+  timed: boolean;
+  elapsed: number;
+  completed: boolean;
+  createdAt: string;
+  updatedAt: string;
 };
 export type WritingTask = {
   id: string;
@@ -217,6 +267,7 @@ export type ProgressDocument = {
   settings: Settings;
   sessions: Record<string, StudySession>;
   activities: Activity[];
+  practiceSessions?: Record<string, PracticeSession>;
 };
 export type CatalogSummary = {
   vocabulary: {

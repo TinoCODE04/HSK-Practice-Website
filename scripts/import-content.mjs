@@ -6,6 +6,8 @@ import {
 } from "../lib/chinese.ts";
 import { linkKnowledge } from "./content-links.mjs";
 import { loadExamContent } from "./exam-data.mjs";
+import { loadPracticeContent } from "./practice-data.mjs";
+import { loadIdioms, loadIdiomSources, upsertIdioms } from "./idiom-data.mjs";
 import {
   loadGrammarContent,
   grammarSearchText,
@@ -43,7 +45,7 @@ if (vocab.length !== 5400 || new Set(vocab.map((v) => v.id)).size !== 5400)
 const { grammar } = await loadGrammarContent();
 const characters = (await read("characters")).map(simplifyLearningContent),
   exams = (await loadExamContent()).map(simplifyLearningContent),
-  questions = (await read("questions")).map(simplifyLearningContent);
+  questions = (await loadPracticeContent()).map(simplifyLearningContent);
 linkKnowledge(vocab, grammar);
 let sources = await read("sources");
 if (!Array.isArray(sources))
@@ -110,6 +112,7 @@ try {
       "INSERT INTO catalog_sources(id,body) VALUES($1,$2) ON CONFLICT(id) DO UPDATE SET body=EXCLUDED.body",
       [s.id ?? `source-${i}`, JSON.stringify(s)],
     );
+  await upsertIdioms(client, await loadIdioms(), await loadIdiomSources());
   await client.query(
     "INSERT INTO app_metadata(key,value) VALUES($1,$2) ON CONFLICT(key) DO UPDATE SET value=EXCLUDED.value",
     ["catalogVersion", JSON.stringify("hsk2026-pdf-1")],

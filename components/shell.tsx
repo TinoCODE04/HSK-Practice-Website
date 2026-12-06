@@ -4,6 +4,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useState } from "react";
 import {
   BookOpen,
+  BookText,
   House,
   Languages,
   LetterText,
@@ -31,6 +32,7 @@ const navigation = [
   { href: "/", label: "学习概览", icon: House },
   { href: "/vocabulary", label: "词汇学习", icon: BookOpen },
   { href: "/grammar", label: "语法", icon: Languages },
+  { href: "/idioms", label: "成语", icon: BookText },
   { href: "/characters", label: "汉字", icon: LetterText },
   { href: "/exams", label: "考试指南", icon: ClipboardList },
   { href: "/practice", label: "分项练习", icon: ClipboardList },
@@ -78,6 +80,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
   const { document, ready, saving, error, clearError, retry, updateSettings } =
     useStudy();
   const router = useRouter(),
+    path = usePathname(),
     [search, setSearch] = useState(""),
     [menu, setMenu] = useState(false);
   return (
@@ -133,22 +136,26 @@ export function Shell({ children }: { children: React.ReactNode }) {
           <span className="save-indicator" aria-live="polite">
             {saving ? "保存中…" : ready ? "本机已保存" : "恢复中…"}
           </span>
-          <div className="level-switch" role="group" aria-label="学习等级">
-            {([4, 5, 6] as Level[]).map((level) => (
-              <Button
-                key={level}
-                size="sm"
-                variant={
-                  document.settings.level === level ? "default" : "outline"
-                }
-                disabled={!ready}
-                aria-pressed={document.settings.level === level}
-                onClick={() => void updateSettings({ level })}
-              >
-                HSK{level}
-              </Button>
-            ))}
-          </div>
+          {path === "/idioms" ? (
+            <span className="source-label">通用成语</span>
+          ) : (
+            <div className="level-switch" role="group" aria-label="学习等级">
+              {([4, 5, 6] as Level[]).map((level) => (
+                <Button
+                  key={level}
+                  size="sm"
+                  variant={
+                    document.settings.level === level ? "default" : "outline"
+                  }
+                  disabled={!ready}
+                  aria-pressed={document.settings.level === level}
+                  onClick={() => void updateSettings({ level })}
+                >
+                  HSK{level}
+                </Button>
+              ))}
+            </div>
+          )}
         </header>
         <main id="main-content" className="main-content">
           {error && (

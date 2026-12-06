@@ -1,0 +1,922 @@
+{
+  "一路顺风": {
+    "definition": {
+      "en": "A wish for someone setting out on a journey to travel safely and smoothly.",
+      "th": "คำอวยพรให้ผู้ที่กำลังออกเดินทางเดินทางโดยสวัสดิภาพและราบรื่น"
+    },
+    "examples": [
+      {
+        "text": "爸爸把行李递给我，站在检票口外说：“一路顺风，到了给家里打电话。”",
+        "en": "Dad handed me my luggage and said from outside the ticket gate, “Have a safe trip. Call home when you arrive.”",
+        "th": "พ่อยื่นกระเป๋าเดินทางให้ฉัน แล้วพูดจากด้านนอกประตูตรวจตั๋วว่า “เดินทางโดยสวัสดิภาพนะ ถึงแล้วโทรกลับบ้านด้วย”"
+      },
+      {
+        "text": "同事明天要去外地参加展会，我在工作群里祝她一路顺风。",
+        "en": "My colleague is traveling to another city for a trade fair tomorrow, so I wished her a safe trip in our work group chat.",
+        "th": "พรุ่งนี้เพื่อนร่วมงานจะไปงานแสดงสินค้าที่ต่างเมือง ฉันจึงอวยพรให้เธอเดินทางโดยสวัสดิภาพในกลุ่มแชตที่ทำงาน"
+      },
+      {
+        "text": "送别去外地交流学习的同学时，大家在卡片上写下了“一路顺风”。",
+        "en": "When we said goodbye to a classmate leaving for an exchange program in another city, everyone wrote “Have a safe trip” on the card.",
+        "th": "ตอนส่งเพื่อนร่วมชั้นที่กำลังจะไปแลกเปลี่ยนที่ต่างเมือง ทุกคนเขียนบนการ์ดว่า “เดินทางโดยสวัสดิภาพ”"
+      }
+    ]
+  },
+  "丰富多彩": {
+    "definition": {
+      "en": "Rich in varied content or forms, each with its own character, making something fulfilling and interesting.",
+      "th": "มีเนื้อหาหรือรูปแบบหลากหลาย แต่ละอย่างมีลักษณะเฉพาะ ทำให้รู้สึกเต็มอิ่มและน่าสนใจ"
+    },
+    "examples": [
+      {
+        "text": "退休后，她参加合唱团、学摄影，还定期做志愿者，生活比以前更加丰富多彩。",
+        "en": "After retiring, she joined a choir, took up photography, and volunteered regularly, making her life even richer and more varied than before.",
+        "th": "หลังเกษียณ เธอเข้าร่วมคณะนักร้องประสานเสียง เรียนถ่ายภาพ และทำงานอาสาสมัครเป็นประจำ ชีวิตจึงมีสีสันและหลากหลายยิ่งกว่าเดิม"
+      },
+      {
+        "text": "这次文化周安排了戏剧表演、方言体验和手工制作，活动丰富多彩。",
+        "en": "This culture week features a rich variety of activities, including theater performances, regional dialect experiences, and handicrafts.",
+        "th": "สัปดาห์วัฒนธรรมครั้งนี้มีกิจกรรมหลากหลาย ทั้งการแสดงละคร กิจกรรมเรียนรู้ภาษาถิ่น และงานประดิษฐ์"
+      },
+      {
+        "text": "博物馆把文物讲解、互动游戏和现场演示结合起来，让展览内容更加丰富多彩。",
+        "en": "The museum combines explanations of artifacts, interactive games, and live demonstrations to make the exhibition richer and more varied.",
+        "th": "พิพิธภัณฑ์ผสมผสานการบรรยายเกี่ยวกับโบราณวัตถุ เกมแบบมีส่วนร่วม และการสาธิตสด ทำให้เนื้อหานิทรรศการหลากหลายและน่าสนใจยิ่งขึ้น"
+      }
+    ]
+  },
+  "五颜六色": {
+    "definition": {
+      "en": "Having many different colors; often describes brightly colored scenery or objects.",
+      "th": "มีสีสันหลากหลาย มักใช้บรรยายทิวทัศน์หรือสิ่งของที่มีสีสดใส"
+    },
+    "examples": [
+      {
+        "text": "雨后的花市里，五颜六色的鲜花摆满了整条走道。",
+        "en": "At the flower market after the rain, flowers in every color filled the entire walkway.",
+        "th": "ที่ตลาดดอกไม้หลังฝนตก ดอกไม้หลากสีสันตั้งเรียงรายเต็มทางเดินทั้งสาย"
+      },
+      {
+        "text": "美术课上，孩子们用五颜六色的纸片拼出了一座想象中的城市。",
+        "en": "In art class, the children pieced together an imaginary city using colorful scraps of paper.",
+        "th": "ในชั่วโมงศิลปะ เด็ก ๆ ใช้เศษกระดาษหลากสีต่อเป็นเมืองในจินตนาการ"
+      },
+      {
+        "text": "晚会开始后，五颜六色的灯光随着音乐在舞台上变换。",
+        "en": "Once the evening show began, multicolored lights shifted across the stage in time with the music.",
+        "th": "เมื่องานแสดงยามค่ำเริ่มขึ้น แสงไฟหลากสีก็เปลี่ยนไปตามจังหวะดนตรีบนเวที"
+      }
+    ]
+  },
+  "酸甜苦辣": {
+    "definition": {
+      "en": "Originally the different tastes of food; figuratively, life's varied experiences and feelings, such as joy, hardship, and disappointment.",
+      "th": "เดิมหมายถึงรสชาติต่าง ๆ มักเปรียบถึงประสบการณ์และความรู้สึกหลากหลายในชีวิต ทั้งความสุข ความเหน็ดเหนื่อย และความผิดหวัง"
+    },
+    "examples": [
+      {
+        "text": "开店三年，她尝遍了创业的酸甜苦辣，也学会了更从容地面对变化。",
+        "en": "In three years of running her shop, she experienced all the ups and downs of starting a business and learned to face change more calmly.",
+        "th": "ตลอดสามปีที่เปิดร้าน เธอได้สัมผัสทั้งสุขและทุกข์ของการเริ่มธุรกิจ และเรียนรู้ที่จะรับมือกับความเปลี่ยนแปลงอย่างใจเย็นขึ้น"
+      },
+      {
+        "text": "留学日记里既有交到新朋友的快乐，也有独自生病的难过，记录着那段生活的酸甜苦辣。",
+        "en": "The study-abroad diary records both the joy of making new friends and the sadness of being ill alone, capturing the ups and downs of that time.",
+        "th": "ไดอารี่การเรียนต่อต่างประเทศบันทึกทั้งความสุขที่ได้เพื่อนใหม่และความเศร้าที่ต้องป่วยตามลำพัง สะท้อนทั้งสุขและทุกข์ของชีวิตช่วงนั้น"
+      },
+      {
+        "text": "整理妈妈年轻时的照片，我才慢慢理解她养育三个孩子时经历的酸甜苦辣。",
+        "en": "Only while sorting through photos of Mom when she was young did I gradually understand the joys and hardships she experienced raising three children.",
+        "th": "เมื่อจัดรูปถ่ายสมัยสาว ๆ ของแม่ ฉันจึงค่อย ๆ เข้าใจทั้งความสุขและความยากลำบากที่แม่เผชิญในการเลี้ยงลูกสามคน"
+      }
+    ]
+  },
+  "一帆风顺": {
+    "definition": {
+      "en": "To progress smoothly without encountering any significant obstacles.",
+      "th": "เปรียบถึงเรื่องที่ดำเนินไปอย่างราบรื่นโดยไม่มีอุปสรรคที่เห็นได้ชัด"
+    },
+    "examples": [
+      {
+        "text": "这次搬家从预约车辆到办理入住都一帆风顺，比我们预计的早了半天。",
+        "en": "Our move went smoothly from booking the vehicle to completing the move-in formalities, finishing half a day earlier than we expected.",
+        "th": "การย้ายบ้านครั้งนี้ราบรื่นตั้งแต่จองรถจนถึงดำเนินเรื่องเข้าอยู่ เสร็จเร็วกว่าที่คาดไว้ครึ่งวัน"
+      },
+      {
+        "text": "研究过程并非一帆风顺，我们曾因为数据不足重新调整实验方案。",
+        "en": "The research was not all smooth sailing; we had to revise the experimental plan because we lacked sufficient data.",
+        "th": "กระบวนการวิจัยไม่ได้ราบรื่นไปเสียทั้งหมด เราเคยต้องปรับแผนการทดลองใหม่เพราะข้อมูลไม่เพียงพอ"
+      },
+      {
+        "text": "签约只是开始，后续合作能否一帆风顺，还要看双方如何落实约定。",
+        "en": "Signing the contract is only the beginning. Whether the partnership proceeds smoothly will depend on how both parties carry out their commitments.",
+        "th": "การลงนามเป็นเพียงจุดเริ่มต้น ความร่วมมือต่อจากนี้จะราบรื่นหรือไม่ ยังขึ้นอยู่กับว่าทั้งสองฝ่ายปฏิบัติตามข้อตกลงอย่างไร"
+      }
+    ]
+  },
+  "一模一样": {
+    "definition": {
+      "en": "Exactly the same, with no discernible difference between two or more things.",
+      "th": "สิ่งของสองสิ่งหรือหลายสิ่งเหมือนกันทุกประการจนมองไม่เห็นความแตกต่าง"
+    },
+    "examples": [
+      {
+        "text": "我们买了两只一模一样的行李箱，出发前特意系上不同颜色的带子。",
+        "en": "We bought two identical suitcases and deliberately tied different-colored ribbons to them before leaving.",
+        "th": "เราซื้อกระเป๋าเดินทางที่เหมือนกันทุกอย่างสองใบ ก่อนออกเดินทางจึงตั้งใจผูกริบบิ้นคนละสีไว้"
+      },
+      {
+        "text": "这两份作业连计算错误都一模一样，老师请两位同学分别说明解题过程。",
+        "en": "Even the calculation errors in these two assignments are identical, so the teacher asked the two students to explain their solutions separately.",
+        "th": "การบ้านสองฉบับนี้แม้แต่ข้อผิดพลาดในการคำนวณก็เหมือนกันทุกอย่าง ครูจึงให้เพื่อนทั้งสองอธิบายขั้นตอนการแก้โจทย์แยกกัน"
+      },
+      {
+        "text": "系统导出的清单与我们手工核对的结果一模一样，数量和金额都对得上。",
+        "en": "The list exported from the system matched our manual checks exactly, with both quantities and amounts agreeing.",
+        "th": "รายการที่ส่งออกจากระบบตรงกับผลที่เราตรวจด้วยมือทุกประการ ทั้งจำนวนและยอดเงินตรงกันหมด"
+      }
+    ]
+  },
+  "人山人海": {
+    "definition": {
+      "en": "An extremely large crowd of people gathered in one place.",
+      "th": "ผู้คนจำนวนมหาศาลที่มารวมตัวกัน"
+    },
+    "examples": [
+      {
+        "text": "烟花表演还没开始，江边就已经人山人海，我们只好往远处走。",
+        "en": "The fireworks had not even started, but the riverside was already packed with people, so we had to move farther away.",
+        "th": "การแสดงดอกไม้ไฟยังไม่เริ่ม ริมแม่น้ำก็แน่นขนัดไปด้วยผู้คนแล้ว เราจึงต้องเดินไปไกลออกไป"
+      },
+      {
+        "text": "校园招聘会现场人山人海，热门企业的展位前排起了长队。",
+        "en": "The campus job fair was packed with people, with long queues in front of the most popular companies' booths.",
+        "th": "งานนัดพบแรงงานในมหาวิทยาลัยแน่นขนัดไปด้วยผู้คน หน้าบูทบริษัทที่ได้รับความนิยมมีคนต่อแถวยาว"
+      },
+      {
+        "text": "游记中写到，节日的老城广场人山人海，连附近的小巷也挤满了游客。",
+        "en": "The travelogue describes the old town square as packed with people during the festival, with even the nearby alleys full of tourists.",
+        "th": "บันทึกการเดินทางเล่าว่า ช่วงเทศกาลจัตุรัสเมืองเก่าแน่นขนัดไปด้วยผู้คน แม้แต่ตรอกใกล้เคียงก็เต็มไปด้วยนักท่องเที่ยว"
+      }
+    ]
+  },
+  "众所周知": {
+    "definition": {
+      "en": "Known widely by everyone or by the people concerned.",
+      "th": "เป็นเรื่องที่ทุกคนหรือคนในกลุ่มนั้นรู้กันโดยทั่วไป"
+    },
+    "examples": [
+      {
+        "text": "众所周知，地球绕太阳运行，但把这一过程做成清楚的课堂模型仍需要仔细设计。",
+        "en": "As everyone knows, Earth orbits the Sun, but turning this process into a clear classroom model still takes careful design.",
+        "th": "เป็นที่รู้กันว่าโลกโคจรรอบดวงอาทิตย์ แต่การทำแบบจำลองกระบวนการนี้ให้เข้าใจง่ายในห้องเรียนยังต้องออกแบบอย่างรอบคอบ"
+      },
+      {
+        "text": "这家老店以手工面闻名，是街坊们众所周知的事。",
+        "en": "It is well known among the neighbors that this long-established shop is famous for its handmade noodles.",
+        "th": "คนในละแวกนี้ต่างรู้กันว่าร้านเก่าแก่แห่งนี้มีชื่อเสียงเรื่องบะหมี่ทำมือ"
+      },
+      {
+        "text": "报告先介绍了团队众所周知的预算限制，再讨论可以调整的工作安排。",
+        "en": "The report first outlined the budget constraints already familiar to everyone on the team, then discussed which work arrangements could be adjusted.",
+        "th": "รายงานเริ่มจากอธิบายข้อจำกัดด้านงบประมาณที่ทุกคนในทีมทราบกันดี แล้วจึงหารือเรื่องการจัดงานที่สามารถปรับเปลี่ยนได้"
+      }
+    ]
+  },
+  "千家万户": {
+    "definition": {
+      "en": "A great many households; often refers broadly to ordinary families.",
+      "th": "ครัวเรือนจำนวนมาก มักใช้หมายรวมถึงครอบครัวทั่วไปในวงกว้าง"
+    },
+    "examples": [
+      {
+        "text": "清晨，配送车辆从仓库出发，把新鲜蔬菜送到千家万户。",
+        "en": "Early in the morning, delivery vehicles leave the warehouse to bring fresh vegetables to countless homes.",
+        "th": "แต่เช้าตรู่ รถส่งของออกจากคลังเพื่อนำผักสดไปส่งถึงครัวเรือนจำนวนมาก"
+      },
+      {
+        "text": "社区希望通过入户讲解，让垃圾分类的方法真正走进千家万户。",
+        "en": "The community hopes that door-to-door explanations will help waste-sorting methods truly reach households far and wide.",
+        "th": "ชุมชนหวังว่าการเข้าไปอธิบายตามบ้านจะช่วยให้วิธีแยกขยะเข้าถึงครัวเรือนจำนวนมากได้อย่างแท้จริง"
+      },
+      {
+        "text": "文章回顾了电力设施逐步完善、灯光照亮千家万户的过程。",
+        "en": "The article looks back at how electricity infrastructure gradually improved and lights came to illuminate countless homes.",
+        "th": "บทความย้อนเล่าถึงการพัฒนาระบบไฟฟ้าอย่างค่อยเป็นค่อยไป จนแสงไฟส่องสว่างไปถึงบ้านเรือนจำนวนมาก"
+      }
+    ]
+  },
+  "多才多艺": {
+    "definition": {
+      "en": "Having talents and skills in many different areas; used to praise someone's versatility.",
+      "th": "มีความสามารถและทักษะหลายด้าน ใช้ชมว่าคนคนหนึ่งมีความสามารถรอบตัว"
+    },
+    "examples": [
+      {
+        "text": "外公会拉二胡、刻木章，还能写一手好字，是个多才多艺的人。",
+        "en": "My grandfather plays the erhu, carves wooden seals, and has beautiful handwriting; he is a man of many talents.",
+        "th": "คุณตาเล่นเอ้อหู แกะตราประทับไม้ และเขียนหนังสือได้สวย เป็นคนที่มีความสามารถหลายด้าน"
+      },
+      {
+        "text": "晚会上，那位平时教数学的老师又主持又弹琴，大家才发现他如此多才多艺。",
+        "en": "At the evening show, the teacher who normally teaches math both hosted and played the piano, and everyone realized how talented he was in so many ways.",
+        "th": "ในงานแสดงยามค่ำ ครูที่ปกติสอนคณิตศาสตร์ทั้งเป็นพิธีกรและเล่นเปียโน ทุกคนจึงได้รู้ว่าเขามีความสามารถรอบตัวขนาดนี้"
+      },
+      {
+        "text": "团队请这位多才多艺的设计师参与展览，他既能画插图，也能编曲和制作动画。",
+        "en": "The team invited this versatile designer to take part in the exhibition, as he can create illustrations, arrange music, and produce animations.",
+        "th": "ทีมเชิญนักออกแบบมากความสามารถคนนี้มาร่วมงานนิทรรศการ เพราะเขาทั้งวาดภาพประกอบ เรียบเรียงดนตรี และทำแอนิเมชันได้"
+      }
+    ]
+  },
+  "大吃一惊": {
+    "definition": {
+      "en": "To be very surprised by something unexpected.",
+      "th": "รู้สึกประหลาดใจอย่างมากเมื่อเจอสถานการณ์ที่ไม่คาดคิด"
+    },
+    "examples": [
+      {
+        "text": "推开家门，看见多年没见的姐姐站在客厅里，我大吃一惊。",
+        "en": "I opened the front door and was astonished to see my older sister, whom I had not seen in years, standing in the living room.",
+        "th": "ฉันเปิดประตูบ้านแล้วต้องประหลาดใจอย่างมาก เมื่อเห็นพี่สาวที่ไม่ได้เจอกันมาหลายปียืนอยู่ในห้องนั่งเล่น"
+      },
+      {
+        "text": "实验结果让我们大吃一惊：原本以为最稳定的材料，反而最先出现了裂纹。",
+        "en": "The experimental results astonished us: the material we had thought most stable was actually the first to develop cracks.",
+        "th": "ผลการทดลองทำให้เราประหลาดใจมาก วัสดุที่เดิมคิดว่าคงตัวที่สุดกลับเกิดรอยร้าวเป็นชนิดแรก"
+      },
+      {
+        "text": "核对账单时，我发现同一笔费用被收了三次，不禁大吃一惊。",
+        "en": "While checking the bill, I was shocked to discover that I had been charged three times for the same item.",
+        "th": "ตอนตรวจใบเรียกเก็บเงิน ฉันอดตกใจมากไม่ได้เมื่อพบว่าค่าใช้จ่ายรายการเดียวถูกคิดเงินถึงสามครั้ง"
+      }
+    ]
+  },
+  "家家户户": {
+    "definition": {
+      "en": "Every household; used to describe something shared by all families in a particular area.",
+      "th": "ทุกครัวเรือน มักใช้กล่าวถึงสภาพหรือสิ่งที่ทุกครอบครัวในพื้นที่หนึ่งมีร่วมกัน"
+    },
+    "examples": [
+      {
+        "text": "除夕下午，小巷里家家户户都贴好了春联，门口看起来格外喜庆。",
+        "en": "By the afternoon of Lunar New Year's Eve, every household in the alley had put up spring couplets, making the entrances look especially festive.",
+        "th": "บ่ายวันก่อนตรุษจีน ทุกบ้านในตรอกติดกลอนคู่รับปีใหม่เรียบร้อยแล้ว ทำให้หน้าประตูดูมีบรรยากาศรื่นเริงเป็นพิเศษ"
+      },
+      {
+        "text": "为核实停水后的用水情况，网格员把这栋楼的家家户户都走访了一遍。",
+        "en": "To check how residents were managing their water needs after the supply was cut off, the community worker visited every household in the building.",
+        "th": "เพื่อตรวจสอบสภาพการใช้น้ำหลังน้ำประปาหยุดจ่าย เจ้าหน้าที่ดูแลชุมชนได้ไปเยี่ยมทุกครัวเรือนในอาคารนี้จนครบ"
+      },
+      {
+        "text": "地方志记载，当年这个村子家家户户都养蚕，蚕桑收入是村民的重要经济来源。",
+        "en": "Local records state that every household in the village raised silkworms in those days, and income from sericulture was an important source of livelihood.",
+        "th": "บันทึกประวัติท้องถิ่นระบุว่า ในสมัยนั้นทุกครัวเรือนในหมู่บ้านเลี้ยงไหม รายได้จากการปลูกหม่อนเลี้ยงไหมเป็นแหล่งรายได้สำคัญของชาวบ้าน"
+      }
+    ]
+  },
+  "成千上万": {
+    "definition": {
+      "en": "A very large number, without necessarily specifying an exact number of thousands or tens of thousands.",
+      "th": "มีจำนวนมากมาย ไม่จำเป็นต้องหมายถึงจำนวนหลักพันหรือหลักหมื่นที่แน่นอน"
+    },
+    "examples": [
+      {
+        "text": "每年秋天，成千上万只候鸟来到这片湿地停留。",
+        "en": "Every autumn, thousands upon thousands of migratory birds stop at this wetland.",
+        "th": "ทุกฤดูใบไม้ร่วง นกอพยพจำนวนมหาศาลจะมาพักที่พื้นที่ชุ่มน้ำแห่งนี้"
+      },
+      {
+        "text": "为了研究词语的实际用法，小组整理了成千上万条公开文本中的句子。",
+        "en": "To study how words are actually used, the group compiled thousands upon thousands of sentences from publicly available texts.",
+        "th": "เพื่อศึกษาการใช้คำจริง กลุ่มได้รวบรวมประโยคจำนวนมากมายจากข้อความที่เผยแพร่ต่อสาธารณะ"
+      },
+      {
+        "text": "演出结束后，成千上万名观众按照指示从不同出口离场。",
+        "en": "After the performance, thousands of audience members followed the instructions and left through different exits.",
+        "th": "หลังการแสดงจบ ผู้ชมจำนวนมหาศาลออกจากสถานที่ผ่านทางออกต่าง ๆ ตามคำแนะนำ"
+      }
+    ]
+  },
+  "自言自语": {
+    "definition": {
+      "en": "To talk to oneself rather than converse with someone else.",
+      "th": "พูดกับตัวเอง ไม่ได้สนทนากับผู้อื่น"
+    },
+    "examples": [
+      {
+        "text": "找不到钥匙，我一边翻包一边自言自语：“明明记得放在这里了。”",
+        "en": "Unable to find my keys, I rummaged through my bag and muttered to myself, “I clearly remember putting them here.”",
+        "th": "หากุญแจไม่เจอ ฉันจึงค้นกระเป๋าไปพลางพูดกับตัวเองว่า “จำได้ชัด ๆ ว่าวางไว้ตรงนี้นี่นา”"
+      },
+      {
+        "text": "做几何题时，他常对着草稿自言自语，把每一步推理说出来。",
+        "en": "When doing geometry problems, he often talks to himself over his rough work, saying each step of his reasoning aloud.",
+        "th": "เวลาแก้โจทย์เรขาคณิต เขามักมองกระดาษทดแล้วพูดกับตัวเอง อธิบายเหตุผลแต่ละขั้นออกมาเป็นเสียง"
+      },
+      {
+        "text": "舞台上，演员独自坐在窗边自言自语，表现出角色内心的犹豫。",
+        "en": "On stage, the actor sits alone by the window talking to himself, conveying the character's inner hesitation.",
+        "th": "บนเวที นักแสดงนั่งอยู่ข้างหน้าต่างคนเดียวและพูดกับตัวเอง ถ่ายทอดความลังเลในใจของตัวละคร"
+      }
+    ]
+  },
+  "衣食住行": {
+    "definition": {
+      "en": "Clothing, food, housing, and transportation; broadly, the basic needs of everyday life.",
+      "th": "เครื่องนุ่งห่ม อาหาร ที่อยู่อาศัย และการเดินทาง หมายรวมถึงความจำเป็นพื้นฐานในชีวิตประจำวัน"
+    },
+    "examples": [
+      {
+        "text": "做月度预算时，我们先算清衣食住行的固定开支，再安排旅行费用。",
+        "en": "When making our monthly budget, we first work out the fixed costs of clothing, food, housing, and transportation, then allocate money for travel.",
+        "th": "เมื่อทำงบรายเดือน เราคำนวณค่าใช้จ่ายประจำเรื่องเสื้อผ้า อาหาร ที่อยู่อาศัย และการเดินทางให้ชัดเจนก่อน แล้วจึงจัดสรรงบเที่ยว"
+      },
+      {
+        "text": "新生指南列出了食堂、宿舍、超市和公交站的位置，方便大家安排衣食住行。",
+        "en": "The new-student guide lists the locations of cafeterias, dormitories, supermarkets, and bus stops to help everyone arrange their daily necessities.",
+        "th": "คู่มือนักศึกษาใหม่ระบุที่ตั้งโรงอาหาร หอพัก ซูเปอร์มาร์เก็ต และป้ายรถเมล์ เพื่อให้ทุกคนจัดการเรื่องความเป็นอยู่พื้นฐานได้สะดวก"
+      },
+      {
+        "text": "社区调查围绕居民的衣食住行展开，重点了解买菜、住房和交通方面的困难。",
+        "en": "The community survey focuses on residents' basic daily needs, particularly difficulties with buying groceries, housing, and transportation.",
+        "th": "แบบสำรวจชุมชนมุ่งศึกษาความจำเป็นพื้นฐานในชีวิตของผู้อยู่อาศัย โดยเน้นปัญหาเรื่องการซื้ออาหาร ที่อยู่อาศัย และการเดินทาง"
+      }
+    ]
+  },
+  "一举两得": {
+    "definition": {
+      "en": "To gain two benefits from a single action.",
+      "th": "ทำสิ่งเดียวแต่ได้ประโยชน์สองด้านพร้อมกัน"
+    },
+    "examples": [
+      {
+        "text": "我每天步行去附近的菜市场，既买好了菜，又锻炼了身体，真是一举两得。",
+        "en": "I walk to the nearby market every day, getting my groceries and some exercise at the same time—a double benefit.",
+        "th": "ฉันเดินไปตลาดใกล้บ้านทุกวัน ได้ทั้งซื้อกับข้าวและออกกำลังกาย ทำอย่างเดียวได้ประโยชน์สองต่อจริง ๆ"
+      },
+      {
+        "text": "把课堂笔记讲给同学听，既能帮助他理解，也能检查自己的掌握程度，可谓一举两得。",
+        "en": "Explaining my class notes to a classmate helps him understand and lets me check my own understanding, achieving two things at once.",
+        "th": "การอธิบายบันทึกการเรียนให้เพื่อนฟัง ช่วยให้เขาเข้าใจและช่วยตรวจสอบความเข้าใจของตัวเองด้วย เรียกได้ว่าได้ประโยชน์สองต่อ"
+      },
+      {
+        "text": "公司把废弃木箱改成休息区的座椅，既减少了废物，也节省了采购费用，做到了一举两得。",
+        "en": "The company turned discarded wooden crates into seating for the break area, reducing waste and saving on purchasing costs at the same time.",
+        "th": "บริษัทนำลังไม้ที่ไม่ใช้แล้วมาทำเป็นที่นั่งในพื้นที่พักผ่อน ได้ทั้งลดขยะและประหยัดค่าใช้จ่ายในการซื้อของ จึงได้ประโยชน์สองต่อ"
+      }
+    ]
+  },
+  "一心一意": {
+    "definition": {
+      "en": "To devote one's attention wholeheartedly to one goal without distraction.",
+      "th": "มุ่งความคิดทั้งหมดไปยังเป้าหมายเดียว ตั้งใจเต็มที่โดยไม่วอกแวก"
+    },
+    "examples": [
+      {
+        "text": "备考的这两个月，她暂停了额外的兼职，一心一意地准备毕业考试。",
+        "en": "During these two months of exam preparation, she put her extra part-time work on hold and devoted herself entirely to preparing for her graduation exams.",
+        "th": "ตลอดสองเดือนที่เตรียมสอบ เธอพักงานพิเศษเพิ่มเติมไว้ก่อน แล้วทุ่มเทเตรียมสอบจบการศึกษาอย่างเต็มที่"
+      },
+      {
+        "text": "老人行动不便，护工一心一意地照顾他的起居，连饮食偏好也认真记了下来。",
+        "en": "The elderly man had difficulty moving around, and his caregiver devoted herself to his daily care, carefully noting even his food preferences.",
+        "th": "ผู้สูงอายุเคลื่อนไหวไม่สะดวก ผู้ดูแลจึงเอาใจใส่ดูแลความเป็นอยู่ของเขาอย่างเต็มที่ แม้แต่ความชอบด้านอาหารก็จดไว้อย่างละเอียด"
+      },
+      {
+        "text": "拿到长期资助后，研究人员终于能一心一意地做实验，不必频繁中断项目。",
+        "en": "After securing long-term funding, the researchers could finally concentrate fully on their experiments without frequently interrupting the project.",
+        "th": "หลังได้รับทุนระยะยาว นักวิจัยก็สามารถทุ่มเททำการทดลองได้อย่างเต็มที่ในที่สุด โดยไม่ต้องหยุดโครงการกลางคันบ่อย ๆ"
+      }
+    ]
+  },
+  "一丝不苟": {
+    "definition": {
+      "en": "To work meticulously and conscientiously, overlooking not even the smallest detail.",
+      "th": "ทำงานอย่างจริงจังและละเอียดรอบคอบ ไม่ละเลยแม้แต่รายละเอียดเล็กน้อย"
+    },
+    "examples": [
+      {
+        "text": "修复旧照片时，师傅一丝不苟地处理每一道划痕，连背景里的小字也没有忽略。",
+        "en": "While restoring the old photo, the craftsperson meticulously treated every scratch, not overlooking even the tiny lettering in the background.",
+        "th": "ขณะซ่อมแซมภาพถ่ายเก่า ช่างจัดการทุกรอยขีดข่วนอย่างพิถีพิถัน แม้แต่ตัวหนังสือเล็ก ๆ ในฉากหลังก็ไม่มองข้าม"
+      },
+      {
+        "text": "她把实验日期、温度和每次测量的结果都记录得一丝不苟。",
+        "en": "She meticulously recorded the experiment dates, temperatures, and the results of every measurement.",
+        "th": "เธอบันทึกวันที่ทดลอง อุณหภูมิ และผลการวัดแต่ละครั้งอย่างละเอียดรอบคอบทุกประการ"
+      },
+      {
+        "text": "搬进新家前，爸爸一丝不苟地检查了门窗和水管，发现一处接口还在渗水。",
+        "en": "Before moving into our new home, Dad thoroughly checked the doors, windows, and water pipes and found a connection that was still leaking.",
+        "th": "ก่อนย้ายเข้าบ้านใหม่ พ่อตรวจประตู หน้าต่าง และท่อน้ำอย่างละเอียดรอบคอบ จนพบว่ามีข้อต่อจุดหนึ่งยังมีน้ำซึมอยู่"
+      }
+    ]
+  },
+  "一目了然": {
+    "definition": {
+      "en": "Clear and understandable at a glance.",
+      "th": "เห็นแล้วเข้าใจได้ทันที เนื้อหาหรือสถานการณ์ชัดเจนมาก"
+    },
+    "examples": [
+      {
+        "text": "把每月的收入和支出放在同一张表里，钱花在哪里就一目了然了。",
+        "en": "Putting monthly income and expenses in the same table makes it clear at a glance where the money goes.",
+        "th": "เมื่อนำรายรับและรายจ่ายรายเดือนมาไว้ในตารางเดียวกัน ก็เห็นได้ชัดทันทีว่าเงินใช้ไปกับอะไรบ้าง"
+      },
+      {
+        "text": "老师用不同颜色标出文章的论点和例子，段落之间的关系变得一目了然。",
+        "en": "The teacher highlighted the article's arguments and examples in different colors, making the relationships between paragraphs immediately clear.",
+        "th": "ครูใช้สีต่างกันทำเครื่องหมายประเด็นที่ผู้เขียนเสนอและตัวอย่างในบทความ ทำให้เห็นความสัมพันธ์ระหว่างย่อหน้าได้อย่างชัดเจนทันที"
+      },
+      {
+        "text": "项目看板列明了负责人和截止日期，各项任务的进度一目了然。",
+        "en": "The project board lists the people responsible and the deadlines, making the progress of every task clear at a glance.",
+        "th": "บอร์ดโครงการระบุผู้รับผิดชอบและวันครบกำหนดไว้อย่างชัดเจน จึงเห็นความคืบหน้าของแต่ละงานได้ทันที"
+      }
+    ]
+  },
+  "一如既往": {
+    "definition": {
+      "en": "The same as before, with no change in attitude, behavior, or condition.",
+      "th": "เหมือนที่ผ่านมา โดยทัศนคติ วิธีปฏิบัติ หรือสภาพไม่ได้เปลี่ยนไป"
+    },
+    "examples": [
+      {
+        "text": "虽然我们搬到了不同的城市，她仍一如既往地每周给我打电话。",
+        "en": "Although we moved to different cities, she still calls me every week just as she always has.",
+        "th": "แม้เราจะย้ายไปอยู่คนละเมือง เธอก็ยังโทรหาฉันทุกสัปดาห์เหมือนเดิม"
+      },
+      {
+        "text": "换了教材后，老师仍一如既往地鼓励学生提问，不急着给出标准答案。",
+        "en": "After switching textbooks, the teacher continued to encourage students to ask questions as always, without rushing to give the standard answer.",
+        "th": "หลังเปลี่ยนหนังสือเรียน ครูยังคงส่งเสริมให้นักเรียนถามคำถามเหมือนเคย โดยไม่รีบให้คำตอบมาตรฐาน"
+      },
+      {
+        "text": "评估报告已经指出流程太慢，可部门仍一如既往地层层转签，没有作出调整。",
+        "en": "The evaluation report had already pointed out that the process was too slow, yet the department continued passing documents through layer after layer of signatures as before, making no adjustments.",
+        "th": "รายงานประเมินชี้แล้วว่ากระบวนการช้าเกินไป แต่แผนกก็ยังส่งเอกสารให้ลงนามต่อกันเป็นชั้น ๆ เหมือนเดิม โดยไม่ปรับเปลี่ยนอะไร"
+      }
+    ]
+  },
+  "一言为定": {
+    "definition": {
+      "en": "A spoken agreement that settles a matter and should not be changed casually.",
+      "th": "พูดตกลงกันแล้วถือเป็นคำมั่นของทั้งสองฝ่าย ไม่ควรเปลี่ยนแปลงตามใจ"
+    },
+    "examples": [
+      {
+        "text": "“周六早上八点在公园门口见？”“好，一言为定，我会带上野餐垫。”",
+        "en": "“Shall we meet at the park entrance at eight on Saturday morning?” “It's a deal. I'll bring the picnic mat.”",
+        "th": "“เจอกันหน้าทางเข้าสวนตอนแปดโมงเช้าวันเสาร์ไหม” “ตกลงตามนั้น ฉันจะเอาเสื่อปิกนิกไปด้วย”"
+      },
+      {
+        "text": "同桌答应每天放学后和我互查十个生词，我笑着说：“一言为定，今天就开始。”",
+        "en": "My deskmate agreed to check ten new words with me after school every day. I smiled and said, “It's a deal. Let's start today.”",
+        "th": "เพื่อนที่นั่งข้างกันรับปากว่าจะตรวจคำศัพท์ใหม่ให้กันวันละสิบคำหลังเลิกเรียน ฉันยิ้มแล้วพูดว่า “ตกลงตามนี้ เริ่มวันนี้เลย”"
+      },
+      {
+        "text": "商量好由她周三交初稿、我周四反馈后，我们说了一声“一言为定”，便各自去准备了。",
+        "en": "Once we agreed that she would submit the first draft on Wednesday and I would give feedback on Thursday, we said, “It's a deal,” and each went off to prepare.",
+        "th": "เมื่อตกลงกันว่าเธอจะส่งร่างแรกวันพุธ ส่วนฉันจะให้ความเห็นวันพฤหัสบดี เราก็พูดว่า “ตกลงตามนี้” แล้วต่างคนต่างไปเตรียมงาน"
+      }
+    ]
+  },
+  "七上八下": {
+    "definition": {
+      "en": "To feel anxious, nervous, and unable to settle one's mind.",
+      "th": "รู้สึกกระวนกระวาย กังวลหรือตื่นเต้นจนใจไม่สงบ"
+    },
+    "examples": [
+      {
+        "text": "孩子比约定时间晚了半小时还没到家，电话也没接，我心里七上八下的。",
+        "en": "My child was half an hour later than the agreed time and still had not come home or answered the phone, leaving me terribly anxious.",
+        "th": "ลูกเลยเวลากลับบ้านที่ตกลงกันไปครึ่งชั่วโมงแล้วยังไม่ถึงบ้าน แถมไม่รับโทรศัพท์ ฉันจึงกระวนกระวายใจมาก"
+      },
+      {
+        "text": "答辩结果还没有公布，她坐在教室外，心里七上八下，连书也看不进去。",
+        "en": "The results of her oral defense had not yet been announced. Sitting outside the classroom, she was so anxious she could not even concentrate on a book.",
+        "th": "ผลสอบปากเปล่ายังไม่ประกาศ เธอนั่งอยู่หน้าห้องเรียนด้วยใจกระวนกระวาย จนอ่านหนังสือไม่รู้เรื่อง"
+      },
+      {
+        "text": "第一次独自向客户演示新系统，我上台前心里一直七上八下，直到开口介绍才慢慢放松。",
+        "en": "Before going on stage to demonstrate the new system to a client alone for the first time, I was full of nerves; I only began to relax once I started speaking.",
+        "th": "ก่อนขึ้นเวทีสาธิตระบบใหม่ให้ลูกค้าคนเดียวเป็นครั้งแรก ฉันตื่นเต้นจนใจไม่สงบตลอดเวลา จนเริ่มพูดแนะนำจึงค่อย ๆ ผ่อนคลาย"
+      }
+    ]
+  },
+  "七嘴八舌": {
+    "definition": {
+      "en": "Many people speaking at once or eagerly trying to speak over one another.",
+      "th": "คนหลายคนพูดพร้อมกันหรือแย่งกันพูด"
+    },
+    "examples": [
+      {
+        "text": "冰箱突然不制冷了，一家人围在旁边七嘴八舌地猜原因，最后还是请师傅来检查。",
+        "en": "When the refrigerator suddenly stopped cooling, the family gathered around, all talking at once and guessing the cause. In the end, we called a technician to check it.",
+        "th": "เมื่อตู้เย็นไม่เย็นขึ้นมากะทันหัน ทุกคนในบ้านมารุมอยู่ข้าง ๆ แย่งกันเดาสาเหตุ สุดท้ายก็ต้องเรียกช่างมาตรวจ"
+      },
+      {
+        "text": "老师刚问故事还可以怎样结尾，同学们就七嘴八舌地说起了自己的想法。",
+        "en": "As soon as the teacher asked how else the story could end, the students started eagerly sharing their ideas all at once.",
+        "th": "พอครูถามว่าเรื่องนี้จะจบแบบอื่นได้อย่างไรบ้าง นักเรียนก็พากันแย่งพูดความคิดของตัวเอง"
+      },
+      {
+        "text": "居民代表七嘴八舌地提出改造意见，主持人请大家依次发言，以便完整记录。",
+        "en": "The residents' representatives all voiced their renovation suggestions at once, so the moderator asked them to speak in turn so everything could be recorded.",
+        "th": "ตัวแทนผู้อยู่อาศัยต่างแย่งกันเสนอความคิดเห็นเรื่องการปรับปรุง ผู้ดำเนินการประชุมจึงขอให้พูดทีละคนเพื่อจะได้บันทึกได้ครบถ้วน"
+      }
+    ]
+  },
+  "三心二意": {
+    "definition": {
+      "en": "To be distracted or indecisive, unable to concentrate on doing one thing properly.",
+      "th": "จิตใจไม่จดจ่อหรือเปลี่ยนใจไปมา จนไม่สามารถตั้งใจทำสิ่งหนึ่งให้ดีได้"
+    },
+    "examples": [
+      {
+        "text": "写作业时一会儿看手机，一会儿开游戏，像这样三心二意，难怪一页题做了一个小时。",
+        "en": "You keep checking your phone and opening games while doing homework. With your mind jumping around like that, no wonder one page of problems took an hour.",
+        "th": "ทำการบ้านไปก็ดูมือถือบ้าง เปิดเกมบ้าง ใจวอกแวกแบบนี้ มิน่าล่ะโจทย์หน้าเดียวถึงใช้เวลาตั้งชั่วโมง"
+      },
+      {
+        "text": "既然答应负责这次志愿活动，就别再三心二意，先把值班名单落实好。",
+        "en": "Since you agreed to take charge of this volunteer activity, stop wavering and finalize the duty roster first.",
+        "th": "ในเมื่อรับปากว่าจะรับผิดชอบกิจกรรมอาสาครั้งนี้แล้ว ก็อย่าลังเลเปลี่ยนใจไปมาอีก รีบจัดตารางเวรให้เรียบร้อยก่อน"
+      },
+      {
+        "text": "团队已经确定了改版目标，负责人却还三心二意，今天想做工具，明天又想做社区。",
+        "en": "The team has already set its redesign goals, but the person in charge keeps changing his mind—wanting a tool today and a community platform tomorrow.",
+        "th": "ทีมกำหนดเป้าหมายการปรับโฉมแล้ว แต่ผู้รับผิดชอบยังเปลี่ยนใจไปมา วันนี้อยากทำเครื่องมือ พรุ่งนี้กลับอยากทำชุมชนออนไลน์"
+      }
+    ]
+  },
+  "三思而行": {
+    "definition": {
+      "en": "To think carefully before acting and consider the consequences first.",
+      "th": "คิดอย่างรอบคอบก่อนลงมือทำ พิจารณาผลที่จะตามมาให้ชัดเจน"
+    },
+    "examples": [
+      {
+        "text": "签下长期租约前，最好三思而行，先确认通勤时间和自己能否承担房租。",
+        "en": "Before signing a long-term lease, you should think carefully and first check your commuting time and whether you can afford the rent.",
+        "th": "ก่อนเซ็นสัญญาเช่าระยะยาว ควรคิดให้รอบคอบ ตรวจสอบเวลาเดินทางไปทำงานและดูว่าตนเองรับภาระค่าเช่าไหวหรือไม่ก่อน"
+      },
+      {
+        "text": "转专业会影响后续课程安排，老师建议我三思而行，并先去旁听目标专业的课。",
+        "en": "Changing majors would affect my later course schedule, so the teacher advised me to think it through and first sit in on classes in the major I wanted to enter.",
+        "th": "การเปลี่ยนสาขาจะกระทบแผนการเรียนต่อจากนี้ ครูจึงแนะนำให้ฉันคิดให้รอบคอบ และไปลองนั่งฟังวิชาของสาขาที่ต้องการก่อน"
+      },
+      {
+        "text": "取消这条公交线路会影响沿线居民出行，讨论会上有人提醒管理方三思而行。",
+        "en": "Canceling this bus route would affect residents along the route, and someone at the meeting urged the administrators to think carefully before acting.",
+        "th": "การยกเลิกรถเมล์สายนี้จะกระทบการเดินทางของชาวบ้านตลอดเส้นทาง ในที่ประชุมจึงมีคนเตือนฝ่ายบริหารให้คิดให้รอบคอบก่อนตัดสินใจ"
+      }
+    ]
+  },
+  "四面八方": {
+    "definition": {
+      "en": "Every direction; also used broadly for many different places.",
+      "th": "ทุกทิศทาง หรือหมายรวมถึงสถานที่ต่าง ๆ"
+    },
+    "examples": [
+      {
+        "text": "广场上的音乐一响，附近的人便从四面八方走来，围着舞台站定。",
+        "en": "As soon as music sounded in the square, people nearby came from every direction and gathered around the stage.",
+        "th": "พอเสียงดนตรีดังขึ้นที่จัตุรัส ผู้คนบริเวณใกล้เคียงก็เดินมาจากทุกทิศทางแล้วหยุดยืนล้อมเวที"
+      },
+      {
+        "text": "迎新会上，来自四面八方的同学交换着家乡的故事。",
+        "en": "At the welcome event, students from all over shared stories about their hometowns.",
+        "th": "ในงานต้อนรับนักศึกษาใหม่ เพื่อน ๆ ที่มาจากทั่วสารทิศแลกเปลี่ยนเรื่องราวเกี่ยวกับบ้านเกิดของตน"
+      },
+      {
+        "text": "求助信息发出后，四面八方的线索汇集到救援队，工作人员逐条核实。",
+        "en": "After the appeal for help was posted, leads came in to the rescue team from all directions, and staff checked them one by one.",
+        "th": "หลังส่งข้อความขอความช่วยเหลือออกไป เบาะแสจากทั่วสารทิศก็หลั่งไหลมายังทีมกู้ภัย เจ้าหน้าที่จึงตรวจสอบทีละรายการ"
+      }
+    ]
+  },
+  "千方百计": {
+    "definition": {
+      "en": "To try every possible means to achieve a particular goal.",
+      "th": "คิดหาวิธีทุกอย่างและพยายามอย่างเต็มที่เพื่อให้บรรลุเป้าหมาย"
+    },
+    "examples": [
+      {
+        "text": "为了找回走失的小狗，她千方百计打听消息，连附近的夜班保安也一一问过。",
+        "en": "To find her lost puppy, she tried every possible way to gather information, even asking each of the nearby night-shift security guards.",
+        "th": "เพื่อหาลูกสุนัขที่หายไปให้พบ เธอพยายามทุกวิถีทางในการสอบถามข่าว แม้แต่ยามกะดึกแถวนั้นก็ถามจนครบทุกคน"
+      },
+      {
+        "text": "学校千方百计为行动不便的学生创造条件，让他也能参加毕业旅行。",
+        "en": "The school tried every possible way to make suitable arrangements for the student with limited mobility so he could join the graduation trip too.",
+        "th": "โรงเรียนพยายามทุกวิถีทางเพื่อจัดสิ่งอำนวยความสะดวกให้นักเรียนที่เคลื่อนไหวไม่สะดวก เพื่อให้เขาได้ร่วมทริปจบการศึกษาด้วย"
+      },
+      {
+        "text": "报道揭露，这些骗子千方百计编造身份，只为让受害者相信他们。",
+        "en": "The report exposed how these scammers went to great lengths to invent identities simply to gain their victims' trust.",
+        "th": "รายงานเปิดโปงว่ามิจฉาชีพเหล่านี้พยายามทุกวิถีทางเพื่อสร้างตัวตนปลอม เพียงเพื่อให้เหยื่อเชื่อใจพวกเขา"
+      }
+    ]
+  },
+  "千言万语": {
+    "definition": {
+      "en": "A great deal one wants to say or has said, often carrying strong and complex emotions.",
+      "th": "ถ้อยคำมากมายที่อยากพูดหรือพูดออกมา มักแฝงความรู้สึกรุนแรงและซับซ้อน"
+    },
+    "examples": [
+      {
+        "text": "几年没见，父女俩似乎都有千言万语，可真正见面时，只顾着紧紧拥抱。",
+        "en": "After years apart, the father and daughter both seemed to have so much to say, but when they finally met, all they could do was hold each other tightly.",
+        "th": "ไม่ได้พบกันหลายปี พ่อลูกดูเหมือนมีเรื่องอยากพูดมากมาย แต่เมื่อพบกันจริง ๆ กลับเอาแต่กอดกันแน่น"
+      },
+      {
+        "text": "毕业典礼上，他面对教过自己六年的老师，心中纵有千言万语，也只说出了一声谢谢。",
+        "en": "At the graduation ceremony, facing the teacher who had taught him for six years, he had a thousand things in his heart to say, but managed only a single “thank you.”",
+        "th": "ในพิธีจบการศึกษา เมื่ออยู่ต่อหน้าครูที่สอนเขามาหกปี แม้ในใจมีคำพูดมากมาย ก็พูดออกมาได้เพียงคำว่า “ขอบคุณ”"
+      },
+      {
+        "text": "这封很短的家书没有华丽的句子，却让读者感到，未写出的千言万语都藏在那句“等你回家”里。",
+        "en": "This very short family letter has no elaborate phrases, yet readers sense that all its unspoken words are contained in the line “Waiting for you to come home.”",
+        "th": "จดหมายจากครอบครัวฉบับสั้นนี้ไม่มีถ้อยคำสละสลวย แต่ทำให้ผู้อ่านรู้สึกว่าคำพูดมากมายที่ไม่ได้เขียนออกมาล้วนซ่อนอยู่ในประโยค “รอเธอกลับบ้าน”"
+      }
+    ]
+  },
+  "万无一失": {
+    "definition": {
+      "en": "So secure and carefully arranged that there is no possibility of error.",
+      "th": "การจัดเตรียมหรือมาตรการรัดกุมแน่นหนามากจนไม่มีโอกาสเกิดข้อผิดพลาด"
+    },
+    "examples": [
+      {
+        "text": "出发前，妈妈又检查了一遍全家的证件，想让这次出行的准备尽量做到万无一失。",
+        "en": "Before we left, Mom checked everyone's documents once more, hoping to make the preparations for this trip as foolproof as possible.",
+        "th": "ก่อนออกเดินทาง แม่ตรวจเอกสารของทุกคนในบ้านอีกครั้ง อยากให้การเตรียมทริปนี้รอบคอบไร้ข้อผิดพลาดมากที่สุด"
+      },
+      {
+        "text": "为了让正式演出万无一失，学校不仅安排了彩排，还准备了备用话筒。",
+        "en": "To ensure the actual performance went without a hitch, the school not only held a rehearsal but also prepared spare microphones.",
+        "th": "เพื่อให้การแสดงจริงไม่มีข้อผิดพลาด โรงเรียนไม่เพียงจัดการซ้อมใหญ่ แต่ยังเตรียมไมโครโฟนสำรองไว้ด้วย"
+      },
+      {
+        "text": "重要资料交接前，双方共同核对了目录和备份，力求整个交接过程万无一失。",
+        "en": "Before handing over the important documents, both parties checked the inventory and backup copies together, aiming to make the entire handover error-free.",
+        "th": "ก่อนส่งมอบเอกสารสำคัญ ทั้งสองฝ่ายตรวจสอบรายการและสำเนาสำรองร่วมกัน เพื่อให้กระบวนการส่งมอบทั้งหมดปลอดจากข้อผิดพลาด"
+      }
+    ]
+  },
+  "大惊小怪": {
+    "definition": {
+      "en": "To overreact to something ordinary or too minor to warrant surprise.",
+      "th": "แสดงปฏิกิริยาเกินเหตุต่อเรื่องธรรมดาหรือเรื่องเล็กที่ไม่น่าประหลาดใจ"
+    },
+    "examples": [
+      {
+        "text": "我只是把头发剪短了一点，你不用这么大惊小怪，进门到现在已经问了三遍。",
+        "en": "I only had my hair cut a little shorter. There's no need to make such a fuss—you've asked about it three times since you walked in.",
+        "th": "ฉันแค่ตัดผมให้สั้นลงนิดหน่อย ไม่ต้องตกอกตกใจขนาดนั้นก็ได้ ตั้งแต่เข้ามาเธอถามไปสามรอบแล้ว"
+      },
+      {
+        "text": "新同学吃面不放辣椒，有人就大惊小怪，班长提醒大家尊重不同的口味。",
+        "en": "Some people made a fuss because the new classmate ate noodles without chili, so the class monitor reminded everyone to respect different tastes.",
+        "th": "แค่เพื่อนใหม่กินบะหมี่ไม่ใส่พริก บางคนก็ทำเป็นเรื่องน่าตกใจ หัวหน้าห้องจึงเตือนให้ทุกคนเคารพรสนิยมการกินที่ต่างกัน"
+      },
+      {
+        "text": "只是内部讨论稿换了一个标题，他就以为项目要取消，经理让他别大惊小怪，先看完整份修改说明。",
+        "en": "Only the title of an internal discussion draft had changed, but he thought the project was being canceled. The manager told him not to overreact and to read all the revision notes first.",
+        "th": "แค่เปลี่ยนชื่อร่างเอกสารสำหรับหารือภายใน เขาก็คิดว่าโครงการจะถูกยกเลิก ผู้จัดการจึงบอกว่าอย่าตื่นตูม ให้ลองอ่านคำอธิบายการแก้ไขทั้งหมดก่อน"
+      }
+    ]
+  },
+  "大同小异": {
+    "definition": {
+      "en": "Largely the same, with only a few differences in detail.",
+      "th": "เหมือนกันในส่วนสำคัญ มีเพียงรายละเอียดเล็กน้อยที่ต่างกัน"
+    },
+    "examples": [
+      {
+        "text": "这两家早餐店的菜单大同小异，都卖豆浆和包子，只是其中一家多了几种粥。",
+        "en": "The menus at these two breakfast places are much the same: both sell soy milk and steamed buns, except one has a few more kinds of congee.",
+        "th": "เมนูร้านอาหารเช้าสองร้านนี้คล้ายกันเกือบทั้งหมด ต่างก็ขายน้ำเต้าหู้และซาลาเปา เพียงแต่ร้านหนึ่งมีโจ๊กเพิ่มอีกไม่กี่ชนิด"
+      },
+      {
+        "text": "我们两人的解题思路大同小异，只是我先画图，她先列出了已知条件。",
+        "en": "Our approaches to the problem were essentially the same; I drew a diagram first, while she listed the given information first.",
+        "th": "แนวคิดแก้โจทย์ของเราสองคนโดยหลักเหมือนกัน ต่างกันเพียงฉันวาดรูปก่อน ส่วนเธอเขียนข้อมูลที่โจทย์ให้มาก่อน"
+      },
+      {
+        "text": "两份活动方案的整体安排大同小异，讨论的重点便放在场地和预算的差别上。",
+        "en": "The overall arrangements in the two event plans were much the same, so discussion focused on the differences in venue and budget.",
+        "th": "แผนกิจกรรมสองฉบับมีการจัดงานโดยรวมคล้ายกันเกือบทั้งหมด การหารือจึงเน้นความแตกต่างด้านสถานที่และงบประมาณ"
+      }
+    ]
+  },
+  "不知不觉": {
+    "definition": {
+      "en": "Something happens or changes without one's noticing or clearly sensing it.",
+      "th": "เรื่องเกิดขึ้นหรือเปลี่ยนแปลงไปโดยไม่ทันสังเกตหรือรู้สึกตัวอย่างชัดเจน"
+    },
+    "examples": [
+      {
+        "text": "我们沿着河边一边走一边聊天，不知不觉已经到了最后一座桥。",
+        "en": "We walked and chatted along the river and, before we knew it, had reached the last bridge.",
+        "th": "เราเดินคุยกันไปตามริมแม่น้ำ เผลอแป๊บเดียวก็มาถึงสะพานสุดท้ายแล้ว"
+      },
+      {
+        "text": "坚持每天听十分钟中文广播，半年后，我不知不觉能听懂不少生活话题了。",
+        "en": "After keeping up ten minutes of Chinese radio every day for six months, I found I could understand quite a few everyday topics without realizing when the improvement had happened.",
+        "th": "หลังตั้งใจฟังวิทยุภาษาจีนวันละสิบนาทีต่อเนื่องครึ่งปี ฉันก็ฟังเรื่องในชีวิตประจำวันเข้าใจได้ไม่น้อยโดยไม่ทันรู้ตัว"
+      },
+      {
+        "text": "最初只是偶尔下班后查看消息，后来却不知不觉养成了睡前处理工作的习惯。",
+        "en": "At first, I only checked messages occasionally after work, but gradually, without realizing it, I developed a habit of dealing with work before bed.",
+        "th": "แรก ๆ แค่ตรวจข้อความหลังเลิกงานเป็นครั้งคราว แต่ต่อมากลับติดนิสัยจัดการงานก่อนนอนโดยไม่รู้ตัว"
+      }
+    ]
+  },
+  "不可思议": {
+    "definition": {
+      "en": "Beyond ordinary imagination or understanding, making something hard to believe.",
+      "th": "เกินกว่าจินตนาการหรือความเข้าใจตามปกติ จนยากจะเชื่อ"
+    },
+    "examples": [
+      {
+        "text": "这幅细密的城市图竟然全是爷爷凭记忆画出来的，真让人觉得不可思议。",
+        "en": "It is truly astonishing that Grandpa drew this intricate map of the city entirely from memory.",
+        "th": "น่าเหลือเชื่อจริง ๆ ที่แผนที่เมืองอันละเอียดลออนี้คุณปู่วาดขึ้นจากความทรงจำทั้งหมด"
+      },
+      {
+        "text": "最不起眼的一组材料反而获得了最好的测试结果，大家都觉得不可思议，决定重新测量。",
+        "en": "The least remarkable group of materials actually produced the best test results. Everyone found it hard to believe and decided to measure again.",
+        "th": "วัสดุกลุ่มที่ดูธรรมดาที่สุดกลับให้ผลทดสอบดีที่สุด ทุกคนรู้สึกเหลือเชื่อจึงตัดสินใจวัดใหม่อีกครั้ง"
+      },
+      {
+        "text": "同一份材料要求居民在三个窗口重复提交，这样的办事流程实在不可思议。",
+        "en": "Residents are required to submit the very same documents at three separate counters. This procedure is simply incomprehensible.",
+        "th": "การให้ชาวบ้านยื่นเอกสารชุดเดิมซ้ำที่เคาน์เตอร์ถึงสามแห่งเป็นขั้นตอนที่ไม่น่าเชื่อจริง ๆ ว่าจะมีได้"
+      }
+    ]
+  },
+  "不约而同": {
+    "definition": {
+      "en": "To take the same action or make the same choice without prior discussion or agreement.",
+      "th": "ทำสิ่งเดียวกันหรือเลือกเหมือนกันโดยไม่ได้นัดหมายหรือปรึกษากันล่วงหน้า"
+    },
+    "examples": [
+      {
+        "text": "看到老人提着重物上楼，两位并不相识的邻居不约而同地伸手去帮忙。",
+        "en": "Seeing an elderly person carrying heavy things upstairs, two neighbors who did not know each other both reached out to help without a word between them.",
+        "th": "เมื่อเห็นผู้สูงอายุถือของหนักขึ้นบันได เพื่อนบ้านสองคนที่ไม่รู้จักกันก็ต่างยื่นมือเข้าไปช่วยโดยไม่ได้นัดหมาย"
+      },
+      {
+        "text": "老师念出那个出人意料的故事结尾时，全班同学不约而同地笑了起来。",
+        "en": "When the teacher read out the story's unexpected ending, the whole class burst out laughing together without any prior arrangement.",
+        "th": "เมื่อครูอ่านตอนจบที่คาดไม่ถึงของเรื่อง ทุกคนในห้องก็หัวเราะขึ้นมาพร้อมกันโดยไม่ได้นัดหมาย"
+      },
+      {
+        "text": "两位设计师分别准备方案，展示时才发现彼此不约而同地选择了旧车票作为视觉主题。",
+        "en": "The two designers prepared their proposals separately and only discovered at the presentation that they had independently chosen old tickets as their visual theme.",
+        "th": "นักออกแบบสองคนเตรียมแผนแยกกัน เพิ่งมาพบตอนนำเสนอว่าต่างคนต่างเลือกตั๋วเก่าเป็นแนวคิดหลักด้านภาพเหมือนกันโดยไม่ได้นัดหมาย"
+      }
+    ]
+  },
+  "不言而喻": {
+    "definition": {
+      "en": "So clear in meaning or reasoning that it needs no explanation.",
+      "th": "ความหมายหรือเหตุผลชัดเจนจนเข้าใจได้โดยไม่ต้องอธิบาย"
+    },
+    "examples": [
+      {
+        "text": "这座桥是村里通往学校的唯一道路，它对孩子们的重要性不言而喻。",
+        "en": "This bridge is the village's only route to the school, so its importance to the children is self-evident.",
+        "th": "สะพานนี้เป็นเส้นทางเดียวจากหมู่บ้านไปโรงเรียน ความสำคัญของสะพานต่อเด็ก ๆ จึงชัดเจนโดยไม่ต้องอธิบาย"
+      },
+      {
+        "text": "连续几次实验都因记录不完整而无法比较，规范记录的必要性已经不言而喻。",
+        "en": "Several experiments in a row could not be compared because the records were incomplete, making the need for consistent record-keeping self-evident.",
+        "th": "การทดลองหลายครั้งติดต่อกันเปรียบเทียบกันไม่ได้เพราะบันทึกไม่ครบ ความจำเป็นของการบันทึกอย่างเป็นระบบจึงชัดเจนโดยไม่ต้องพูด"
+      },
+      {
+        "text": "从接单到售后，每一步都需要各部门衔接，及时沟通的作用不言而喻。",
+        "en": "From taking orders to after-sales service, every step requires coordination between departments, so the value of timely communication goes without saying.",
+        "th": "ตั้งแต่รับคำสั่งซื้อจนถึงบริการหลังการขาย ทุกขั้นต้องอาศัยการประสานงานระหว่างแผนก บทบาทของการสื่อสารให้ทันท่วงทีจึงชัดเจนโดยไม่ต้องอธิบาย"
+      }
+    ]
+  },
+  "不相上下": {
+    "definition": {
+      "en": "Roughly equal in level, ability, or performance, with neither clearly superior.",
+      "th": "ทั้งสองฝ่ายมีระดับ ความสามารถ หรือผลงานใกล้เคียงกัน จนยากจะตัดสินว่าใครเหนือกว่า"
+    },
+    "examples": [
+      {
+        "text": "这两台电饭煲做出的米饭口感不相上下，我最后选了更容易清洗的那台。",
+        "en": "The rice cooked by these two rice cookers was equally good in texture, so I finally chose the one that was easier to clean.",
+        "th": "ข้าวที่หุงจากหม้อหุงข้าวสองเครื่องนี้มีรสสัมผัสสูสีกัน สุดท้ายฉันจึงเลือกเครื่องที่ล้างง่ายกว่า"
+      },
+      {
+        "text": "两位选手实力不相上下，棋局一直到最后几步才分出胜负。",
+        "en": "The two players were evenly matched, and the chess game was not decided until the last few moves.",
+        "th": "ผู้เล่นสองคนมีฝีมือสูสีกัน เกมหมากรุกจึงเพิ่งตัดสินแพ้ชนะได้ในช่วงไม่กี่ตาสุดท้าย"
+      },
+      {
+        "text": "试用一周后，两套系统处理订单的速度不相上下，团队便继续比较维护成本。",
+        "en": "After a week's trial, the two systems proved equally fast at processing orders, so the team moved on to comparing maintenance costs.",
+        "th": "หลังทดลองใช้หนึ่งสัปดาห์ ระบบทั้งสองประมวลผลคำสั่งซื้อได้เร็วพอ ๆ กัน ทีมจึงเปรียบเทียบค่าบำรุงรักษาต่อ"
+      }
+    ]
+  },
+  "不慌不忙": {
+    "definition": {
+      "en": "Calm and composed in one's actions, showing no panic or frantic haste.",
+      "th": "ใจเย็นและทำสิ่งต่าง ๆ อย่างสงบ ไม่ลนลานหรือรีบร้อนจนสับสน"
+    },
+    "examples": [
+      {
+        "text": "锅里的水快要溢出来时，奶奶不慌不忙地关小火，把锅盖轻轻移开。",
+        "en": "When the water in the pot was about to boil over, Grandma calmly lowered the heat and gently moved the lid aside.",
+        "th": "ตอนน้ำในหม้อใกล้จะล้น คุณย่าค่อย ๆ ลดไฟอย่างใจเย็น แล้วเลื่อนฝาหม้อออกเบา ๆ"
+      },
+      {
+        "text": "面对评委连续提出的几个问题，她不慌不忙地翻到相关页面，逐一作答。",
+        "en": "Faced with several questions in succession from the panel, she calmly turned to the relevant pages and answered them one by one.",
+        "th": "เมื่อคณะกรรมการถามคำถามต่อเนื่องหลายข้อ เธอก็เปิดไปยังหน้าที่เกี่ยวข้องอย่างใจเย็นและตอบทีละข้อ"
+      },
+      {
+        "text": "投影突然黑屏，主持人不慌不忙地请嘉宾先口头介绍，同时示意工作人员检查设备。",
+        "en": "When the projector suddenly went black, the host calmly asked the guest to begin with a spoken introduction while signaling the staff to check the equipment.",
+        "th": "เมื่อจอโปรเจกเตอร์ดับกะทันหัน พิธีกรขอให้แขกรับเชิญอธิบายด้วยวาจาก่อนอย่างใจเย็น พร้อมส่งสัญญาณให้เจ้าหน้าที่ตรวจอุปกรณ์"
+      }
+    ]
+  },
+  "东张西望": {
+    "definition": {
+      "en": "To keep looking this way and that, shifting one's gaze around.",
+      "th": "มองทางนี้ทีทางนั้นที สายตาหันไปมารอบตัวอยู่เรื่อย ๆ"
+    },
+    "examples": [
+      {
+        "text": "第一次到这么大的车站，我站在大厅里东张西望，想找到来接我的朋友。",
+        "en": "Visiting such a large station for the first time, I stood in the hall looking all around for the friend who had come to meet me.",
+        "th": "มาสถานีใหญ่ขนาดนี้ครั้งแรก ฉันยืนอยู่ในโถงมองซ้ายมองขวา พยายามหาเพื่อนที่มารับ"
+      },
+      {
+        "text": "老师讲实验步骤时，他一直东张西望，轮到操作才发现自己没听清要求。",
+        "en": "He kept looking around while the teacher explained the experimental steps, and only when it was his turn did he realize he had missed the instructions.",
+        "th": "ตอนครูอธิบายขั้นตอนการทดลอง เขาเอาแต่มองซ้ายมองขวา พอถึงตาลงมือทำจึงรู้ว่าตัวเองฟังข้อกำหนดไม่ชัด"
+      },
+      {
+        "text": "采访进行到一半，受访者频频东张西望，记者便问他是否需要先处理别的事。",
+        "en": "Halfway through the interview, the interviewee kept glancing around, so the reporter asked whether he needed to take care of something else first.",
+        "th": "สัมภาษณ์ไปได้ครึ่งทาง ผู้ให้สัมภาษณ์ก็มองซ้ายมองขวาบ่อย ๆ นักข่าวจึงถามว่าเขาต้องไปจัดการเรื่องอื่นก่อนหรือไม่"
+      }
+    ]
+  },
+  "丢三落四": {
+    "definition": {
+      "en": "To forget things or leave out necessary steps through carelessness.",
+      "th": "ลืมของหรือละเลยส่วนที่ควรทำเพราะความสะเพร่า"
+    },
+    "examples": [
+      {
+        "text": "我以前出门总是丢三落四，今天忘带钥匙，明天忘拿公交卡，后来干脆在门口贴了检查单。",
+        "en": "I used to be forever forgetting things when going out—my keys one day, my transit card the next—so eventually I put a checklist by the door.",
+        "th": "เมื่อก่อนเวลาออกจากบ้านฉันชอบหลง ๆ ลืม ๆ วันนี้ลืมกุญแจ พรุ่งนี้ลืมบัตรโดยสาร สุดท้ายจึงติดรายการตรวจสอบไว้ที่ประตูเสียเลย"
+      },
+      {
+        "text": "准备实验不能丢三落四，少带一件工具，就可能让整组同学重新等待。",
+        "en": "You cannot be careless and forget things when preparing an experiment; leaving out even one tool could make the whole group wait again.",
+        "th": "เวลาเตรียมการทดลองจะสะเพร่าลืมนั่นลืมนี่ไม่ได้ ขาดเครื่องมือเพียงชิ้นเดียวก็อาจทำให้เพื่อนทั้งกลุ่มต้องรอใหม่"
+      },
+      {
+        "text": "他交来的申请不是缺附件，就是漏签名，主管提醒他别再丢三落四。",
+        "en": "The applications he submitted were either missing attachments or lacked a signature, so his supervisor told him to stop being so forgetful and careless.",
+        "th": "ใบสมัครที่เขาส่งมาไม่ขาดเอกสารแนบก็ลืมลงชื่อ หัวหน้าจึงเตือนว่าอย่าสะเพร่าลืมนั่นลืมนี่อีก"
+      }
+    ]
+  },
+  "自相矛盾": {
+    "definition": {
+      "en": "One's own statements or actions conflict with each other and cannot both be valid.",
+      "th": "คำพูดหรือการกระทำของตนเองขัดแย้งกัน จนไม่อาจเป็นจริงหรือสอดคล้องกันได้พร้อมกัน"
+    },
+    "examples": [
+      {
+        "text": "他一边坚持家里要减少一次性用品，一边又要求每天用一次性餐具，做法有些自相矛盾。",
+        "en": "He insists that the household cut down on disposable products, yet also demands disposable tableware every day; his behavior is somewhat self-contradictory.",
+        "th": "เขายืนยันว่าที่บ้านต้องลดของใช้ครั้งเดียวทิ้ง แต่กลับเรียกร้องให้ใช้ภาชนะแบบใช้แล้วทิ้งทุกวัน การกระทำจึงขัดแย้งกันเองอยู่บ้าง"
+      },
+      {
+        "text": "文章先说所有样本都符合条件，后面又列出两个不符合条件的样本，论述明显自相矛盾。",
+        "en": "The article first says that all samples meet the criteria, then lists two that do not. Its argument clearly contradicts itself.",
+        "th": "บทความเริ่มด้วยการบอกว่าตัวอย่างทั้งหมดตรงตามเกณฑ์ แต่ต่อมากลับระบุตัวอย่างสองรายการที่ไม่ตรงตามเกณฑ์ เนื้อหาจึงขัดแย้งกันเองอย่างชัดเจน"
+      },
+      {
+        "text": "通知前面写着无需登记即可入场，后面却要求未登记者不得入内，这样的规定自相矛盾。",
+        "en": "The notice first says no registration is needed for entry, but later states that unregistered people may not enter. These rules contradict themselves.",
+        "th": "ต้นประกาศเขียนว่าเข้างานได้โดยไม่ต้องลงทะเบียน แต่ตอนหลังกลับกำหนดว่าผู้ที่ไม่ลงทะเบียนห้ามเข้า กฎเช่นนี้จึงขัดแย้งกันเอง"
+      }
+    ]
+  }
+}

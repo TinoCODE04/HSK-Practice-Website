@@ -43,6 +43,7 @@ const textArrays = new Set([
   "options",
   "steps",
   "pitfalls",
+  "optionExplanations",
 ]);
 const originalFields = new Set([
   "source",

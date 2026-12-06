@@ -53,7 +53,7 @@ export function SavedRecord({
       <div className="saved-record-heading">
         <div className="saved-record-identity">
           <p className="saved-record-meta">
-            {kind} · HSK{level}
+            {kind} · {level === 0 ? "通用" : `HSK${level}`}
           </p>
           <Link
             href={href}

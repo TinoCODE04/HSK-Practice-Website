@@ -2912,7 +2912,8 @@
     "id": "practice-v-0694-en",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto persist in doing something or stand by a position despite difficulties",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n遇到困难也继续做某件事。",
     "options": [
       "维护",
       "协调",
@@ -2920,48 +2921,65 @@
       "解决"
     ],
     "answer": 2,
-    "explanation": "答案是“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。\n“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。\n“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+    "explanation": "答案对应“坚持”。遇到困难也继续做某件事；或不轻易改变自己的主张。",
+    "optionExplanations": [
+      "这一项对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。与题干所需的含义不同。",
+      "这一项对应“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。与题干所需的含义不同。",
+      "“坚持”符合题意：遇到困难也继续做某件事；或不轻易改变自己的主张。",
+      "这一项对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-0694"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 3
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 3,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-0694-en-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“坚持”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“坚持”的意思？",
     "options": [
-      "to safeguard rights, relationships, or order; to maintain equipment or a system",
-      "to coordinate people, departments, or activities; harmonious or well matched",
-      "to persist in doing something or stand by a position despite difficulties",
-      "to solve a problem or resolve a difficulty or disagreement"
+      "保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+      "使不同的人、部门或事物互相配合；也形容各部分配合得当。",
+      "遇到困难也继续做某件事；或不轻易改变自己的主张。",
+      "通过处理问题或消除矛盾，使事情得到妥善的结果。"
     ],
     "answer": 2,
-    "explanation": "“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。\n其他释义对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。\n其他释义对应“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n其他释义对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+    "explanation": "答案对应“坚持”。遇到困难也继续做某件事；或不轻易改变自己的主张。",
+    "optionExplanations": [
+      "这一项对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。与题干所需的含义不同。",
+      "这一项对应“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。与题干所需的含义不同。",
+      "“坚持”符合题意：遇到困难也继续做某件事；或不轻易改变自己的主张。",
+      "这一项对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-0694"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 3
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 3,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-0694-th",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nทำสิ่งใดต่อเนื่องแม้มีอุปสรรค หรือยืนหยัดในความคิดเห็นของตน",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n他每天（　）听二十分钟中文新闻。\n意思提示：遇到困难也继续做某件事。",
     "options": [
       "维护",
       "协调",
@@ -2969,48 +2987,65 @@
       "解决"
     ],
     "answer": 2,
-    "explanation": "答案是“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。\n“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。\n“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+    "explanation": "答案对应“坚持”。遇到困难也继续做某件事；或不轻易改变自己的主张。\n例句：他每天坚持听二十分钟中文新闻。",
+    "optionExplanations": [
+      "这一项对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。与题干所需的含义不同。",
+      "这一项对应“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。与题干所需的含义不同。",
+      "“坚持”符合题意：遇到困难也继续做某件事；或不轻易改变自己的主张。",
+      "这一项对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-0694"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 3
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 3,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-0694-th-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“坚持”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“坚持”的含义：\n这段路虽然很陡，但我们还是坚持走到了山顶。\n哪项解释与句中用法相符？",
     "options": [
-      "ปกป้องสิทธิ ความสัมพันธ์ หรือระเบียบ และหมายถึงการบำรุงรักษาอุปกรณ์หรือระบบให้ใช้งานได้ตามปกติ",
-      "ประสานให้คน หน่วยงาน หรือกิจกรรมทำงานร่วมกัน หรือมีความสอดคล้องกลมกลืน",
-      "ทำสิ่งใดต่อเนื่องแม้มีอุปสรรค หรือยืนหยัดในความคิดเห็นของตน",
-      "แก้ปัญหาหรือข้อขัดแย้งให้ได้ผลที่เหมาะสม"
+      "保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+      "使不同的人、部门或事物互相配合；也形容各部分配合得当。",
+      "遇到困难也继续做某件事；或不轻易改变自己的主张。",
+      "通过处理问题或消除矛盾，使事情得到妥善的结果。"
     ],
     "answer": 2,
-    "explanation": "“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。\n其他释义对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。\n其他释义对应“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n其他释义对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+    "explanation": "答案对应“坚持”。遇到困难也继续做某件事；或不轻易改变自己的主张。\n例句：这段路虽然很陡，但我们还是坚持走到了山顶。",
+    "optionExplanations": [
+      "这一项对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。与题干所需的含义不同。",
+      "这一项对应“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。与题干所需的含义不同。",
+      "“坚持”符合题意：遇到困难也继续做某件事；或不轻易改变自己的主张。",
+      "这一项对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-0694"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 3
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 3,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-0708-en",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto solve a problem or resolve a difficulty or disagreement",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n通过处理问题或消除矛盾，使事情得到妥善的结果。",
     "options": [
       "解决",
       "促进",
@@ -3018,48 +3053,65 @@
       "分析"
     ],
     "answer": 0,
-    "explanation": "答案是“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "explanation": "答案对应“解决”。通过处理问题或消除矛盾，使事情得到妥善的结果。",
+    "optionExplanations": [
+      "“解决”符合题意：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。",
+      "这一项对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-0708"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 3
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 3,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-0708-en-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“解决”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“解决”的意思？",
     "options": [
-      "to solve a problem or resolve a difficulty or disagreement",
-      "to promote, facilitate, or encourage development or improvement",
-      "a specific measure or action taken to solve a problem or achieve a goal",
-      "to analyze something by examining its parts, causes, or relationships"
+      "通过处理问题或消除矛盾，使事情得到妥善的结果。",
+      "推动事物向前发展，使某种关系、活动或情况得到改善。",
+      "为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+      "把事物的组成部分、原因或关系分别加以研究，以便理解整体。"
     ],
     "answer": 0,
-    "explanation": "“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n其他释义对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "explanation": "答案对应“解决”。通过处理问题或消除矛盾，使事情得到妥善的结果。",
+    "optionExplanations": [
+      "“解决”符合题意：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。",
+      "这一项对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-0708"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 3
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 3,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-0708-th",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nแก้ปัญหาหรือข้อขัดแย้งให้ได้ผลที่เหมาะสม",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n这个技术问题终于在周五下午（　）了。\n意思提示：通过处理问题或消除矛盾，使事情得到妥善的结果。",
     "options": [
       "解决",
       "促进",
@@ -3067,48 +3119,65 @@
       "分析"
     ],
     "answer": 0,
-    "explanation": "答案是“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "explanation": "答案对应“解决”。通过处理问题或消除矛盾，使事情得到妥善的结果。\n例句：这个技术问题终于在周五下午解决了。",
+    "optionExplanations": [
+      "“解决”符合题意：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。",
+      "这一项对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-0708"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 3
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 3,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-0708-th-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“解决”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“解决”的含义：\n我们需要一起想办法解决停车位不足的问题。\n哪项解释与句中用法相符？",
     "options": [
-      "แก้ปัญหาหรือข้อขัดแย้งให้ได้ผลที่เหมาะสม",
-      "ส่งเสริมหรือช่วยผลักดันให้เกิดการพัฒนาหรือการปรับปรุง",
-      "มาตรการหรือวิธีปฏิบัติที่ใช้แก้ปัญหาหรือทำให้บรรลุเป้าหมาย",
-      "วิเคราะห์ส่วนประกอบ สาเหตุ หรือความสัมพันธ์ของสิ่งหนึ่งเพื่อให้เข้าใจภาพรวม"
+      "通过处理问题或消除矛盾，使事情得到妥善的结果。",
+      "推动事物向前发展，使某种关系、活动或情况得到改善。",
+      "为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+      "把事物的组成部分、原因或关系分别加以研究，以便理解整体。"
     ],
     "answer": 0,
-    "explanation": "“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n其他释义对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "explanation": "答案对应“解决”。通过处理问题或消除矛盾，使事情得到妥善的结果。\n例句：我们需要一起想办法解决停车位不足的问题。",
+    "optionExplanations": [
+      "“解决”符合题意：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。",
+      "这一项对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-0708"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 3
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 3,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-0854-en",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto raise or improve a level, standard, quantity, or quality",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n使程度、水平、数量或质量比原来更高。",
     "options": [
       "执行",
       "逐渐",
@@ -3116,48 +3185,65 @@
       "维护"
     ],
     "answer": 2,
-    "explanation": "答案是“提高”：使程度、水平、数量或质量比原来更高。\n“执行”：按照计划、命令、规定或决定去实际行动。\n“逐渐”：表示情况随着时间一点一点地发生变化。\n“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+    "explanation": "答案对应“提高”。使程度、水平、数量或质量比原来更高。",
+    "optionExplanations": [
+      "这一项对应“执行”：按照计划、命令、规定或决定去实际行动。与题干所需的含义不同。",
+      "这一项对应“逐渐”：表示情况随着时间一点一点地发生变化。与题干所需的含义不同。",
+      "“提高”符合题意：使程度、水平、数量或质量比原来更高。",
+      "这一项对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-0854"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 3
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 3,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-0854-en-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“提高”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“提高”的意思？",
     "options": [
-      "to carry out or implement a plan, order, regulation, or decision",
-      "gradually; little by little over time",
-      "to raise or improve a level, standard, quantity, or quality",
-      "to safeguard rights, relationships, or order; to maintain equipment or a system"
+      "按照计划、命令、规定或决定去实际行动。",
+      "表示情况随着时间一点一点地发生变化。",
+      "使程度、水平、数量或质量比原来更高。",
+      "保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。"
     ],
     "answer": 2,
-    "explanation": "“提高”：使程度、水平、数量或质量比原来更高。\n其他释义对应“执行”：按照计划、命令、规定或决定去实际行动。\n其他释义对应“逐渐”：表示情况随着时间一点一点地发生变化。\n其他释义对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+    "explanation": "答案对应“提高”。使程度、水平、数量或质量比原来更高。",
+    "optionExplanations": [
+      "这一项对应“执行”：按照计划、命令、规定或决定去实际行动。与题干所需的含义不同。",
+      "这一项对应“逐渐”：表示情况随着时间一点一点地发生变化。与题干所需的含义不同。",
+      "“提高”符合题意：使程度、水平、数量或质量比原来更高。",
+      "这一项对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-0854"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 3
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 3,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-0854-th",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nยกระดับหรือเพิ่มระดับ มาตรฐาน จำนวน หรือคุณภาพให้สูงขึ้น",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n每天跟同学练习对话，可以（　）口语水平。\n意思提示：使程度、水平、数量或质量比原来更高。",
     "options": [
       "执行",
       "逐渐",
@@ -3165,48 +3251,65 @@
       "维护"
     ],
     "answer": 2,
-    "explanation": "答案是“提高”：使程度、水平、数量或质量比原来更高。\n“执行”：按照计划、命令、规定或决定去实际行动。\n“逐渐”：表示情况随着时间一点一点地发生变化。\n“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+    "explanation": "答案对应“提高”。使程度、水平、数量或质量比原来更高。\n例句：每天跟同学练习对话，可以提高口语水平。",
+    "optionExplanations": [
+      "这一项对应“执行”：按照计划、命令、规定或决定去实际行动。与题干所需的含义不同。",
+      "这一项对应“逐渐”：表示情况随着时间一点一点地发生变化。与题干所需的含义不同。",
+      "“提高”符合题意：使程度、水平、数量或质量比原来更高。",
+      "这一项对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-0854"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 3
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 3,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-0854-th-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“提高”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“提高”的含义：\n餐厅换了新的厨师以后，饭菜质量明显提高了。\n哪项解释与句中用法相符？",
     "options": [
-      "ดำเนินการตามแผน คำสั่ง ข้อกำหนด หรือมติที่ได้กำหนดไว้",
-      "ค่อย ๆ เปลี่ยนแปลงไปทีละน้อยตามเวลา",
-      "ยกระดับหรือเพิ่มระดับ มาตรฐาน จำนวน หรือคุณภาพให้สูงขึ้น",
-      "ปกป้องสิทธิ ความสัมพันธ์ หรือระเบียบ และหมายถึงการบำรุงรักษาอุปกรณ์หรือระบบให้ใช้งานได้ตามปกติ"
+      "按照计划、命令、规定或决定去实际行动。",
+      "表示情况随着时间一点一点地发生变化。",
+      "使程度、水平、数量或质量比原来更高。",
+      "保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。"
     ],
     "answer": 2,
-    "explanation": "“提高”：使程度、水平、数量或质量比原来更高。\n其他释义对应“执行”：按照计划、命令、规定或决定去实际行动。\n其他释义对应“逐渐”：表示情况随着时间一点一点地发生变化。\n其他释义对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+    "explanation": "答案对应“提高”。使程度、水平、数量或质量比原来更高。\n例句：餐厅换了新的厨师以后，饭菜质量明显提高了。",
+    "optionExplanations": [
+      "这一项对应“执行”：按照计划、命令、规定或决定去实际行动。与题干所需的含义不同。",
+      "这一项对应“逐渐”：表示情况随着时间一点一点地发生变化。与题干所需的含义不同。",
+      "“提高”符合题意：使程度、水平、数量或质量比原来更高。",
+      "这一项对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-0854"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 3
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 3,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-0929-en",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nan influence or effect; to affect or influence someone or something",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n使人或事物发生某种变化的作用。",
     "options": [
       "解决",
       "影响",
@@ -3214,48 +3317,65 @@
       "安排"
     ],
     "answer": 1,
-    "explanation": "答案是“影响”：使人或事物发生某种变化的作用；也指产生这种作用。\n“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。\n“提高”：使程度、水平、数量或质量比原来更高。\n“安排”：根据需要对时间、人员或事情作出计划并进行分配。",
+    "explanation": "答案对应“影响”。使人或事物发生某种变化的作用；也指产生这种作用。",
+    "optionExplanations": [
+      "这一项对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。与题干所需的含义不同。",
+      "“影响”符合题意：使人或事物发生某种变化的作用；也指产生这种作用。",
+      "这一项对应“提高”：使程度、水平、数量或质量比原来更高。与题干所需的含义不同。",
+      "这一项对应“安排”：根据需要对时间、人员或事情作出计划并进行分配。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-0929"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 3
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 3,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-0929-en-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“影响”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“影响”的意思？",
     "options": [
-      "to solve a problem or resolve a difficulty or disagreement",
-      "an influence or effect; to affect or influence someone or something",
-      "to raise or improve a level, standard, quantity, or quality",
-      "to arrange, plan, or allocate time, people, or tasks"
+      "通过处理问题或消除矛盾，使事情得到妥善的结果。",
+      "使人或事物发生某种变化的作用；也指产生这种作用。",
+      "使程度、水平、数量或质量比原来更高。",
+      "根据需要对时间、人员或事情作出计划并进行分配。"
     ],
     "answer": 1,
-    "explanation": "“影响”：使人或事物发生某种变化的作用；也指产生这种作用。\n其他释义对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。\n其他释义对应“提高”：使程度、水平、数量或质量比原来更高。\n其他释义对应“安排”：根据需要对时间、人员或事情作出计划并进行分配。",
+    "explanation": "答案对应“影响”。使人或事物发生某种变化的作用；也指产生这种作用。",
+    "optionExplanations": [
+      "这一项对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。与题干所需的含义不同。",
+      "“影响”符合题意：使人或事物发生某种变化的作用；也指产生这种作用。",
+      "这一项对应“提高”：使程度、水平、数量或质量比原来更高。与题干所需的含义不同。",
+      "这一项对应“安排”：根据需要对时间、人员或事情作出计划并进行分配。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-0929"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 3
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 3,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-0929-th",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nอิทธิพลหรือผลกระทบ และหมายถึงการส่งผลต่อคนหรือสิ่งใดสิ่งหนึ่ง",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n昨晚没睡好，（　）了我今天上课的注意力。\n意思提示：使人或事物发生某种变化的作用。",
     "options": [
       "解决",
       "影响",
@@ -3263,48 +3383,65 @@
       "安排"
     ],
     "answer": 1,
-    "explanation": "答案是“影响”：使人或事物发生某种变化的作用；也指产生这种作用。\n“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。\n“提高”：使程度、水平、数量或质量比原来更高。\n“安排”：根据需要对时间、人员或事情作出计划并进行分配。",
+    "explanation": "答案对应“影响”。使人或事物发生某种变化的作用；也指产生这种作用。\n例句：昨晚没睡好，影响了我今天上课的注意力。",
+    "optionExplanations": [
+      "这一项对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。与题干所需的含义不同。",
+      "“影响”符合题意：使人或事物发生某种变化的作用；也指产生这种作用。",
+      "这一项对应“提高”：使程度、水平、数量或质量比原来更高。与题干所需的含义不同。",
+      "这一项对应“安排”：根据需要对时间、人员或事情作出计划并进行分配。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-0929"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 3
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 3,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-0929-th-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“影响”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“影响”的含义：\n这位老师对我的职业选择产生了很大的影响。\n哪项解释与句中用法相符？",
     "options": [
-      "แก้ปัญหาหรือข้อขัดแย้งให้ได้ผลที่เหมาะสม",
-      "อิทธิพลหรือผลกระทบ และหมายถึงการส่งผลต่อคนหรือสิ่งใดสิ่งหนึ่ง",
-      "ยกระดับหรือเพิ่มระดับ มาตรฐาน จำนวน หรือคุณภาพให้สูงขึ้น",
-      "จัดเตรียม วางแผน หรือจัดสรรเวลา คน หรืองานตามความจำเป็น"
+      "通过处理问题或消除矛盾，使事情得到妥善的结果。",
+      "使人或事物发生某种变化的作用；也指产生这种作用。",
+      "使程度、水平、数量或质量比原来更高。",
+      "根据需要对时间、人员或事情作出计划并进行分配。"
     ],
     "answer": 1,
-    "explanation": "“影响”：使人或事物发生某种变化的作用；也指产生这种作用。\n其他释义对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。\n其他释义对应“提高”：使程度、水平、数量或质量比原来更高。\n其他释义对应“安排”：根据需要对时间、人员或事情作出计划并进行分配。",
+    "explanation": "答案对应“影响”。使人或事物发生某种变化的作用；也指产生这种作用。\n例句：这位老师对我的职业选择产生了很大的影响。",
+    "optionExplanations": [
+      "这一项对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。与题干所需的含义不同。",
+      "“影响”符合题意：使人或事物发生某种变化的作用；也指产生这种作用。",
+      "这一项对应“提高”：使程度、水平、数量或质量比原来更高。与题干所需的含义不同。",
+      "这一项对应“安排”：根据需要对时间、人员或事情作出计划并进行分配。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-0929"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 3
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 3,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1006-en",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto arrange, plan, or allocate time, people, or tasks",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n根据需要对时间、人员或事情作出计划并进行分配。",
     "options": [
       "调整",
       "效率",
@@ -3312,48 +3449,65 @@
       "犹豫"
     ],
     "answer": 2,
-    "explanation": "答案是“安排”：根据需要对时间、人员或事情作出计划并进行分配。\n“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n“犹豫”：拿不定主意，迟迟不能作出决定。",
+    "explanation": "答案对应“安排”。根据需要对时间、人员或事情作出计划并进行分配。",
+    "optionExplanations": [
+      "这一项对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。与题干所需的含义不同。",
+      "这一项对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。与题干所需的含义不同。",
+      "“安排”符合题意：根据需要对时间、人员或事情作出计划并进行分配。",
+      "这一项对应“犹豫”：拿不定主意，迟迟不能作出决定。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-1006"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1006-en-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“安排”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“安排”的意思？",
     "options": [
-      "to adjust or modify an existing arrangement, condition, or amount to make it more suitable",
-      "efficiency: how effectively work is completed relative to the time or resources used",
-      "to arrange, plan, or allocate time, people, or tasks",
-      "to hesitate or be unable to make up one's mind"
+      "根据需要改变原有的安排、状态或数量，使之更合适。",
+      "在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+      "根据需要对时间、人员或事情作出计划并进行分配。",
+      "拿不定主意，迟迟不能作出决定。"
     ],
     "answer": 2,
-    "explanation": "“安排”：根据需要对时间、人员或事情作出计划并进行分配。\n其他释义对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n其他释义对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n其他释义对应“犹豫”：拿不定主意，迟迟不能作出决定。",
+    "explanation": "答案对应“安排”。根据需要对时间、人员或事情作出计划并进行分配。",
+    "optionExplanations": [
+      "这一项对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。与题干所需的含义不同。",
+      "这一项对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。与题干所需的含义不同。",
+      "“安排”符合题意：根据需要对时间、人员或事情作出计划并进行分配。",
+      "这一项对应“犹豫”：拿不定主意，迟迟不能作出决定。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-1006"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1006-th",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nจัดเตรียม วางแผน หรือจัดสรรเวลา คน หรืองานตามความจำเป็น",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n请提前（　）好去机场的时间。\n意思提示：根据需要对时间、人员或事情作出计划并进行分配。",
     "options": [
       "调整",
       "效率",
@@ -3361,48 +3515,65 @@
       "犹豫"
     ],
     "answer": 2,
-    "explanation": "答案是“安排”：根据需要对时间、人员或事情作出计划并进行分配。\n“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n“犹豫”：拿不定主意，迟迟不能作出决定。",
+    "explanation": "答案对应“安排”。根据需要对时间、人员或事情作出计划并进行分配。\n例句：请提前安排好去机场的时间。",
+    "optionExplanations": [
+      "这一项对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。与题干所需的含义不同。",
+      "这一项对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。与题干所需的含义不同。",
+      "“安排”符合题意：根据需要对时间、人员或事情作出计划并进行分配。",
+      "这一项对应“犹豫”：拿不定主意，迟迟不能作出决定。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-1006"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1006-th-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“安排”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“安排”的含义：\n经理安排小王负责接待明天的客人。\n哪项解释与句中用法相符？",
     "options": [
-      "ปรับเปลี่ยนแผน สภาพ หรือจำนวนเดิมให้เหมาะสมยิ่งขึ้น",
-      "ประสิทธิภาพในการทำงานเมื่อเทียบกับเวลาหรือทรัพยากรที่ใช้",
-      "จัดเตรียม วางแผน หรือจัดสรรเวลา คน หรืองานตามความจำเป็น",
-      "ลังเล ตัดสินใจไม่ได้ หรือยังไม่แน่ใจว่าจะทำอย่างไร"
+      "根据需要改变原有的安排、状态或数量，使之更合适。",
+      "在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+      "根据需要对时间、人员或事情作出计划并进行分配。",
+      "拿不定主意，迟迟不能作出决定。"
     ],
     "answer": 2,
-    "explanation": "“安排”：根据需要对时间、人员或事情作出计划并进行分配。\n其他释义对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n其他释义对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n其他释义对应“犹豫”：拿不定主意，迟迟不能作出决定。",
+    "explanation": "答案对应“安排”。根据需要对时间、人员或事情作出计划并进行分配。\n例句：经理安排小王负责接待明天的客人。",
+    "optionExplanations": [
+      "这一项对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。与题干所需的含义不同。",
+      "这一项对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。与题干所需的含义不同。",
+      "“安排”符合题意：根据需要对时间、人员或事情作出计划并进行分配。",
+      "这一项对应“犹豫”：拿不定主意，迟迟不能作出决定。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-1006"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1015-en",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto protect someone or something from harm",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n尽力照顾，使人或事物不受到损害。",
     "options": [
       "负责",
       "积极",
@@ -3410,48 +3581,65 @@
       "保护"
     ],
     "answer": 3,
-    "explanation": "答案是“保护”：尽力照顾，使人或事物不受到损害。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "explanation": "答案对应“保护”。尽力照顾，使人或事物不受到损害。",
+    "optionExplanations": [
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。",
+      "这一项对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。与题干所需的含义不同。",
+      "这一项对应“适合”：与某个人、用途或情况相配，符合有关条件。与题干所需的含义不同。",
+      "“保护”符合题意：尽力照顾，使人或事物不受到损害。"
+    ],
     "relatedIds": [
       "v-1015"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1015-en-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“保护”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“保护”的意思？",
     "options": [
-      "to be responsible for or in charge of something; conscientious and responsible",
-      "active, enthusiastic, or proactive; positive in effect or significance",
-      "to suit or be suitable for a person, purpose, or situation",
-      "to protect someone or something from harm"
+      "担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+      "态度主动、努力向上；也形容某种作用或结果具有正面意义。",
+      "与某个人、用途或情况相配，符合有关条件。",
+      "尽力照顾，使人或事物不受到损害。"
     ],
     "answer": 3,
-    "explanation": "“保护”：尽力照顾，使人或事物不受到损害。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n其他释义对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n其他释义对应“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "explanation": "答案对应“保护”。尽力照顾，使人或事物不受到损害。",
+    "optionExplanations": [
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。",
+      "这一项对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。与题干所需的含义不同。",
+      "这一项对应“适合”：与某个人、用途或情况相配，符合有关条件。与题干所需的含义不同。",
+      "“保护”符合题意：尽力照顾，使人或事物不受到损害。"
+    ],
     "relatedIds": [
       "v-1015"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1015-th",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nปกป้องหรือดูแลไม่ให้คนหรือสิ่งใดได้รับความเสียหาย",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n使用电脑时，定时休息有助于（　）眼睛。\n意思提示：尽力照顾，使人或事物不受到损害。",
     "options": [
       "负责",
       "积极",
@@ -3459,48 +3647,65 @@
       "保护"
     ],
     "answer": 3,
-    "explanation": "答案是“保护”：尽力照顾，使人或事物不受到损害。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "explanation": "答案对应“保护”。尽力照顾，使人或事物不受到损害。\n例句：使用电脑时，定时休息有助于保护眼睛。",
+    "optionExplanations": [
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。",
+      "这一项对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。与题干所需的含义不同。",
+      "这一项对应“适合”：与某个人、用途或情况相配，符合有关条件。与题干所需的含义不同。",
+      "“保护”符合题意：尽力照顾，使人或事物不受到损害。"
+    ],
     "relatedIds": [
       "v-1015"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1015-th-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“保护”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“保护”的含义：\n大家应该共同保护河边的这片森林。\n哪项解释与句中用法相符？",
     "options": [
-      "รับผิดชอบหรือดูแลงานใดงานหนึ่ง และใช้บรรยายคนที่ทำงานอย่างรับผิดชอบ",
-      "กระตือรือร้นและลงมือทำอย่างตั้งใจ หรือมีผลและความหมายในทางบวก",
-      "เหมาะสมกับบุคคล จุดประสงค์ หรือสถานการณ์",
-      "ปกป้องหรือดูแลไม่ให้คนหรือสิ่งใดได้รับความเสียหาย"
+      "担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+      "态度主动、努力向上；也形容某种作用或结果具有正面意义。",
+      "与某个人、用途或情况相配，符合有关条件。",
+      "尽力照顾，使人或事物不受到损害。"
     ],
     "answer": 3,
-    "explanation": "“保护”：尽力照顾，使人或事物不受到损害。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n其他释义对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n其他释义对应“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "explanation": "答案对应“保护”。尽力照顾，使人或事物不受到损害。\n例句：大家应该共同保护河边的这片森林。",
+    "optionExplanations": [
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。",
+      "这一项对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。与题干所需的含义不同。",
+      "这一项对应“适合”：与某个人、用途或情况相配，符合有关条件。与题干所需的含义不同。",
+      "“保护”符合题意：尽力照顾，使人或事物不受到损害。"
+    ],
     "relatedIds": [
       "v-1015"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1030-en",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto express, indicate, or show a meaning, attitude, or feeling",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n用语言、动作或其他方式表达某种意思、态度或感情。",
     "options": [
       "改善",
       "贡献",
@@ -3508,48 +3713,65 @@
       "沟通"
     ],
     "answer": 2,
-    "explanation": "答案是“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n“改善”：使原来不够好的情况、条件或关系变得更好。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+    "explanation": "答案对应“表示”。用语言、动作或其他方式表达某种意思、态度或感情。",
+    "optionExplanations": [
+      "这一项对应“改善”：使原来不够好的情况、条件或关系变得更好。与题干所需的含义不同。",
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "“表示”符合题意：用语言、动作或其他方式表达某种意思、态度或感情。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-1030"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1030-en-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“表示”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“表示”的意思？",
     "options": [
-      "to improve a condition, situation, or relationship",
-      "to contribute effort, knowledge, or resources; a contribution made to a cause or group",
-      "to express, indicate, or show a meaning, attitude, or feeling",
-      "to communicate and exchange information or views to reach mutual understanding"
+      "使原来不够好的情况、条件或关系变得更好。",
+      "为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。",
+      "用语言、动作或其他方式表达某种意思、态度或感情。",
+      "通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。"
     ],
     "answer": 2,
-    "explanation": "“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n其他释义对应“改善”：使原来不够好的情况、条件或关系变得更好。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+    "explanation": "答案对应“表示”。用语言、动作或其他方式表达某种意思、态度或感情。",
+    "optionExplanations": [
+      "这一项对应“改善”：使原来不够好的情况、条件或关系变得更好。与题干所需的含义不同。",
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "“表示”符合题意：用语言、动作或其他方式表达某种意思、态度或感情。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-1030"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1030-th",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nแสดงความหมาย ท่าที หรือความรู้สึกผ่านคำพูด การกระทำ หรือวิธีอื่น",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n她点了点头，（　）同意我们的建议。\n意思提示：用语言、动作或其他方式表达某种意思、态度或感情。",
     "options": [
       "改善",
       "贡献",
@@ -3557,48 +3779,65 @@
       "沟通"
     ],
     "answer": 2,
-    "explanation": "答案是“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n“改善”：使原来不够好的情况、条件或关系变得更好。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+    "explanation": "答案对应“表示”。用语言、动作或其他方式表达某种意思、态度或感情。\n例句：她点了点头，表示同意我们的建议。",
+    "optionExplanations": [
+      "这一项对应“改善”：使原来不够好的情况、条件或关系变得更好。与题干所需的含义不同。",
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "“表示”符合题意：用语言、动作或其他方式表达某种意思、态度或感情。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-1030"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1030-th-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“表示”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“表示”的含义：\n我想向所有帮助过我的人表示感谢。\n哪项解释与句中用法相符？",
     "options": [
-      "ปรับปรุงสภาพ สถานการณ์ หรือความสัมพันธ์ให้ดีขึ้น",
-      "อุทิศแรงกาย ความรู้ หรือทรัพยากรให้ส่วนรวมหรือกิจการ และหมายถึงผลงานจากการอุทิศนั้น",
-      "แสดงความหมาย ท่าที หรือความรู้สึกผ่านคำพูด การกระทำ หรือวิธีอื่น",
-      "สื่อสารแลกเปลี่ยนข้อมูลหรือความคิดเห็นเพื่อให้เข้าใจกัน"
+      "使原来不够好的情况、条件或关系变得更好。",
+      "为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。",
+      "用语言、动作或其他方式表达某种意思、态度或感情。",
+      "通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。"
     ],
     "answer": 2,
-    "explanation": "“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n其他释义对应“改善”：使原来不够好的情况、条件或关系变得更好。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+    "explanation": "答案对应“表示”。用语言、动作或其他方式表达某种意思、态度或感情。\n例句：我想向所有帮助过我的人表示感谢。",
+    "optionExplanations": [
+      "这一项对应“改善”：使原来不够好的情况、条件或关系变得更好。与题干所需的含义不同。",
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "“表示”符合题意：用语言、动作或其他方式表达某种意思、态度或感情。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-1030"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1156-en",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto investigate or conduct a survey to establish the facts",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n通过询问、观察或收集资料，了解事情的真实情况。",
     "options": [
       "调查",
       "执行",
@@ -3606,48 +3845,65 @@
       "维护"
     ],
     "answer": 0,
-    "explanation": "答案是“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n“执行”：按照计划、命令、规定或决定去实际行动。\n“逐渐”：表示情况随着时间一点一点地发生变化。\n“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+    "explanation": "答案对应“调查”。通过询问、观察或收集资料，了解事情的真实情况。",
+    "optionExplanations": [
+      "“调查”符合题意：通过询问、观察或收集资料，了解事情的真实情况。",
+      "这一项对应“执行”：按照计划、命令、规定或决定去实际行动。与题干所需的含义不同。",
+      "这一项对应“逐渐”：表示情况随着时间一点一点地发生变化。与题干所需的含义不同。",
+      "这一项对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-1156"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1156-en-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“调查”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“调查”的意思？",
     "options": [
-      "to investigate or conduct a survey to establish the facts",
-      "to carry out or implement a plan, order, regulation, or decision",
-      "gradually; little by little over time",
-      "to safeguard rights, relationships, or order; to maintain equipment or a system"
+      "通过询问、观察或收集资料，了解事情的真实情况。",
+      "按照计划、命令、规定或决定去实际行动。",
+      "表示情况随着时间一点一点地发生变化。",
+      "保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。"
     ],
     "answer": 0,
-    "explanation": "“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n其他释义对应“执行”：按照计划、命令、规定或决定去实际行动。\n其他释义对应“逐渐”：表示情况随着时间一点一点地发生变化。\n其他释义对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+    "explanation": "答案对应“调查”。通过询问、观察或收集资料，了解事情的真实情况。",
+    "optionExplanations": [
+      "“调查”符合题意：通过询问、观察或收集资料，了解事情的真实情况。",
+      "这一项对应“执行”：按照计划、命令、规定或决定去实际行动。与题干所需的含义不同。",
+      "这一项对应“逐渐”：表示情况随着时间一点一点地发生变化。与题干所需的含义不同。",
+      "这一项对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-1156"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1156-th",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nสำรวจหรือสอบสวนข้อเท็จจริงโดยสอบถาม สังเกต หรือรวบรวมข้อมูล",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n我们做了一次问卷（　），了解同学们的阅读习惯。\n意思提示：通过询问、观察或收集资料，了解事情的真实情况。",
     "options": [
       "调查",
       "执行",
@@ -3655,48 +3911,65 @@
       "维护"
     ],
     "answer": 0,
-    "explanation": "答案是“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n“执行”：按照计划、命令、规定或决定去实际行动。\n“逐渐”：表示情况随着时间一点一点地发生变化。\n“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+    "explanation": "答案对应“调查”。通过询问、观察或收集资料，了解事情的真实情况。\n例句：我们做了一次问卷调查，了解同学们的阅读习惯。",
+    "optionExplanations": [
+      "“调查”符合题意：通过询问、观察或收集资料，了解事情的真实情况。",
+      "这一项对应“执行”：按照计划、命令、规定或决定去实际行动。与题干所需的含义不同。",
+      "这一项对应“逐渐”：表示情况随着时间一点一点地发生变化。与题干所需的含义不同。",
+      "这一项对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-1156"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1156-th-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“调查”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“调查”的含义：\n工作人员正在调查这次停电的原因。\n哪项解释与句中用法相符？",
     "options": [
-      "สำรวจหรือสอบสวนข้อเท็จจริงโดยสอบถาม สังเกต หรือรวบรวมข้อมูล",
-      "ดำเนินการตามแผน คำสั่ง ข้อกำหนด หรือมติที่ได้กำหนดไว้",
-      "ค่อย ๆ เปลี่ยนแปลงไปทีละน้อยตามเวลา",
-      "ปกป้องสิทธิ ความสัมพันธ์ หรือระเบียบ และหมายถึงการบำรุงรักษาอุปกรณ์หรือระบบให้ใช้งานได้ตามปกติ"
+      "通过询问、观察或收集资料，了解事情的真实情况。",
+      "按照计划、命令、规定或决定去实际行动。",
+      "表示情况随着时间一点一点地发生变化。",
+      "保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。"
     ],
     "answer": 0,
-    "explanation": "“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n其他释义对应“执行”：按照计划、命令、规定或决定去实际行动。\n其他释义对应“逐渐”：表示情况随着时间一点一点地发生变化。\n其他释义对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+    "explanation": "答案对应“调查”。通过询问、观察或收集资料，了解事情的真实情况。\n例句：工作人员正在调查这次停电的原因。",
+    "optionExplanations": [
+      "“调查”符合题意：通过询问、观察或收集资料，了解事情的真实情况。",
+      "这一项对应“执行”：按照计划、命令、规定或决定去实际行动。与题干所需的含义不同。",
+      "这一项对应“逐渐”：表示情况随着时间一点一点地发生变化。与题干所需的含义不同。",
+      "这一项对应“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-1156"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1215-en",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto be responsible for or in charge of something; conscientious and responsible",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n担任某项工作或管理某件事情。",
     "options": [
       "促进",
       "措施",
@@ -3704,48 +3977,65 @@
       "负责"
     ],
     "answer": 3,
-    "explanation": "答案是“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "explanation": "答案对应“负责”。担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+    "optionExplanations": [
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。",
+      "这一项对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。与题干所需的含义不同。",
+      "“负责”符合题意：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。"
+    ],
     "relatedIds": [
       "v-1215"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1215-en-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“负责”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“负责”的意思？",
     "options": [
-      "to promote, facilitate, or encourage development or improvement",
-      "a specific measure or action taken to solve a problem or achieve a goal",
-      "to analyze something by examining its parts, causes, or relationships",
-      "to be responsible for or in charge of something; conscientious and responsible"
+      "推动事物向前发展，使某种关系、活动或情况得到改善。",
+      "为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+      "把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+      "担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。"
     ],
     "answer": 3,
-    "explanation": "“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n其他释义对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "explanation": "答案对应“负责”。担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+    "optionExplanations": [
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。",
+      "这一项对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。与题干所需的含义不同。",
+      "“负责”符合题意：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。"
+    ],
     "relatedIds": [
       "v-1215"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1215-th",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nรับผิดชอบหรือดูแลงานใดงานหนึ่ง และใช้บรรยายคนที่ทำงานอย่างรับผิดชอบ",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n这次旅行由谁（　）订酒店？\n意思提示：担任某项工作或管理某件事情。",
     "options": [
       "促进",
       "措施",
@@ -3753,48 +4043,65 @@
       "负责"
     ],
     "answer": 3,
-    "explanation": "答案是“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "explanation": "答案对应“负责”。担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n例句：这次旅行由谁负责订酒店？",
+    "optionExplanations": [
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。",
+      "这一项对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。与题干所需的含义不同。",
+      "“负责”符合题意：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。"
+    ],
     "relatedIds": [
       "v-1215"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1215-th-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“负责”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“负责”的含义：\n她工作认真负责，大家都很信任她。\n哪项解释与句中用法相符？",
     "options": [
-      "ส่งเสริมหรือช่วยผลักดันให้เกิดการพัฒนาหรือการปรับปรุง",
-      "มาตรการหรือวิธีปฏิบัติที่ใช้แก้ปัญหาหรือทำให้บรรลุเป้าหมาย",
-      "วิเคราะห์ส่วนประกอบ สาเหตุ หรือความสัมพันธ์ของสิ่งหนึ่งเพื่อให้เข้าใจภาพรวม",
-      "รับผิดชอบหรือดูแลงานใดงานหนึ่ง และใช้บรรยายคนที่ทำงานอย่างรับผิดชอบ"
+      "推动事物向前发展，使某种关系、活动或情况得到改善。",
+      "为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+      "把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+      "担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。"
     ],
     "answer": 3,
-    "explanation": "“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n其他释义对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "explanation": "答案对应“负责”。担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n例句：她工作认真负责，大家都很信任她。",
+    "optionExplanations": [
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。",
+      "这一项对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。与题干所需的含义不同。",
+      "“负责”符合题意：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。"
+    ],
     "relatedIds": [
       "v-1215"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1379-en",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nactive, enthusiastic, or proactive; positive in effect or significance",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n态度主动、努力向上。",
     "options": [
       "贡献",
       "沟通",
@@ -3802,48 +4109,65 @@
       "积极"
     ],
     "answer": 3,
-    "explanation": "答案是“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“观点”：一个人对某件事或某个问题所持的看法。",
+    "explanation": "答案对应“积极”。态度主动、努力向上；也形容某种作用或结果具有正面意义。",
+    "optionExplanations": [
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。",
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。",
+      "“积极”符合题意：态度主动、努力向上；也形容某种作用或结果具有正面意义。"
+    ],
     "relatedIds": [
       "v-1379"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1379-en-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“积极”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“积极”的意思？",
     "options": [
-      "to contribute effort, knowledge, or resources; a contribution made to a cause or group",
-      "to communicate and exchange information or views to reach mutual understanding",
-      "a view, opinion, or standpoint on a particular issue",
-      "active, enthusiastic, or proactive; positive in effect or significance"
+      "为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。",
+      "通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+      "一个人对某件事或某个问题所持的看法。",
+      "态度主动、努力向上；也形容某种作用或结果具有正面意义。"
     ],
     "answer": 3,
-    "explanation": "“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。",
+    "explanation": "答案对应“积极”。态度主动、努力向上；也形容某种作用或结果具有正面意义。",
+    "optionExplanations": [
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。",
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。",
+      "“积极”符合题意：态度主动、努力向上；也形容某种作用或结果具有正面意义。"
+    ],
     "relatedIds": [
       "v-1379"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1379-th",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nกระตือรือร้นและลงมือทำอย่างตั้งใจ หรือมีผลและความหมายในทางบวก",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n她（　）参加学校组织的志愿服务活动。\n意思提示：态度主动、努力向上。",
     "options": [
       "贡献",
       "沟通",
@@ -3851,48 +4175,65 @@
       "积极"
     ],
     "answer": 3,
-    "explanation": "答案是“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“观点”：一个人对某件事或某个问题所持的看法。",
+    "explanation": "答案对应“积极”。态度主动、努力向上；也形容某种作用或结果具有正面意义。\n例句：她积极参加学校组织的志愿服务活动。",
+    "optionExplanations": [
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。",
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。",
+      "“积极”符合题意：态度主动、努力向上；也形容某种作用或结果具有正面意义。"
+    ],
     "relatedIds": [
       "v-1379"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1379-th-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“积极”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“积极”的含义：\n家长的鼓励对孩子的成长有积极的作用。\n哪项解释与句中用法相符？",
     "options": [
-      "อุทิศแรงกาย ความรู้ หรือทรัพยากรให้ส่วนรวมหรือกิจการ และหมายถึงผลงานจากการอุทิศนั้น",
-      "สื่อสารแลกเปลี่ยนข้อมูลหรือความคิดเห็นเพื่อให้เข้าใจกัน",
-      "ความคิดเห็นหรือมุมมองที่มีต่อเรื่องหรือปัญหาใดปัญหาหนึ่ง",
-      "กระตือรือร้นและลงมือทำอย่างตั้งใจ หรือมีผลและความหมายในทางบวก"
+      "为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。",
+      "通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+      "一个人对某件事或某个问题所持的看法。",
+      "态度主动、努力向上；也形容某种作用或结果具有正面意义。"
     ],
     "answer": 3,
-    "explanation": "“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。",
+    "explanation": "答案对应“积极”。态度主动、努力向上；也形容某种作用或结果具有正面意义。\n例句：家长的鼓励对孩子的成长有积极的作用。",
+    "optionExplanations": [
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。",
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。",
+      "“积极”符合题意：态度主动、努力向上；也形容某种作用或结果具有正面意义。"
+    ],
     "relatedIds": [
       "v-1379"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1659-en",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto suit or be suitable for a person, purpose, or situation",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n与某个人、用途或情况相配，符合有关条件。",
     "options": [
       "表示",
       "调查",
@@ -3900,48 +4241,65 @@
       "适合"
     ],
     "answer": 3,
-    "explanation": "答案是“适合”：与某个人、用途或情况相配，符合有关条件。\n“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+    "explanation": "答案对应“适合”。与某个人、用途或情况相配，符合有关条件。",
+    "optionExplanations": [
+      "这一项对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。与题干所需的含义不同。",
+      "这一项对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。与题干所需的含义不同。",
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。",
+      "“适合”符合题意：与某个人、用途或情况相配，符合有关条件。"
+    ],
     "relatedIds": [
       "v-1659"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1659-en-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“适合”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“适合”的意思？",
     "options": [
-      "to express, indicate, or show a meaning, attitude, or feeling",
-      "to investigate or conduct a survey to establish the facts",
-      "to be responsible for or in charge of something; conscientious and responsible",
-      "to suit or be suitable for a person, purpose, or situation"
+      "用语言、动作或其他方式表达某种意思、态度或感情。",
+      "通过询问、观察或收集资料，了解事情的真实情况。",
+      "担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+      "与某个人、用途或情况相配，符合有关条件。"
     ],
     "answer": 3,
-    "explanation": "“适合”：与某个人、用途或情况相配，符合有关条件。\n其他释义对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n其他释义对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+    "explanation": "答案对应“适合”。与某个人、用途或情况相配，符合有关条件。",
+    "optionExplanations": [
+      "这一项对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。与题干所需的含义不同。",
+      "这一项对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。与题干所需的含义不同。",
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。",
+      "“适合”符合题意：与某个人、用途或情况相配，符合有关条件。"
+    ],
     "relatedIds": [
       "v-1659"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1659-th",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nเหมาะสมกับบุคคล จุดประสงค์ หรือสถานการณ์",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n这本书内容简单，很（　）刚开始学中文的人。\n意思提示：与某个人、用途或情况相配，符合有关条件。",
     "options": [
       "表示",
       "调查",
@@ -3949,48 +4307,65 @@
       "适合"
     ],
     "answer": 3,
-    "explanation": "答案是“适合”：与某个人、用途或情况相配，符合有关条件。\n“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+    "explanation": "答案对应“适合”。与某个人、用途或情况相配，符合有关条件。\n例句：这本书内容简单，很适合刚开始学中文的人。",
+    "optionExplanations": [
+      "这一项对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。与题干所需的含义不同。",
+      "这一项对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。与题干所需的含义不同。",
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。",
+      "“适合”符合题意：与某个人、用途或情况相配，符合有关条件。"
+    ],
     "relatedIds": [
       "v-1659"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-1659-th-reverse",
     "level": 4,
     "type": "vocabulary",
-    "prompt": "请选择“适合”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“适合”的含义：\n明天可能下雨，不太适合在户外举办活动。\n哪项解释与句中用法相符？",
     "options": [
-      "แสดงความหมาย ท่าที หรือความรู้สึกผ่านคำพูด การกระทำ หรือวิธีอื่น",
-      "สำรวจหรือสอบสวนข้อเท็จจริงโดยสอบถาม สังเกต หรือรวบรวมข้อมูล",
-      "รับผิดชอบหรือดูแลงานใดงานหนึ่ง และใช้บรรยายคนที่ทำงานอย่างรับผิดชอบ",
-      "เหมาะสมกับบุคคล จุดประสงค์ หรือสถานการณ์"
+      "用语言、动作或其他方式表达某种意思、态度或感情。",
+      "通过询问、观察或收集资料，了解事情的真实情况。",
+      "担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+      "与某个人、用途或情况相配，符合有关条件。"
     ],
     "answer": 3,
-    "explanation": "“适合”：与某个人、用途或情况相配，符合有关条件。\n其他释义对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n其他释义对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+    "explanation": "答案对应“适合”。与某个人、用途或情况相配，符合有关条件。\n例句：明天可能下雨，不太适合在户外举办活动。",
+    "optionExplanations": [
+      "这一项对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。与题干所需的含义不同。",
+      "这一项对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。与题干所需的含义不同。",
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。",
+      "“适合”符合题意：与某个人、用途或情况相配，符合有关条件。"
+    ],
     "relatedIds": [
       "v-1659"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 4
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 4,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2109-en",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto try something, especially to find out whether it works or to gain experience",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n为了了解效果或获得经验，试着做以前没有做过的事情。",
     "options": [
       "效率",
       "尝试",
@@ -3998,48 +4373,65 @@
       "掌握"
     ],
     "answer": 1,
-    "explanation": "答案是“尝试”：为了了解效果或获得经验，试着做以前没有做过的事情。\n“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n“犹豫”：拿不定主意，迟迟不能作出决定。\n“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+    "explanation": "答案对应“尝试”。为了了解效果或获得经验，试着做以前没有做过的事情。",
+    "optionExplanations": [
+      "这一项对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。与题干所需的含义不同。",
+      "“尝试”符合题意：为了了解效果或获得经验，试着做以前没有做过的事情。",
+      "这一项对应“犹豫”：拿不定主意，迟迟不能作出决定。与题干所需的含义不同。",
+      "这一项对应“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2109"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2109-en-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“尝试”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“尝试”的意思？",
     "options": [
-      "efficiency: how effectively work is completed relative to the time or resources used",
-      "to try something, especially to find out whether it works or to gain experience",
-      "to hesitate or be unable to make up one's mind",
-      "to master knowledge or a skill; to have a grasp of or control over a situation"
+      "在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+      "为了了解效果或获得经验，试着做以前没有做过的事情。",
+      "拿不定主意，迟迟不能作出决定。",
+      "熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。"
     ],
     "answer": 1,
-    "explanation": "“尝试”：为了了解效果或获得经验，试着做以前没有做过的事情。\n其他释义对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n其他释义对应“犹豫”：拿不定主意，迟迟不能作出决定。\n其他释义对应“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+    "explanation": "答案对应“尝试”。为了了解效果或获得经验，试着做以前没有做过的事情。",
+    "optionExplanations": [
+      "这一项对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。与题干所需的含义不同。",
+      "“尝试”符合题意：为了了解效果或获得经验，试着做以前没有做过的事情。",
+      "这一项对应“犹豫”：拿不定主意，迟迟不能作出决定。与题干所需的含义不同。",
+      "这一项对应“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2109"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2109-th",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nลองทำสิ่งใดสิ่งหนึ่งเพื่อดูผลหรือหาประสบการณ์",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n如果这种学习方法没有效果，可以（　）换一种。\n意思提示：为了了解效果或获得经验，试着做以前没有做过的事情。",
     "options": [
       "效率",
       "尝试",
@@ -4047,48 +4439,65 @@
       "掌握"
     ],
     "answer": 1,
-    "explanation": "答案是“尝试”：为了了解效果或获得经验，试着做以前没有做过的事情。\n“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n“犹豫”：拿不定主意，迟迟不能作出决定。\n“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+    "explanation": "答案对应“尝试”。为了了解效果或获得经验，试着做以前没有做过的事情。\n例句：如果这种学习方法没有效果，可以尝试换一种。",
+    "optionExplanations": [
+      "这一项对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。与题干所需的含义不同。",
+      "“尝试”符合题意：为了了解效果或获得经验，试着做以前没有做过的事情。",
+      "这一项对应“犹豫”：拿不定主意，迟迟不能作出决定。与题干所需的含义不同。",
+      "这一项对应“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2109"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2109-th-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“尝试”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“尝试”的含义：\n这是我第一次尝试自己做面包。\n哪项解释与句中用法相符？",
     "options": [
-      "ประสิทธิภาพในการทำงานเมื่อเทียบกับเวลาหรือทรัพยากรที่ใช้",
-      "ลองทำสิ่งใดสิ่งหนึ่งเพื่อดูผลหรือหาประสบการณ์",
-      "ลังเล ตัดสินใจไม่ได้ หรือยังไม่แน่ใจว่าจะทำอย่างไร",
-      "เข้าใจและใช้ความรู้หรือทักษะได้อย่างคล่องแคล่ว หรือรู้และควบคุมสถานการณ์ได้"
+      "在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+      "为了了解效果或获得经验，试着做以前没有做过的事情。",
+      "拿不定主意，迟迟不能作出决定。",
+      "熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。"
     ],
     "answer": 1,
-    "explanation": "“尝试”：为了了解效果或获得经验，试着做以前没有做过的事情。\n其他释义对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n其他释义对应“犹豫”：拿不定主意，迟迟不能作出决定。\n其他释义对应“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+    "explanation": "答案对应“尝试”。为了了解效果或获得经验，试着做以前没有做过的事情。\n例句：这是我第一次尝试自己做面包。",
+    "optionExplanations": [
+      "这一项对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。与题干所需的含义不同。",
+      "“尝试”符合题意：为了了解效果或获得经验，试着做以前没有做过的事情。",
+      "这一项对应“犹豫”：拿不定主意，迟迟不能作出决定。与题干所需的含义不同。",
+      "这一项对应“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2109"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2132-en",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto take on or bear a responsibility, task, cost, risk, or consequence",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n接受并担负某项工作、责任、费用或后果。",
     "options": [
       "承担",
       "安排",
@@ -4096,48 +4505,65 @@
       "表示"
     ],
     "answer": 0,
-    "explanation": "答案是“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n“安排”：根据需要对时间、人员或事情作出计划并进行分配。\n“保护”：尽力照顾，使人或事物不受到损害。\n“表示”：用语言、动作或其他方式表达某种意思、态度或感情。",
+    "explanation": "答案对应“承担”。接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。",
+    "optionExplanations": [
+      "“承担”符合题意：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。",
+      "这一项对应“安排”：根据需要对时间、人员或事情作出计划并进行分配。与题干所需的含义不同。",
+      "这一项对应“保护”：尽力照顾，使人或事物不受到损害。与题干所需的含义不同。",
+      "这一项对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2132"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2132-en-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“承担”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“承担”的意思？",
     "options": [
-      "to take on or bear a responsibility, task, cost, risk, or consequence",
-      "to arrange, plan, or allocate time, people, or tasks",
-      "to protect someone or something from harm",
-      "to express, indicate, or show a meaning, attitude, or feeling"
+      "接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。",
+      "根据需要对时间、人员或事情作出计划并进行分配。",
+      "尽力照顾，使人或事物不受到损害。",
+      "用语言、动作或其他方式表达某种意思、态度或感情。"
     ],
     "answer": 0,
-    "explanation": "“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n其他释义对应“安排”：根据需要对时间、人员或事情作出计划并进行分配。\n其他释义对应“保护”：尽力照顾，使人或事物不受到损害。\n其他释义对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。",
+    "explanation": "答案对应“承担”。接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。",
+    "optionExplanations": [
+      "“承担”符合题意：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。",
+      "这一项对应“安排”：根据需要对时间、人员或事情作出计划并进行分配。与题干所需的含义不同。",
+      "这一项对应“保护”：尽力照顾，使人或事物不受到损害。与题干所需的含义不同。",
+      "这一项对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2132"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2132-th",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nรับภาระหรือรับผิดชอบงาน หน้าที่ ค่าใช้จ่าย ความเสี่ยง หรือผลที่ตามมา",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n这次活动的全部费用由公司（　）。\n意思提示：接受并担负某项工作、责任、费用或后果。",
     "options": [
       "承担",
       "安排",
@@ -4145,48 +4571,65 @@
       "表示"
     ],
     "answer": 0,
-    "explanation": "答案是“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n“安排”：根据需要对时间、人员或事情作出计划并进行分配。\n“保护”：尽力照顾，使人或事物不受到损害。\n“表示”：用语言、动作或其他方式表达某种意思、态度或感情。",
+    "explanation": "答案对应“承担”。接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n例句：这次活动的全部费用由公司承担。",
+    "optionExplanations": [
+      "“承担”符合题意：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。",
+      "这一项对应“安排”：根据需要对时间、人员或事情作出计划并进行分配。与题干所需的含义不同。",
+      "这一项对应“保护”：尽力照顾，使人或事物不受到损害。与题干所需的含义不同。",
+      "这一项对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2132"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2132-th-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“承担”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“承担”的含义：\n既然你负责这个项目，就应该承担相应的责任。\n哪项解释与句中用法相符？",
     "options": [
-      "รับภาระหรือรับผิดชอบงาน หน้าที่ ค่าใช้จ่าย ความเสี่ยง หรือผลที่ตามมา",
-      "จัดเตรียม วางแผน หรือจัดสรรเวลา คน หรืองานตามความจำเป็น",
-      "ปกป้องหรือดูแลไม่ให้คนหรือสิ่งใดได้รับความเสียหาย",
-      "แสดงความหมาย ท่าที หรือความรู้สึกผ่านคำพูด การกระทำ หรือวิธีอื่น"
+      "接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。",
+      "根据需要对时间、人员或事情作出计划并进行分配。",
+      "尽力照顾，使人或事物不受到损害。",
+      "用语言、动作或其他方式表达某种意思、态度或感情。"
     ],
     "answer": 0,
-    "explanation": "“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n其他释义对应“安排”：根据需要对时间、人员或事情作出计划并进行分配。\n其他释义对应“保护”：尽力照顾，使人或事物不受到损害。\n其他释义对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。",
+    "explanation": "答案对应“承担”。接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n例句：既然你负责这个项目，就应该承担相应的责任。",
+    "optionExplanations": [
+      "“承担”符合题意：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。",
+      "这一项对应“安排”：根据需要对时间、人员或事情作出计划并进行分配。与题干所需的含义不同。",
+      "这一项对应“保护”：尽力照顾，使人或事物不受到损害。与题干所需的含义不同。",
+      "这一项对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2132"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2205-en",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto promote, facilitate, or encourage development or improvement",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n推动事物向前发展，使某种关系、活动或情况得到改善。",
     "options": [
       "制定",
       "促进",
@@ -4194,48 +4637,65 @@
       "逐渐"
     ],
     "answer": 1,
-    "explanation": "答案是“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“制定”：经过研究和讨论，确定计划、规则、政策等内容。\n“执行”：按照计划、命令、规定或决定去实际行动。\n“逐渐”：表示情况随着时间一点一点地发生变化。",
+    "explanation": "答案对应“促进”。推动事物向前发展，使某种关系、活动或情况得到改善。",
+    "optionExplanations": [
+      "这一项对应“制定”：经过研究和讨论，确定计划、规则、政策等内容。与题干所需的含义不同。",
+      "“促进”符合题意：推动事物向前发展，使某种关系、活动或情况得到改善。",
+      "这一项对应“执行”：按照计划、命令、规定或决定去实际行动。与题干所需的含义不同。",
+      "这一项对应“逐渐”：表示情况随着时间一点一点地发生变化。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2205"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2205-en-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“促进”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“促进”的意思？",
     "options": [
-      "to formulate or draw up a plan, rule, policy, or standard",
-      "to promote, facilitate, or encourage development or improvement",
-      "to carry out or implement a plan, order, regulation, or decision",
-      "gradually; little by little over time"
+      "经过研究和讨论，确定计划、规则、政策等内容。",
+      "推动事物向前发展，使某种关系、活动或情况得到改善。",
+      "按照计划、命令、规定或决定去实际行动。",
+      "表示情况随着时间一点一点地发生变化。"
     ],
     "answer": 1,
-    "explanation": "“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“制定”：经过研究和讨论，确定计划、规则、政策等内容。\n其他释义对应“执行”：按照计划、命令、规定或决定去实际行动。\n其他释义对应“逐渐”：表示情况随着时间一点一点地发生变化。",
+    "explanation": "答案对应“促进”。推动事物向前发展，使某种关系、活动或情况得到改善。",
+    "optionExplanations": [
+      "这一项对应“制定”：经过研究和讨论，确定计划、规则、政策等内容。与题干所需的含义不同。",
+      "“促进”符合题意：推动事物向前发展，使某种关系、活动或情况得到改善。",
+      "这一项对应“执行”：按照计划、命令、规定或决定去实际行动。与题干所需的含义不同。",
+      "这一项对应“逐渐”：表示情况随着时间一点一点地发生变化。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2205"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2205-th",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nส่งเสริมหรือช่วยผลักดันให้เกิดการพัฒนาหรือการปรับปรุง",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n这次交流活动（　）了两所学校之间的合作。\n意思提示：推动事物向前发展，使某种关系、活动或情况得到改善。",
     "options": [
       "制定",
       "促进",
@@ -4243,48 +4703,65 @@
       "逐渐"
     ],
     "answer": 1,
-    "explanation": "答案是“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“制定”：经过研究和讨论，确定计划、规则、政策等内容。\n“执行”：按照计划、命令、规定或决定去实际行动。\n“逐渐”：表示情况随着时间一点一点地发生变化。",
+    "explanation": "答案对应“促进”。推动事物向前发展，使某种关系、活动或情况得到改善。\n例句：这次交流活动促进了两所学校之间的合作。",
+    "optionExplanations": [
+      "这一项对应“制定”：经过研究和讨论，确定计划、规则、政策等内容。与题干所需的含义不同。",
+      "“促进”符合题意：推动事物向前发展，使某种关系、活动或情况得到改善。",
+      "这一项对应“执行”：按照计划、命令、规定或决定去实际行动。与题干所需的含义不同。",
+      "这一项对应“逐渐”：表示情况随着时间一点一点地发生变化。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2205"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2205-th-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“促进”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“促进”的含义：\n适量运动有助于促进血液循环。\n哪项解释与句中用法相符？",
     "options": [
-      "จัดทำหรือกำหนดแผน กฎ นโยบาย หรือมาตรฐานหลังจากศึกษาและพิจารณาแล้ว",
-      "ส่งเสริมหรือช่วยผลักดันให้เกิดการพัฒนาหรือการปรับปรุง",
-      "ดำเนินการตามแผน คำสั่ง ข้อกำหนด หรือมติที่ได้กำหนดไว้",
-      "ค่อย ๆ เปลี่ยนแปลงไปทีละน้อยตามเวลา"
+      "经过研究和讨论，确定计划、规则、政策等内容。",
+      "推动事物向前发展，使某种关系、活动或情况得到改善。",
+      "按照计划、命令、规定或决定去实际行动。",
+      "表示情况随着时间一点一点地发生变化。"
     ],
     "answer": 1,
-    "explanation": "“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“制定”：经过研究和讨论，确定计划、规则、政策等内容。\n其他释义对应“执行”：按照计划、命令、规定或决定去实际行动。\n其他释义对应“逐渐”：表示情况随着时间一点一点地发生变化。",
+    "explanation": "答案对应“促进”。推动事物向前发展，使某种关系、活动或情况得到改善。\n例句：适量运动有助于促进血液循环。",
+    "optionExplanations": [
+      "这一项对应“制定”：经过研究和讨论，确定计划、规则、政策等内容。与题干所需的含义不同。",
+      "“促进”符合题意：推动事物向前发展，使某种关系、活动或情况得到改善。",
+      "这一项对应“执行”：按照计划、命令、规定或决定去实际行动。与题干所需的含义不同。",
+      "这一项对应“逐渐”：表示情况随着时间一点一点地发生变化。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2205"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2209-en",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\na specific measure or action taken to solve a problem or achieve a goal",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n为解决某个问题或实现某个目标而采取的具体办法。",
     "options": [
       "保护",
       "措施",
@@ -4292,48 +4769,65 @@
       "调查"
     ],
     "answer": 1,
-    "explanation": "答案是“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n“保护”：尽力照顾，使人或事物不受到损害。\n“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n“调查”：通过询问、观察或收集资料，了解事情的真实情况。",
+    "explanation": "答案对应“措施”。为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+    "optionExplanations": [
+      "这一项对应“保护”：尽力照顾，使人或事物不受到损害。与题干所需的含义不同。",
+      "“措施”符合题意：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+      "这一项对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。与题干所需的含义不同。",
+      "这一项对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2209"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2209-en-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“措施”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“措施”的意思？",
     "options": [
-      "to protect someone or something from harm",
-      "a specific measure or action taken to solve a problem or achieve a goal",
-      "to express, indicate, or show a meaning, attitude, or feeling",
-      "to investigate or conduct a survey to establish the facts"
+      "尽力照顾，使人或事物不受到损害。",
+      "为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+      "用语言、动作或其他方式表达某种意思、态度或感情。",
+      "通过询问、观察或收集资料，了解事情的真实情况。"
     ],
     "answer": 1,
-    "explanation": "“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n其他释义对应“保护”：尽力照顾，使人或事物不受到损害。\n其他释义对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n其他释义对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。",
+    "explanation": "答案对应“措施”。为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+    "optionExplanations": [
+      "这一项对应“保护”：尽力照顾，使人或事物不受到损害。与题干所需的含义不同。",
+      "“措施”符合题意：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+      "这一项对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。与题干所需的含义不同。",
+      "这一项对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2209"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2209-th",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nมาตรการหรือวิธีปฏิบัติที่ใช้แก้ปัญหาหรือทำให้บรรลุเป้าหมาย",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n学校采取了一些（　），减少食堂的食物浪费。\n意思提示：为解决某个问题或实现某个目标而采取的具体办法。",
     "options": [
       "保护",
       "措施",
@@ -4341,48 +4835,65 @@
       "调查"
     ],
     "answer": 1,
-    "explanation": "答案是“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n“保护”：尽力照顾，使人或事物不受到损害。\n“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n“调查”：通过询问、观察或收集资料，了解事情的真实情况。",
+    "explanation": "答案对应“措施”。为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n例句：学校采取了一些措施，减少食堂的食物浪费。",
+    "optionExplanations": [
+      "这一项对应“保护”：尽力照顾，使人或事物不受到损害。与题干所需的含义不同。",
+      "“措施”符合题意：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+      "这一项对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。与题干所需的含义不同。",
+      "这一项对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2209"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2209-th-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“措施”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“措施”的含义：\n开工以前，必须检查各项安全措施是否到位。\n哪项解释与句中用法相符？",
     "options": [
-      "ปกป้องหรือดูแลไม่ให้คนหรือสิ่งใดได้รับความเสียหาย",
-      "มาตรการหรือวิธีปฏิบัติที่ใช้แก้ปัญหาหรือทำให้บรรลุเป้าหมาย",
-      "แสดงความหมาย ท่าที หรือความรู้สึกผ่านคำพูด การกระทำ หรือวิธีอื่น",
-      "สำรวจหรือสอบสวนข้อเท็จจริงโดยสอบถาม สังเกต หรือรวบรวมข้อมูล"
+      "尽力照顾，使人或事物不受到损害。",
+      "为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+      "用语言、动作或其他方式表达某种意思、态度或感情。",
+      "通过询问、观察或收集资料，了解事情的真实情况。"
     ],
     "answer": 1,
-    "explanation": "“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n其他释义对应“保护”：尽力照顾，使人或事物不受到损害。\n其他释义对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n其他释义对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。",
+    "explanation": "答案对应“措施”。为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n例句：开工以前，必须检查各项安全措施是否到位。",
+    "optionExplanations": [
+      "这一项对应“保护”：尽力照顾，使人或事物不受到损害。与题干所需的含义不同。",
+      "“措施”符合题意：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+      "这一项对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。与题干所需的含义不同。",
+      "这一项对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2209"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2361-en",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto analyze something by examining its parts, causes, or relationships",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
     "options": [
       "承担",
       "分析",
@@ -4390,48 +4901,65 @@
       "措施"
     ],
     "answer": 1,
-    "explanation": "答案是“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。\n“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+    "explanation": "答案对应“分析”。把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "optionExplanations": [
+      "这一项对应“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。与题干所需的含义不同。",
+      "“分析”符合题意：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2361"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2361-en-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“分析”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“分析”的意思？",
     "options": [
-      "to take on or bear a responsibility, task, cost, risk, or consequence",
-      "to analyze something by examining its parts, causes, or relationships",
-      "to promote, facilitate, or encourage development or improvement",
-      "a specific measure or action taken to solve a problem or achieve a goal"
+      "接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。",
+      "把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+      "推动事物向前发展，使某种关系、活动或情况得到改善。",
+      "为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。"
     ],
     "answer": 1,
-    "explanation": "“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。\n其他释义对应“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+    "explanation": "答案对应“分析”。把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "optionExplanations": [
+      "这一项对应“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。与题干所需的含义不同。",
+      "“分析”符合题意：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2361"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2361-th",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nวิเคราะห์ส่วนประกอบ สาเหตุ หรือความสัมพันธ์ของสิ่งหนึ่งเพื่อให้เข้าใจภาพรวม",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n我们先（　）一下销量下降的原因，再决定怎么办。\n意思提示：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
     "options": [
       "承担",
       "分析",
@@ -4439,48 +4967,65 @@
       "措施"
     ],
     "answer": 1,
-    "explanation": "答案是“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。\n“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+    "explanation": "答案对应“分析”。把事物的组成部分、原因或关系分别加以研究，以便理解整体。\n例句：我们先分析一下销量下降的原因，再决定怎么办。",
+    "optionExplanations": [
+      "这一项对应“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。与题干所需的含义不同。",
+      "“分析”符合题意：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2361"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2361-th-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“分析”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“分析”的含义：\n研究小组用了两周时间分析调查数据。\n哪项解释与句中用法相符？",
     "options": [
-      "รับภาระหรือรับผิดชอบงาน หน้าที่ ค่าใช้จ่าย ความเสี่ยง หรือผลที่ตามมา",
-      "วิเคราะห์ส่วนประกอบ สาเหตุ หรือความสัมพันธ์ของสิ่งหนึ่งเพื่อให้เข้าใจภาพรวม",
-      "ส่งเสริมหรือช่วยผลักดันให้เกิดการพัฒนาหรือการปรับปรุง",
-      "มาตรการหรือวิธีปฏิบัติที่ใช้แก้ปัญหาหรือทำให้บรรลุเป้าหมาย"
+      "接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。",
+      "把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+      "推动事物向前发展，使某种关系、活动或情况得到改善。",
+      "为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。"
     ],
     "answer": 1,
-    "explanation": "“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。\n其他释义对应“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+    "explanation": "答案对应“分析”。把事物的组成部分、原因或关系分别加以研究，以便理解整体。\n例句：研究小组用了两周时间分析调查数据。",
+    "optionExplanations": [
+      "这一项对应“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。与题干所需的含义不同。",
+      "“分析”符合题意：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2361"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2381-en",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto improve a condition, situation, or relationship",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n使原来不够好的情况、条件或关系变得更好。",
     "options": [
       "沟通",
       "改善",
@@ -4488,48 +5033,65 @@
       "实践"
     ],
     "answer": 1,
-    "explanation": "答案是“改善”：使原来不够好的情况、条件或关系变得更好。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“观点”：一个人对某件事或某个问题所持的看法。\n“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+    "explanation": "答案对应“改善”。使原来不够好的情况、条件或关系变得更好。",
+    "optionExplanations": [
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。",
+      "“改善”符合题意：使原来不够好的情况、条件或关系变得更好。",
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。",
+      "这一项对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2381"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2381-en-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“改善”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“改善”的意思？",
     "options": [
-      "to communicate and exchange information or views to reach mutual understanding",
-      "to improve a condition, situation, or relationship",
-      "a view, opinion, or standpoint on a particular issue",
-      "practice: applying ideas or knowledge in real action to gain experience or test understanding"
+      "通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+      "使原来不够好的情况、条件或关系变得更好。",
+      "一个人对某件事或某个问题所持的看法。",
+      "把想法或知识用于实际行动，并通过行动获得经验或检验认识。"
     ],
     "answer": 1,
-    "explanation": "“改善”：使原来不够好的情况、条件或关系变得更好。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。\n其他释义对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+    "explanation": "答案对应“改善”。使原来不够好的情况、条件或关系变得更好。",
+    "optionExplanations": [
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。",
+      "“改善”符合题意：使原来不够好的情况、条件或关系变得更好。",
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。",
+      "这一项对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2381"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2381-th",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nปรับปรุงสภาพ สถานการณ์ หรือความสัมพันธ์ให้ดีขึ้น",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n种植更多树木可以（　）这里的环境。\n意思提示：使原来不够好的情况、条件或关系变得更好。",
     "options": [
       "沟通",
       "改善",
@@ -4537,48 +5099,65 @@
       "实践"
     ],
     "answer": 1,
-    "explanation": "答案是“改善”：使原来不够好的情况、条件或关系变得更好。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“观点”：一个人对某件事或某个问题所持的看法。\n“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+    "explanation": "答案对应“改善”。使原来不够好的情况、条件或关系变得更好。\n例句：种植更多树木可以改善这里的环境。",
+    "optionExplanations": [
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。",
+      "“改善”符合题意：使原来不够好的情况、条件或关系变得更好。",
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。",
+      "这一项对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2381"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2381-th-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“改善”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“改善”的含义：\n经过几次坦诚的谈话，他们的关系逐渐改善了。\n哪项解释与句中用法相符？",
     "options": [
-      "สื่อสารแลกเปลี่ยนข้อมูลหรือความคิดเห็นเพื่อให้เข้าใจกัน",
-      "ปรับปรุงสภาพ สถานการณ์ หรือความสัมพันธ์ให้ดีขึ้น",
-      "ความคิดเห็นหรือมุมมองที่มีต่อเรื่องหรือปัญหาใดปัญหาหนึ่ง",
-      "การปฏิบัติจริงโดยนำความคิดหรือความรู้ไปใช้เพื่อหาประสบการณ์หรือทดสอบความเข้าใจ"
+      "通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+      "使原来不够好的情况、条件或关系变得更好。",
+      "一个人对某件事或某个问题所持的看法。",
+      "把想法或知识用于实际行动，并通过行动获得经验或检验认识。"
     ],
     "answer": 1,
-    "explanation": "“改善”：使原来不够好的情况、条件或关系变得更好。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。\n其他释义对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+    "explanation": "答案对应“改善”。使原来不够好的情况、条件或关系变得更好。\n例句：经过几次坦诚的谈话，他们的关系逐渐改善了。",
+    "optionExplanations": [
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。",
+      "“改善”符合题意：使原来不够好的情况、条件或关系变得更好。",
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。",
+      "这一项对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2381"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2415-en",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto contribute effort, knowledge, or resources; a contribution made to a cause or group",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n为集体或事业付出自己的力量、知识或财物。",
     "options": [
       "负责",
       "积极",
@@ -4586,48 +5165,65 @@
       "贡献"
     ],
     "answer": 3,
-    "explanation": "答案是“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "explanation": "答案对应“贡献”。为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。",
+    "optionExplanations": [
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。",
+      "这一项对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。与题干所需的含义不同。",
+      "这一项对应“适合”：与某个人、用途或情况相配，符合有关条件。与题干所需的含义不同。",
+      "“贡献”符合题意：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。"
+    ],
     "relatedIds": [
       "v-2415"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2415-en-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“贡献”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“贡献”的意思？",
     "options": [
-      "to be responsible for or in charge of something; conscientious and responsible",
-      "active, enthusiastic, or proactive; positive in effect or significance",
-      "to suit or be suitable for a person, purpose, or situation",
-      "to contribute effort, knowledge, or resources; a contribution made to a cause or group"
+      "担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+      "态度主动、努力向上；也形容某种作用或结果具有正面意义。",
+      "与某个人、用途或情况相配，符合有关条件。",
+      "为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。"
     ],
     "answer": 3,
-    "explanation": "“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n其他释义对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n其他释义对应“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "explanation": "答案对应“贡献”。为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。",
+    "optionExplanations": [
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。",
+      "这一项对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。与题干所需的含义不同。",
+      "这一项对应“适合”：与某个人、用途或情况相配，符合有关条件。与题干所需的含义不同。",
+      "“贡献”符合题意：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。"
+    ],
     "relatedIds": [
       "v-2415"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2415-th",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nอุทิศแรงกาย ความรู้ หรือทรัพยากรให้ส่วนรวมหรือกิจการ และหมายถึงผลงานจากการอุทิศนั้น",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n志愿者们为社区环境的改善作出了重要（　）。\n意思提示：为集体或事业付出自己的力量、知识或财物。",
     "options": [
       "负责",
       "积极",
@@ -4635,48 +5231,65 @@
       "贡献"
     ],
     "answer": 3,
-    "explanation": "答案是“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "explanation": "答案对应“贡献”。为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n例句：志愿者们为社区环境的改善作出了重要贡献。",
+    "optionExplanations": [
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。",
+      "这一项对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。与题干所需的含义不同。",
+      "这一项对应“适合”：与某个人、用途或情况相配，符合有关条件。与题干所需的含义不同。",
+      "“贡献”符合题意：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。"
+    ],
     "relatedIds": [
       "v-2415"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2415-th-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“贡献”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“贡献”的含义：\n每个人都可以为保护这条河贡献一份力量。\n哪项解释与句中用法相符？",
     "options": [
-      "รับผิดชอบหรือดูแลงานใดงานหนึ่ง และใช้บรรยายคนที่ทำงานอย่างรับผิดชอบ",
-      "กระตือรือร้นและลงมือทำอย่างตั้งใจ หรือมีผลและความหมายในทางบวก",
-      "เหมาะสมกับบุคคล จุดประสงค์ หรือสถานการณ์",
-      "อุทิศแรงกาย ความรู้ หรือทรัพยากรให้ส่วนรวมหรือกิจการ และหมายถึงผลงานจากการอุทิศนั้น"
+      "担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+      "态度主动、努力向上；也形容某种作用或结果具有正面意义。",
+      "与某个人、用途或情况相配，符合有关条件。",
+      "为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。"
     ],
     "answer": 3,
-    "explanation": "“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n其他释义对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n其他释义对应“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "explanation": "答案对应“贡献”。为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n例句：每个人都可以为保护这条河贡献一份力量。",
+    "optionExplanations": [
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。",
+      "这一项对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。与题干所需的含义不同。",
+      "这一项对应“适合”：与某个人、用途或情况相配，符合有关条件。与题干所需的含义不同。",
+      "“贡献”符合题意：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。"
+    ],
     "relatedIds": [
       "v-2415"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2421-en",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto communicate and exchange information or views to reach mutual understanding",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n通过交换信息和意见，让双方互相了解。",
     "options": [
       "促进",
       "沟通",
@@ -4684,48 +5297,65 @@
       "分析"
     ],
     "answer": 1,
-    "explanation": "答案是“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "explanation": "答案对应“沟通”。通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+    "optionExplanations": [
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "“沟通”符合题意：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。",
+      "这一项对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2421"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2421-en-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“沟通”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“沟通”的意思？",
     "options": [
-      "to promote, facilitate, or encourage development or improvement",
-      "to communicate and exchange information or views to reach mutual understanding",
-      "a specific measure or action taken to solve a problem or achieve a goal",
-      "to analyze something by examining its parts, causes, or relationships"
+      "推动事物向前发展，使某种关系、活动或情况得到改善。",
+      "通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+      "为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+      "把事物的组成部分、原因或关系分别加以研究，以便理解整体。"
     ],
     "answer": 1,
-    "explanation": "“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n其他释义对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "explanation": "答案对应“沟通”。通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+    "optionExplanations": [
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "“沟通”符合题意：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。",
+      "这一项对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2421"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2421-th",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nสื่อสารแลกเปลี่ยนข้อมูลหรือความคิดเห็นเพื่อให้เข้าใจกัน",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n遇到问题时，请及时跟老师（　）。\n意思提示：通过交换信息和意见，让双方互相了解。",
     "options": [
       "促进",
       "沟通",
@@ -4733,48 +5363,65 @@
       "分析"
     ],
     "answer": 1,
-    "explanation": "答案是“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "explanation": "答案对应“沟通”。通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n例句：遇到问题时，请及时跟老师沟通。",
+    "optionExplanations": [
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "“沟通”符合题意：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。",
+      "这一项对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2421"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2421-th-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“沟通”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“沟通”的含义：\n他们虽然意见不同，但一直保持着良好的沟通。\n哪项解释与句中用法相符？",
     "options": [
-      "ส่งเสริมหรือช่วยผลักดันให้เกิดการพัฒนาหรือการปรับปรุง",
-      "สื่อสารแลกเปลี่ยนข้อมูลหรือความคิดเห็นเพื่อให้เข้าใจกัน",
-      "มาตรการหรือวิธีปฏิบัติที่ใช้แก้ปัญหาหรือทำให้บรรลุเป้าหมาย",
-      "วิเคราะห์ส่วนประกอบ สาเหตุ หรือความสัมพันธ์ของสิ่งหนึ่งเพื่อให้เข้าใจภาพรวม"
+      "推动事物向前发展，使某种关系、活动或情况得到改善。",
+      "通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+      "为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+      "把事物的组成部分、原因或关系分别加以研究，以便理解整体。"
     ],
     "answer": 1,
-    "explanation": "“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。\n其他释义对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。",
+    "explanation": "答案对应“沟通”。通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n例句：他们虽然意见不同，但一直保持着良好的沟通。",
+    "optionExplanations": [
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "“沟通”符合题意：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。",
+      "这一项对应“分析”：把事物的组成部分、原因或关系分别加以研究，以便理解整体。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2421"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2428-en",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\na view, opinion, or standpoint on a particular issue",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n一个人对某件事或某个问题所持的看法。",
     "options": [
       "观点",
       "效率",
@@ -4782,48 +5429,65 @@
       "掌握"
     ],
     "answer": 0,
-    "explanation": "答案是“观点”：一个人对某件事或某个问题所持的看法。\n“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n“犹豫”：拿不定主意，迟迟不能作出决定。\n“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+    "explanation": "答案对应“观点”。一个人对某件事或某个问题所持的看法。",
+    "optionExplanations": [
+      "“观点”符合题意：一个人对某件事或某个问题所持的看法。",
+      "这一项对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。与题干所需的含义不同。",
+      "这一项对应“犹豫”：拿不定主意，迟迟不能作出决定。与题干所需的含义不同。",
+      "这一项对应“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2428"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2428-en-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“观点”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“观点”的意思？",
     "options": [
-      "a view, opinion, or standpoint on a particular issue",
-      "efficiency: how effectively work is completed relative to the time or resources used",
-      "to hesitate or be unable to make up one's mind",
-      "to master knowledge or a skill; to have a grasp of or control over a situation"
+      "一个人对某件事或某个问题所持的看法。",
+      "在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+      "拿不定主意，迟迟不能作出决定。",
+      "熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。"
     ],
     "answer": 0,
-    "explanation": "“观点”：一个人对某件事或某个问题所持的看法。\n其他释义对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n其他释义对应“犹豫”：拿不定主意，迟迟不能作出决定。\n其他释义对应“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+    "explanation": "答案对应“观点”。一个人对某件事或某个问题所持的看法。",
+    "optionExplanations": [
+      "“观点”符合题意：一个人对某件事或某个问题所持的看法。",
+      "这一项对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。与题干所需的含义不同。",
+      "这一项对应“犹豫”：拿不定主意，迟迟不能作出决定。与题干所需的含义不同。",
+      "这一项对应“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2428"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2428-th",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nความคิดเห็นหรือมุมมองที่มีต่อเรื่องหรือปัญหาใดปัญหาหนึ่ง",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n请用一个具体的例子来说明你的（　）。\n意思提示：一个人对某件事或某个问题所持的看法。",
     "options": [
       "观点",
       "效率",
@@ -4831,48 +5495,65 @@
       "掌握"
     ],
     "answer": 0,
-    "explanation": "答案是“观点”：一个人对某件事或某个问题所持的看法。\n“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n“犹豫”：拿不定主意，迟迟不能作出决定。\n“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+    "explanation": "答案对应“观点”。一个人对某件事或某个问题所持的看法。\n例句：请用一个具体的例子来说明你的观点。",
+    "optionExplanations": [
+      "“观点”符合题意：一个人对某件事或某个问题所持的看法。",
+      "这一项对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。与题干所需的含义不同。",
+      "这一项对应“犹豫”：拿不定主意，迟迟不能作出决定。与题干所需的含义不同。",
+      "这一项对应“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2428"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-2428-th-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“观点”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“观点”的含义：\n我理解你的观点，但我对这个问题有不同的看法。\n哪项解释与句中用法相符？",
     "options": [
-      "ความคิดเห็นหรือมุมมองที่มีต่อเรื่องหรือปัญหาใดปัญหาหนึ่ง",
-      "ประสิทธิภาพในการทำงานเมื่อเทียบกับเวลาหรือทรัพยากรที่ใช้",
-      "ลังเล ตัดสินใจไม่ได้ หรือยังไม่แน่ใจว่าจะทำอย่างไร",
-      "เข้าใจและใช้ความรู้หรือทักษะได้อย่างคล่องแคล่ว หรือรู้และควบคุมสถานการณ์ได้"
+      "一个人对某件事或某个问题所持的看法。",
+      "在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+      "拿不定主意，迟迟不能作出决定。",
+      "熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。"
     ],
     "answer": 0,
-    "explanation": "“观点”：一个人对某件事或某个问题所持的看法。\n其他释义对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n其他释义对应“犹豫”：拿不定主意，迟迟不能作出决定。\n其他释义对应“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+    "explanation": "答案对应“观点”。一个人对某件事或某个问题所持的看法。\n例句：我理解你的观点，但我对这个问题有不同的看法。",
+    "optionExplanations": [
+      "“观点”符合题意：一个人对某件事或某个问题所持的看法。",
+      "这一项对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。与题干所需的含义不同。",
+      "这一项对应“犹豫”：拿不定主意，迟迟不能作出决定。与题干所需的含义不同。",
+      "这一项对应“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-2428"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3013-en",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\npractice: applying ideas or knowledge in real action to gain experience or test understanding",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
     "options": [
       "贡献",
       "实践",
@@ -4880,48 +5561,65 @@
       "观点"
     ],
     "answer": 1,
-    "explanation": "答案是“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“观点”：一个人对某件事或某个问题所持的看法。",
+    "explanation": "答案对应“实践”。把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+    "optionExplanations": [
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "“实践”符合题意：把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。",
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3013"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3013-en-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“实践”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“实践”的意思？",
     "options": [
-      "to contribute effort, knowledge, or resources; a contribution made to a cause or group",
-      "practice: applying ideas or knowledge in real action to gain experience or test understanding",
-      "to communicate and exchange information or views to reach mutual understanding",
-      "a view, opinion, or standpoint on a particular issue"
+      "为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。",
+      "把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+      "通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+      "一个人对某件事或某个问题所持的看法。"
     ],
     "answer": 1,
-    "explanation": "“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。",
+    "explanation": "答案对应“实践”。把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+    "optionExplanations": [
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "“实践”符合题意：把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。",
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3013"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3013-th",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nการปฏิบัติจริงโดยนำความคิดหรือความรู้ไปใช้เพื่อหาประสบการณ์หรือทดสอบความเข้าใจ",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n只看书还不够，学到的知识需要在（　）中运用。\n意思提示：把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
     "options": [
       "贡献",
       "实践",
@@ -4929,48 +5627,65 @@
       "观点"
     ],
     "answer": 1,
-    "explanation": "答案是“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“观点”：一个人对某件事或某个问题所持的看法。",
+    "explanation": "答案对应“实践”。把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n例句：只看书还不够，学到的知识需要在实践中运用。",
+    "optionExplanations": [
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "“实践”符合题意：把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。",
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3013"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3013-th-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“实践”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“实践”的含义：\n暑假期间，学生们参加了为期一周的社会实践。\n哪项解释与句中用法相符？",
     "options": [
-      "อุทิศแรงกาย ความรู้ หรือทรัพยากรให้ส่วนรวมหรือกิจการ และหมายถึงผลงานจากการอุทิศนั้น",
-      "การปฏิบัติจริงโดยนำความคิดหรือความรู้ไปใช้เพื่อหาประสบการณ์หรือทดสอบความเข้าใจ",
-      "สื่อสารแลกเปลี่ยนข้อมูลหรือความคิดเห็นเพื่อให้เข้าใจกัน",
-      "ความคิดเห็นหรือมุมมองที่มีต่อเรื่องหรือปัญหาใดปัญหาหนึ่ง"
+      "为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。",
+      "把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+      "通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+      "一个人对某件事或某个问题所持的看法。"
     ],
     "answer": 1,
-    "explanation": "“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。",
+    "explanation": "答案对应“实践”。把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n例句：暑假期间，学生们参加了为期一周的社会实践。",
+    "optionExplanations": [
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "“实践”符合题意：把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。",
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3013"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3125-en",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto adjust or modify an existing arrangement, condition, or amount to make it more suitable",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n根据需要改变原有的安排、状态或数量，使之更合适。",
     "options": [
       "表示",
       "调整",
@@ -4978,48 +5693,65 @@
       "负责"
     ],
     "answer": 1,
-    "explanation": "答案是“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+    "explanation": "答案对应“调整”。根据需要改变原有的安排、状态或数量，使之更合适。",
+    "optionExplanations": [
+      "这一项对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。与题干所需的含义不同。",
+      "“调整”符合题意：根据需要改变原有的安排、状态或数量，使之更合适。",
+      "这一项对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。与题干所需的含义不同。",
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3125"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3125-en-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“调整”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“调整”的意思？",
     "options": [
-      "to express, indicate, or show a meaning, attitude, or feeling",
-      "to adjust or modify an existing arrangement, condition, or amount to make it more suitable",
-      "to investigate or conduct a survey to establish the facts",
-      "to be responsible for or in charge of something; conscientious and responsible"
+      "用语言、动作或其他方式表达某种意思、态度或感情。",
+      "根据需要改变原有的安排、状态或数量，使之更合适。",
+      "通过询问、观察或收集资料，了解事情的真实情况。",
+      "担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。"
     ],
     "answer": 1,
-    "explanation": "“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n其他释义对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n其他释义对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+    "explanation": "答案对应“调整”。根据需要改变原有的安排、状态或数量，使之更合适。",
+    "optionExplanations": [
+      "这一项对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。与题干所需的含义不同。",
+      "“调整”符合题意：根据需要改变原有的安排、状态或数量，使之更合适。",
+      "这一项对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。与题干所需的含义不同。",
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3125"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3125-th",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nปรับเปลี่ยนแผน สภาพ หรือจำนวนเดิมให้เหมาะสมยิ่งขึ้น",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n由于航班取消，我们不得不（　）旅行计划。\n意思提示：根据需要改变原有的安排、状态或数量，使之更合适。",
     "options": [
       "表示",
       "调整",
@@ -5027,48 +5759,65 @@
       "负责"
     ],
     "answer": 1,
-    "explanation": "答案是“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+    "explanation": "答案对应“调整”。根据需要改变原有的安排、状态或数量，使之更合适。\n例句：由于航班取消，我们不得不调整旅行计划。",
+    "optionExplanations": [
+      "这一项对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。与题干所需的含义不同。",
+      "“调整”符合题意：根据需要改变原有的安排、状态或数量，使之更合适。",
+      "这一项对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。与题干所需的含义不同。",
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3125"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3125-th-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“调整”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“调整”的含义：\n请把椅子的高度调整到适合你的位置。\n哪项解释与句中用法相符？",
     "options": [
-      "แสดงความหมาย ท่าที หรือความรู้สึกผ่านคำพูด การกระทำ หรือวิธีอื่น",
-      "ปรับเปลี่ยนแผน สภาพ หรือจำนวนเดิมให้เหมาะสมยิ่งขึ้น",
-      "สำรวจหรือสอบสวนข้อเท็จจริงโดยสอบถาม สังเกต หรือรวบรวมข้อมูล",
-      "รับผิดชอบหรือดูแลงานใดงานหนึ่ง และใช้บรรยายคนที่ทำงานอย่างรับผิดชอบ"
+      "用语言、动作或其他方式表达某种意思、态度或感情。",
+      "根据需要改变原有的安排、状态或数量，使之更合适。",
+      "通过询问、观察或收集资料，了解事情的真实情况。",
+      "担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。"
     ],
     "answer": 1,
-    "explanation": "“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n其他释义对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。\n其他释义对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+    "explanation": "答案对应“调整”。根据需要改变原有的安排、状态或数量，使之更合适。\n例句：请把椅子的高度调整到适合你的位置。",
+    "optionExplanations": [
+      "这一项对应“表示”：用语言、动作或其他方式表达某种意思、态度或感情。与题干所需的含义不同。",
+      "“调整”符合题意：根据需要改变原有的安排、状态或数量，使之更合适。",
+      "这一项对应“调查”：通过询问、观察或收集资料，了解事情的真实情况。与题干所需的含义不同。",
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3125"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3260-en",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nefficiency: how effectively work is completed relative to the time or resources used",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
     "options": [
       "效率",
       "承担",
@@ -5076,48 +5825,65 @@
       "措施"
     ],
     "answer": 0,
-    "explanation": "答案是“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+    "explanation": "答案对应“效率”。在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+    "optionExplanations": [
+      "“效率”符合题意：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+      "这一项对应“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。与题干所需的含义不同。",
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3260"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3260-en-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“效率”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“效率”的意思？",
     "options": [
-      "efficiency: how effectively work is completed relative to the time or resources used",
-      "to take on or bear a responsibility, task, cost, risk, or consequence",
-      "to promote, facilitate, or encourage development or improvement",
-      "a specific measure or action taken to solve a problem or achieve a goal"
+      "在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+      "接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。",
+      "推动事物向前发展，使某种关系、活动或情况得到改善。",
+      "为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。"
     ],
     "answer": 0,
-    "explanation": "“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n其他释义对应“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+    "explanation": "答案对应“效率”。在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+    "optionExplanations": [
+      "“效率”符合题意：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+      "这一项对应“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。与题干所需的含义不同。",
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3260"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3260-th",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nประสิทธิภาพในการทำงานเมื่อเทียบกับเวลาหรือทรัพยากรที่ใช้",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n先列出任务清单，能帮助我们提高工作（　）。\n意思提示：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
     "options": [
       "效率",
       "承担",
@@ -5125,48 +5891,65 @@
       "措施"
     ],
     "answer": 0,
-    "explanation": "答案是“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+    "explanation": "答案对应“效率”。在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n例句：先列出任务清单，能帮助我们提高工作效率。",
+    "optionExplanations": [
+      "“效率”符合题意：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+      "这一项对应“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。与题干所需的含义不同。",
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3260"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3260-th-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“效率”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“效率”的含义：\n这台机器效率很高，一小时能包装上千件产品。\n哪项解释与句中用法相符？",
     "options": [
-      "ประสิทธิภาพในการทำงานเมื่อเทียบกับเวลาหรือทรัพยากรที่ใช้",
-      "รับภาระหรือรับผิดชอบงาน หน้าที่ ค่าใช้จ่าย ความเสี่ยง หรือผลที่ตามมา",
-      "ส่งเสริมหรือช่วยผลักดันให้เกิดการพัฒนาหรือการปรับปรุง",
-      "มาตรการหรือวิธีปฏิบัติที่ใช้แก้ปัญหาหรือทำให้บรรลุเป้าหมาย"
+      "在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+      "接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。",
+      "推动事物向前发展，使某种关系、活动或情况得到改善。",
+      "为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。"
     ],
     "answer": 0,
-    "explanation": "“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n其他释义对应“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。\n其他释义对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。\n其他释义对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。",
+    "explanation": "答案对应“效率”。在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。\n例句：这台机器效率很高，一小时能包装上千件产品。",
+    "optionExplanations": [
+      "“效率”符合题意：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+      "这一项对应“承担”：接受并担负某项工作、责任、费用或后果。常与“责任、任务、风险、费用”搭配。与题干所需的含义不同。",
+      "这一项对应“促进”：推动事物向前发展，使某种关系、活动或情况得到改善。与题干所需的含义不同。",
+      "这一项对应“措施”：为解决某个问题或实现某个目标而采取的具体办法。通常说“采取措施”。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3260"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3413-en",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto hesitate or be unable to make up one's mind",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n拿不定主意，迟迟不能作出决定。",
     "options": [
       "实践",
       "犹豫",
@@ -5174,48 +5957,65 @@
       "效率"
     ],
     "answer": 1,
-    "explanation": "答案是“犹豫”：拿不定主意，迟迟不能作出决定。\n“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+    "explanation": "答案对应“犹豫”。拿不定主意，迟迟不能作出决定。",
+    "optionExplanations": [
+      "这一项对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。与题干所需的含义不同。",
+      "“犹豫”符合题意：拿不定主意，迟迟不能作出决定。",
+      "这一项对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。与题干所需的含义不同。",
+      "这一项对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3413"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3413-en-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“犹豫”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“犹豫”的意思？",
     "options": [
-      "practice: applying ideas or knowledge in real action to gain experience or test understanding",
-      "to hesitate or be unable to make up one's mind",
-      "to adjust or modify an existing arrangement, condition, or amount to make it more suitable",
-      "efficiency: how effectively work is completed relative to the time or resources used"
+      "把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+      "拿不定主意，迟迟不能作出决定。",
+      "根据需要改变原有的安排、状态或数量，使之更合适。",
+      "在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。"
     ],
     "answer": 1,
-    "explanation": "“犹豫”：拿不定主意，迟迟不能作出决定。\n其他释义对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n其他释义对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n其他释义对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+    "explanation": "答案对应“犹豫”。拿不定主意，迟迟不能作出决定。",
+    "optionExplanations": [
+      "这一项对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。与题干所需的含义不同。",
+      "“犹豫”符合题意：拿不定主意，迟迟不能作出决定。",
+      "这一项对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。与题干所需的含义不同。",
+      "这一项对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3413"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3413-th",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nลังเล ตัดสินใจไม่ได้ หรือยังไม่แน่ใจว่าจะทำอย่างไร",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n面对两份工作机会，他（　）了好几天。\n意思提示：拿不定主意，迟迟不能作出决定。",
     "options": [
       "实践",
       "犹豫",
@@ -5223,48 +6023,65 @@
       "效率"
     ],
     "answer": 1,
-    "explanation": "答案是“犹豫”：拿不定主意，迟迟不能作出决定。\n“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+    "explanation": "答案对应“犹豫”。拿不定主意，迟迟不能作出决定。\n例句：面对两份工作机会，他犹豫了好几天。",
+    "optionExplanations": [
+      "这一项对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。与题干所需的含义不同。",
+      "“犹豫”符合题意：拿不定主意，迟迟不能作出决定。",
+      "这一项对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。与题干所需的含义不同。",
+      "这一项对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3413"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3413-th-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“犹豫”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“犹豫”的含义：\n听说朋友需要帮助，她毫不犹豫地答应了。\n哪项解释与句中用法相符？",
     "options": [
-      "การปฏิบัติจริงโดยนำความคิดหรือความรู้ไปใช้เพื่อหาประสบการณ์หรือทดสอบความเข้าใจ",
-      "ลังเล ตัดสินใจไม่ได้ หรือยังไม่แน่ใจว่าจะทำอย่างไร",
-      "ปรับเปลี่ยนแผน สภาพ หรือจำนวนเดิมให้เหมาะสมยิ่งขึ้น",
-      "ประสิทธิภาพในการทำงานเมื่อเทียบกับเวลาหรือทรัพยากรที่ใช้"
+      "把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+      "拿不定主意，迟迟不能作出决定。",
+      "根据需要改变原有的安排、状态或数量，使之更合适。",
+      "在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。"
     ],
     "answer": 1,
-    "explanation": "“犹豫”：拿不定主意，迟迟不能作出决定。\n其他释义对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n其他释义对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。\n其他释义对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。",
+    "explanation": "答案对应“犹豫”。拿不定主意，迟迟不能作出决定。\n例句：听说朋友需要帮助，她毫不犹豫地答应了。",
+    "optionExplanations": [
+      "这一项对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。与题干所需的含义不同。",
+      "“犹豫”符合题意：拿不定主意，迟迟不能作出决定。",
+      "这一项对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。与题干所需的含义不同。",
+      "这一项对应“效率”：在一定时间或投入下完成工作的效果，常用来比较做事是否省时、省力。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3413"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3470-en",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto master knowledge or a skill; to have a grasp of or control over a situation",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n熟练地了解并能够运用某种知识、技能或方法。",
     "options": [
       "观点",
       "实践",
@@ -5272,48 +6089,65 @@
       "调整"
     ],
     "answer": 2,
-    "explanation": "答案是“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。\n“观点”：一个人对某件事或某个问题所持的看法。\n“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n“调整”：根据需要改变原有的安排、状态或数量，使之更合适。",
+    "explanation": "答案对应“掌握”。熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+    "optionExplanations": [
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。",
+      "这一项对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。与题干所需的含义不同。",
+      "“掌握”符合题意：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+      "这一项对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3470"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3470-en-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“掌握”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“掌握”的意思？",
     "options": [
-      "a view, opinion, or standpoint on a particular issue",
-      "practice: applying ideas or knowledge in real action to gain experience or test understanding",
-      "to master knowledge or a skill; to have a grasp of or control over a situation",
-      "to adjust or modify an existing arrangement, condition, or amount to make it more suitable"
+      "一个人对某件事或某个问题所持的看法。",
+      "把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+      "熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+      "根据需要改变原有的安排、状态或数量，使之更合适。"
     ],
     "answer": 2,
-    "explanation": "“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。\n其他释义对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n其他释义对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。",
+    "explanation": "答案对应“掌握”。熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+    "optionExplanations": [
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。",
+      "这一项对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。与题干所需的含义不同。",
+      "“掌握”符合题意：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+      "这一项对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3470"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3470-th",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nเข้าใจและใช้ความรู้หรือทักษะได้อย่างคล่องแคล่ว หรือรู้และควบคุมสถานการณ์ได้",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n多做实际练习，才能真正（　）这项技能。\n意思提示：熟练地了解并能够运用某种知识、技能或方法。",
     "options": [
       "观点",
       "实践",
@@ -5321,48 +6155,65 @@
       "调整"
     ],
     "answer": 2,
-    "explanation": "答案是“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。\n“观点”：一个人对某件事或某个问题所持的看法。\n“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n“调整”：根据需要改变原有的安排、状态或数量，使之更合适。",
+    "explanation": "答案对应“掌握”。熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。\n例句：多做实际练习，才能真正掌握这项技能。",
+    "optionExplanations": [
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。",
+      "这一项对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。与题干所需的含义不同。",
+      "“掌握”符合题意：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+      "这一项对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3470"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3470-th-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“掌握”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“掌握”的含义：\n老师通过这次小测验了解学生掌握了多少内容。\n哪项解释与句中用法相符？",
     "options": [
-      "ความคิดเห็นหรือมุมมองที่มีต่อเรื่องหรือปัญหาใดปัญหาหนึ่ง",
-      "การปฏิบัติจริงโดยนำความคิดหรือความรู้ไปใช้เพื่อหาประสบการณ์หรือทดสอบความเข้าใจ",
-      "เข้าใจและใช้ความรู้หรือทักษะได้อย่างคล่องแคล่ว หรือรู้และควบคุมสถานการณ์ได้",
-      "ปรับเปลี่ยนแผน สภาพ หรือจำนวนเดิมให้เหมาะสมยิ่งขึ้น"
+      "一个人对某件事或某个问题所持的看法。",
+      "把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+      "熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+      "根据需要改变原有的安排、状态或数量，使之更合适。"
     ],
     "answer": 2,
-    "explanation": "“掌握”：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。\n其他释义对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n其他释义对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。",
+    "explanation": "答案对应“掌握”。熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。\n例句：老师通过这次小测验了解学生掌握了多少内容。",
+    "optionExplanations": [
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。",
+      "这一项对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。与题干所需的含义不同。",
+      "“掌握”符合题意：熟练地了解并能够运用某种知识、技能或方法；也指了解或控制某种情况。",
+      "这一项对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3470"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3508-en",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto formulate or draw up a plan, rule, policy, or standard",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n经过研究和讨论，确定计划、规则、政策等内容。",
     "options": [
       "制定",
       "协调",
@@ -5370,48 +6221,65 @@
       "解决"
     ],
     "answer": 0,
-    "explanation": "答案是“制定”：经过研究和讨论，确定计划、规则、政策等内容。\n“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。\n“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+    "explanation": "答案对应“制定”。经过研究和讨论，确定计划、规则、政策等内容。",
+    "optionExplanations": [
+      "“制定”符合题意：经过研究和讨论，确定计划、规则、政策等内容。",
+      "这一项对应“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。与题干所需的含义不同。",
+      "这一项对应“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。与题干所需的含义不同。",
+      "这一项对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3508"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3508-en-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“制定”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“制定”的意思？",
     "options": [
-      "to formulate or draw up a plan, rule, policy, or standard",
-      "to coordinate people, departments, or activities; harmonious or well matched",
-      "to persist in doing something or stand by a position despite difficulties",
-      "to solve a problem or resolve a difficulty or disagreement"
+      "经过研究和讨论，确定计划、规则、政策等内容。",
+      "使不同的人、部门或事物互相配合；也形容各部分配合得当。",
+      "遇到困难也继续做某件事；或不轻易改变自己的主张。",
+      "通过处理问题或消除矛盾，使事情得到妥善的结果。"
     ],
     "answer": 0,
-    "explanation": "“制定”：经过研究和讨论，确定计划、规则、政策等内容。\n其他释义对应“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n其他释义对应“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。\n其他释义对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+    "explanation": "答案对应“制定”。经过研究和讨论，确定计划、规则、政策等内容。",
+    "optionExplanations": [
+      "“制定”符合题意：经过研究和讨论，确定计划、规则、政策等内容。",
+      "这一项对应“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。与题干所需的含义不同。",
+      "这一项对应“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。与题干所需的含义不同。",
+      "这一项对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3508"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3508-th",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nจัดทำหรือกำหนดแผน กฎ นโยบาย หรือมาตรฐานหลังจากศึกษาและพิจารณาแล้ว",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n复习以前，先根据自己的情况（　）一个学习计划。\n意思提示：经过研究和讨论，确定计划、规则、政策等内容。",
     "options": [
       "制定",
       "协调",
@@ -5419,48 +6287,65 @@
       "解决"
     ],
     "answer": 0,
-    "explanation": "答案是“制定”：经过研究和讨论，确定计划、规则、政策等内容。\n“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。\n“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+    "explanation": "答案对应“制定”。经过研究和讨论，确定计划、规则、政策等内容。\n例句：复习以前，先根据自己的情况制定一个学习计划。",
+    "optionExplanations": [
+      "“制定”符合题意：经过研究和讨论，确定计划、规则、政策等内容。",
+      "这一项对应“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。与题干所需的含义不同。",
+      "这一项对应“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。与题干所需的含义不同。",
+      "这一项对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3508"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3508-th-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“制定”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“制定”的含义：\n有关部门正在制定新的食品安全标准。\n哪项解释与句中用法相符？",
     "options": [
-      "จัดทำหรือกำหนดแผน กฎ นโยบาย หรือมาตรฐานหลังจากศึกษาและพิจารณาแล้ว",
-      "ประสานให้คน หน่วยงาน หรือกิจกรรมทำงานร่วมกัน หรือมีความสอดคล้องกลมกลืน",
-      "ทำสิ่งใดต่อเนื่องแม้มีอุปสรรค หรือยืนหยัดในความคิดเห็นของตน",
-      "แก้ปัญหาหรือข้อขัดแย้งให้ได้ผลที่เหมาะสม"
+      "经过研究和讨论，确定计划、规则、政策等内容。",
+      "使不同的人、部门或事物互相配合；也形容各部分配合得当。",
+      "遇到困难也继续做某件事；或不轻易改变自己的主张。",
+      "通过处理问题或消除矛盾，使事情得到妥善的结果。"
     ],
     "answer": 0,
-    "explanation": "“制定”：经过研究和讨论，确定计划、规则、政策等内容。\n其他释义对应“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n其他释义对应“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。\n其他释义对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。",
+    "explanation": "答案对应“制定”。经过研究和讨论，确定计划、规则、政策等内容。\n例句：有关部门正在制定新的食品安全标准。",
+    "optionExplanations": [
+      "“制定”符合题意：经过研究和讨论，确定计划、规则、政策等内容。",
+      "这一项对应“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。与题干所需的含义不同。",
+      "这一项对应“坚持”：遇到困难也继续做某件事；或不轻易改变自己的主张。与题干所需的含义不同。",
+      "这一项对应“解决”：通过处理问题或消除矛盾，使事情得到妥善的结果。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3508"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3516-en",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto carry out or implement a plan, order, regulation, or decision",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n按照计划、命令、规定或决定去实际行动。",
     "options": [
       "执行",
       "改善",
@@ -5468,48 +6353,65 @@
       "沟通"
     ],
     "answer": 0,
-    "explanation": "答案是“执行”：按照计划、命令、规定或决定去实际行动。\n“改善”：使原来不够好的情况、条件或关系变得更好。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+    "explanation": "答案对应“执行”。按照计划、命令、规定或决定去实际行动。",
+    "optionExplanations": [
+      "“执行”符合题意：按照计划、命令、规定或决定去实际行动。",
+      "这一项对应“改善”：使原来不够好的情况、条件或关系变得更好。与题干所需的含义不同。",
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3516"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3516-en-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“执行”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“执行”的意思？",
     "options": [
-      "to carry out or implement a plan, order, regulation, or decision",
-      "to improve a condition, situation, or relationship",
-      "to contribute effort, knowledge, or resources; a contribution made to a cause or group",
-      "to communicate and exchange information or views to reach mutual understanding"
+      "按照计划、命令、规定或决定去实际行动。",
+      "使原来不够好的情况、条件或关系变得更好。",
+      "为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。",
+      "通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。"
     ],
     "answer": 0,
-    "explanation": "“执行”：按照计划、命令、规定或决定去实际行动。\n其他释义对应“改善”：使原来不够好的情况、条件或关系变得更好。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+    "explanation": "答案对应“执行”。按照计划、命令、规定或决定去实际行动。",
+    "optionExplanations": [
+      "“执行”符合题意：按照计划、命令、规定或决定去实际行动。",
+      "这一项对应“改善”：使原来不够好的情况、条件或关系变得更好。与题干所需的含义不同。",
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3516"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3516-th",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nดำเนินการตามแผน คำสั่ง ข้อกำหนด หรือมติที่ได้กำหนดไว้",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n新规定从下个月一日起正式（　）。\n意思提示：按照计划、命令、规定或决定去实际行动。",
     "options": [
       "执行",
       "改善",
@@ -5517,48 +6419,65 @@
       "沟通"
     ],
     "answer": 0,
-    "explanation": "答案是“执行”：按照计划、命令、规定或决定去实际行动。\n“改善”：使原来不够好的情况、条件或关系变得更好。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+    "explanation": "答案对应“执行”。按照计划、命令、规定或决定去实际行动。\n例句：新规定从下个月一日起正式执行。",
+    "optionExplanations": [
+      "“执行”符合题意：按照计划、命令、规定或决定去实际行动。",
+      "这一项对应“改善”：使原来不够好的情况、条件或关系变得更好。与题干所需的含义不同。",
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3516"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3516-th-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“执行”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“执行”的含义：\n执行这项任务以前，团队必须做好充分准备。\n哪项解释与句中用法相符？",
     "options": [
-      "ดำเนินการตามแผน คำสั่ง ข้อกำหนด หรือมติที่ได้กำหนดไว้",
-      "ปรับปรุงสภาพ สถานการณ์ หรือความสัมพันธ์ให้ดีขึ้น",
-      "อุทิศแรงกาย ความรู้ หรือทรัพยากรให้ส่วนรวมหรือกิจการ และหมายถึงผลงานจากการอุทิศนั้น",
-      "สื่อสารแลกเปลี่ยนข้อมูลหรือความคิดเห็นเพื่อให้เข้าใจกัน"
+      "按照计划、命令、规定或决定去实际行动。",
+      "使原来不够好的情况、条件或关系变得更好。",
+      "为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。",
+      "通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。"
     ],
     "answer": 0,
-    "explanation": "“执行”：按照计划、命令、规定或决定去实际行动。\n其他释义对应“改善”：使原来不够好的情况、条件或关系变得更好。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+    "explanation": "答案对应“执行”。按照计划、命令、规定或决定去实际行动。\n例句：执行这项任务以前，团队必须做好充分准备。",
+    "optionExplanations": [
+      "“执行”符合题意：按照计划、命令、规定或决定去实际行动。",
+      "这一项对应“改善”：使原来不够好的情况、条件或关系变得更好。与题干所需的含义不同。",
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3516"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3557-en",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\ngradually; little by little over time",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n表示情况随着时间一点一点地发生变化。",
     "options": [
       "观点",
       "逐渐",
@@ -5566,48 +6485,65 @@
       "调整"
     ],
     "answer": 1,
-    "explanation": "答案是“逐渐”：表示情况随着时间一点一点地发生变化。\n“观点”：一个人对某件事或某个问题所持的看法。\n“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n“调整”：根据需要改变原有的安排、状态或数量，使之更合适。",
+    "explanation": "答案对应“逐渐”。表示情况随着时间一点一点地发生变化。",
+    "optionExplanations": [
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。",
+      "“逐渐”符合题意：表示情况随着时间一点一点地发生变化。",
+      "这一项对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。与题干所需的含义不同。",
+      "这一项对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3557"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3557-en-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“逐渐”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“逐渐”的意思？",
     "options": [
-      "a view, opinion, or standpoint on a particular issue",
-      "gradually; little by little over time",
-      "practice: applying ideas or knowledge in real action to gain experience or test understanding",
-      "to adjust or modify an existing arrangement, condition, or amount to make it more suitable"
+      "一个人对某件事或某个问题所持的看法。",
+      "表示情况随着时间一点一点地发生变化。",
+      "把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+      "根据需要改变原有的安排、状态或数量，使之更合适。"
     ],
     "answer": 1,
-    "explanation": "“逐渐”：表示情况随着时间一点一点地发生变化。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。\n其他释义对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n其他释义对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。",
+    "explanation": "答案对应“逐渐”。表示情况随着时间一点一点地发生变化。",
+    "optionExplanations": [
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。",
+      "“逐渐”符合题意：表示情况随着时间一点一点地发生变化。",
+      "这一项对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。与题干所需的含义不同。",
+      "这一项对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3557"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3557-th",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nค่อย ๆ เปลี่ยนแปลงไปทีละน้อยตามเวลา",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n住了几个月以后，我（　）适应了这里的生活。\n意思提示：表示情况随着时间一点一点地发生变化。",
     "options": [
       "观点",
       "逐渐",
@@ -5615,48 +6551,65 @@
       "调整"
     ],
     "answer": 1,
-    "explanation": "答案是“逐渐”：表示情况随着时间一点一点地发生变化。\n“观点”：一个人对某件事或某个问题所持的看法。\n“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n“调整”：根据需要改变原有的安排、状态或数量，使之更合适。",
+    "explanation": "答案对应“逐渐”。表示情况随着时间一点一点地发生变化。\n例句：住了几个月以后，我逐渐适应了这里的生活。",
+    "optionExplanations": [
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。",
+      "“逐渐”符合题意：表示情况随着时间一点一点地发生变化。",
+      "这一项对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。与题干所需的含义不同。",
+      "这一项对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3557"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-3557-th-reverse",
     "level": 5,
     "type": "vocabulary",
-    "prompt": "请选择“逐渐”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“逐渐”的含义：\n雨停了，天空逐渐亮了起来。\n哪项解释与句中用法相符？",
     "options": [
-      "ความคิดเห็นหรือมุมมองที่มีต่อเรื่องหรือปัญหาใดปัญหาหนึ่ง",
-      "ค่อย ๆ เปลี่ยนแปลงไปทีละน้อยตามเวลา",
-      "การปฏิบัติจริงโดยนำความคิดหรือความรู้ไปใช้เพื่อหาประสบการณ์หรือทดสอบความเข้าใจ",
-      "ปรับเปลี่ยนแผน สภาพ หรือจำนวนเดิมให้เหมาะสมยิ่งขึ้น"
+      "一个人对某件事或某个问题所持的看法。",
+      "表示情况随着时间一点一点地发生变化。",
+      "把想法或知识用于实际行动，并通过行动获得经验或检验认识。",
+      "根据需要改变原有的安排、状态或数量，使之更合适。"
     ],
     "answer": 1,
-    "explanation": "“逐渐”：表示情况随着时间一点一点地发生变化。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。\n其他释义对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。\n其他释义对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。",
+    "explanation": "答案对应“逐渐”。表示情况随着时间一点一点地发生变化。\n例句：雨停了，天空逐渐亮了起来。",
+    "optionExplanations": [
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。",
+      "“逐渐”符合题意：表示情况随着时间一点一点地发生变化。",
+      "这一项对应“实践”：把想法或知识用于实际行动，并通过行动获得经验或检验认识。与题干所需的含义不同。",
+      "这一项对应“调整”：根据需要改变原有的安排、状态或数量，使之更合适。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-3557"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 5
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 5,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-4972-en",
     "level": 6,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto safeguard rights, relationships, or order; to maintain equipment or a system",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n保护某种权利、关系或秩序，使其不受损害。",
     "options": [
       "维护",
       "贡献",
@@ -5664,48 +6617,65 @@
       "观点"
     ],
     "answer": 0,
-    "explanation": "答案是“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“观点”：一个人对某件事或某个问题所持的看法。",
+    "explanation": "答案对应“维护”。保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+    "optionExplanations": [
+      "“维护”符合题意：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。",
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-4972"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 6
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 6,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-4972-en-reverse",
     "level": 6,
     "type": "vocabulary",
-    "prompt": "请选择“维护”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“维护”的意思？",
     "options": [
-      "to safeguard rights, relationships, or order; to maintain equipment or a system",
-      "to contribute effort, knowledge, or resources; a contribution made to a cause or group",
-      "to communicate and exchange information or views to reach mutual understanding",
-      "a view, opinion, or standpoint on a particular issue"
+      "保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+      "为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。",
+      "通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+      "一个人对某件事或某个问题所持的看法。"
     ],
     "answer": 0,
-    "explanation": "“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。",
+    "explanation": "答案对应“维护”。保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+    "optionExplanations": [
+      "“维护”符合题意：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。",
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-4972"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 6
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 6,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-4972-th",
     "level": 6,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nปกป้องสิทธิ ความสัมพันธ์ หรือระเบียบ และหมายถึงการบำรุงรักษาอุปกรณ์หรือระบบให้ใช้งานได้ตามปกติ",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n消费者可以通过合法途径（　）自己的权益。\n意思提示：保护某种权利、关系或秩序，使其不受损害。",
     "options": [
       "维护",
       "贡献",
@@ -5713,48 +6683,65 @@
       "观点"
     ],
     "answer": 0,
-    "explanation": "答案是“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。\n“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n“观点”：一个人对某件事或某个问题所持的看法。",
+    "explanation": "答案对应“维护”。保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。\n例句：消费者可以通过合法途径维护自己的权益。",
+    "optionExplanations": [
+      "“维护”符合题意：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。",
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-4972"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 6
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 6,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-4972-th-reverse",
     "level": 6,
     "type": "vocabulary",
-    "prompt": "请选择“维护”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“维护”的含义：\n比赛结束后，工作人员留在现场维护秩序。\n哪项解释与句中用法相符？",
     "options": [
-      "ปกป้องสิทธิ ความสัมพันธ์ หรือระเบียบ และหมายถึงการบำรุงรักษาอุปกรณ์หรือระบบให้ใช้งานได้ตามปกติ",
-      "อุทิศแรงกาย ความรู้ หรือทรัพยากรให้ส่วนรวมหรือกิจการ และหมายถึงผลงานจากการอุทิศนั้น",
-      "สื่อสารแลกเปลี่ยนข้อมูลหรือความคิดเห็นเพื่อให้เข้าใจกัน",
-      "ความคิดเห็นหรือมุมมองที่มีต่อเรื่องหรือปัญหาใดปัญหาหนึ่ง"
+      "保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+      "为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。",
+      "通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。",
+      "一个人对某件事或某个问题所持的看法。"
     ],
     "answer": 0,
-    "explanation": "“维护”：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。\n其他释义对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。\n其他释义对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。\n其他释义对应“观点”：一个人对某件事或某个问题所持的看法。",
+    "explanation": "答案对应“维护”。保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。\n例句：比赛结束后，工作人员留在现场维护秩序。",
+    "optionExplanations": [
+      "“维护”符合题意：保护某种权利、关系或秩序，使其不受损害；也指保养设备，使其正常运行。",
+      "这一项对应“贡献”：为集体或事业付出自己的力量、知识或财物；也指这种付出带来的成果。与题干所需的含义不同。",
+      "这一项对应“沟通”：通过交换信息和意见，让双方互相了解。也可指使原本不相通的地方相连。与题干所需的含义不同。",
+      "这一项对应“观点”：一个人对某件事或某个问题所持的看法。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-4972"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 6
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 6,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-5048-en",
     "level": 6,
     "type": "vocabulary",
-    "prompt": "请选择符合以下英文释义的中文词语：\nto coordinate people, departments, or activities; harmonious or well matched",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据中文解释，选择对应的词语：\n使不同的人、部门或事物互相配合。",
     "options": [
       "协调",
       "负责",
@@ -5762,48 +6749,65 @@
       "适合"
     ],
     "answer": 0,
-    "explanation": "答案是“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "explanation": "答案对应“协调”。使不同的人、部门或事物互相配合；也形容各部分配合得当。",
+    "optionExplanations": [
+      "“协调”符合题意：使不同的人、部门或事物互相配合；也形容各部分配合得当。",
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。",
+      "这一项对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。与题干所需的含义不同。",
+      "这一项对应“适合”：与某个人、用途或情况相配，符合有关条件。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-5048"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "wordLevel": 6
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "definition-to-word",
+      "wordLevel": 6,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-5048-en-reverse",
     "level": 6,
     "type": "vocabulary",
-    "prompt": "请选择“协调”最准确的英文释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "下面哪一项最准确地解释了“协调”的意思？",
     "options": [
-      "to coordinate people, departments, or activities; harmonious or well matched",
-      "to be responsible for or in charge of something; conscientious and responsible",
-      "active, enthusiastic, or proactive; positive in effect or significance",
-      "to suit or be suitable for a person, purpose, or situation"
+      "使不同的人、部门或事物互相配合；也形容各部分配合得当。",
+      "担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+      "态度主动、努力向上；也形容某种作用或结果具有正面意义。",
+      "与某个人、用途或情况相配，符合有关条件。"
     ],
     "answer": 0,
-    "explanation": "“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n其他释义对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n其他释义对应“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "explanation": "答案对应“协调”。使不同的人、部门或事物互相配合；也形容各部分配合得当。",
+    "optionExplanations": [
+      "“协调”符合题意：使不同的人、部门或事物互相配合；也形容各部分配合得当。",
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。",
+      "这一项对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。与题干所需的含义不同。",
+      "这一项对应“适合”：与某个人、用途或情况相配，符合有关条件。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-5048"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "en",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 6
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "word-to-definition",
+      "wordLevel": 6,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-5048-th",
     "level": 6,
     "type": "vocabulary",
-    "prompt": "请选择符合以下泰语释义的中文词语：\nประสานให้คน หน่วยงาน หรือกิจกรรมทำงานร่วมกัน หรือมีความสอดคล้องกลมกลืน",
+    "skill": "中文释义与语境选词",
+    "prompt": "根据句子和中文意思提示，选择适合填入括号的词语。\n项目经理负责（　）设计部门和施工团队的工作。\n意思提示：使不同的人、部门或事物互相配合。",
     "options": [
       "协调",
       "负责",
@@ -5811,41 +6815,57 @@
       "适合"
     ],
     "answer": 0,
-    "explanation": "答案是“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "explanation": "答案对应“协调”。使不同的人、部门或事物互相配合；也形容各部分配合得当。\n例句：项目经理负责协调设计部门和施工团队的工作。",
+    "optionExplanations": [
+      "“协调”符合题意：使不同的人、部门或事物互相配合；也形容各部分配合得当。",
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。",
+      "这一项对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。与题干所需的含义不同。",
+      "这一项对应“适合”：与某个人、用途或情况相配，符合有关条件。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-5048"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "wordLevel": 6
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "context-to-word",
+      "wordLevel": 6,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   },
   {
     "id": "practice-v-5048-th-reverse",
     "level": 6,
     "type": "vocabulary",
-    "prompt": "请选择“协调”最准确的泰语释义：",
+    "skill": "中文词义与例句理解",
+    "prompt": "结合例句，理解“协调”的含义：\n大家的时间不一致，还需要进一步协调。\n哪项解释与句中用法相符？",
     "options": [
-      "ประสานให้คน หน่วยงาน หรือกิจกรรมทำงานร่วมกัน หรือมีความสอดคล้องกลมกลืน",
-      "รับผิดชอบหรือดูแลงานใดงานหนึ่ง และใช้บรรยายคนที่ทำงานอย่างรับผิดชอบ",
-      "กระตือรือร้นและลงมือทำอย่างตั้งใจ หรือมีผลและความหมายในทางบวก",
-      "เหมาะสมกับบุคคล จุดประสงค์ หรือสถานการณ์"
+      "使不同的人、部门或事物互相配合；也形容各部分配合得当。",
+      "担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。",
+      "态度主动、努力向上；也形容某种作用或结果具有正面意义。",
+      "与某个人、用途或情况相配，符合有关条件。"
     ],
     "answer": 0,
-    "explanation": "“协调”：使不同的人、部门或事物互相配合；也形容各部分配合得当。\n其他释义对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。\n其他释义对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。\n其他释义对应“适合”：与某个人、用途或情况相配，符合有关条件。",
+    "explanation": "答案对应“协调”。使不同的人、部门或事物互相配合；也形容各部分配合得当。\n例句：大家的时间不一致，还需要进一步协调。",
+    "optionExplanations": [
+      "“协调”符合题意：使不同的人、部门或事物互相配合；也形容各部分配合得当。",
+      "这一项对应“负责”：担任某项工作或管理某件事情；也形容做事认真，愿意承担责任。与题干所需的含义不同。",
+      "这一项对应“积极”：态度主动、努力向上；也形容某种作用或结果具有正面意义。与题干所需的含义不同。",
+      "这一项对应“适合”：与某个人、用途或情况相配，符合有关条件。与题干所需的含义不同。"
+    ],
     "relatedIds": [
       "v-5048"
     ],
     "sourceKind": "original",
-    "generatedBy": "authored-gloss-choice-v1",
+    "generatedBy": "authored-chinese-practice-v2",
     "source": {
-      "kind": "authored-gloss",
-      "language": "th",
-      "direction": "Chinese-to-meaning",
-      "wordLevel": 6
+      "kind": "authored-chinese-practice",
+      "language": "zh",
+      "direction": "example-to-definition",
+      "wordLevel": 6,
+      "version": "hsk-practice-zh-2026-12-06"
     }
   }
 ]

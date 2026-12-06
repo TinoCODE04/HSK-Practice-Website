@@ -1,5 +1,6 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { simplifyLearningContent } from "../lib/chinese.ts";
+import { loadPracticeContent } from "./practice-data.mjs";
 import {
   loadGrammarContent,
   GRAMMAR_CONTENT_VERSION,
@@ -13,7 +14,7 @@ const raw = await read("vocabulary"),
   extra = await read("enrichment"),
   grammar = grammarContent.grammar,
   characters = await read("characters"),
-  questions = await read("questions");
+  questions = await loadPracticeContent();
 const rows = raw.map((v) =>
   simplifyLearningContent({
     ...v,
@@ -88,7 +89,7 @@ await writeFile(
 const lines = [
   "# 内容覆盖与待办",
   "",
-  `内部内容版本：${report.catalogVersion}。统计日期：2026-12-04。`,
+  `内部内容版本：${report.catalogVersion}。统计日期：${new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Shanghai" }).format(new Date())}。`,
   "",
   "词目范围完整。以下“结构齐全”只表示三语释义、至少3个不同三语例句及搭配有值，**不代表语言审核完成**。开放词典释义、语料例句和机器译文均保留待校对状态。",
   "",
@@ -106,7 +107,7 @@ const lines = [
   `- 尚有 ${gaps.length} 个词至少缺少一项必要内容。逐词待办见 data/content-gaps.json。`,
   "- 专业语言复核完成数目前为0；30个完整原创词条也标记为辅助学习草稿。",
   `- 89个语法主题分为391个具体教学用法，每项至少3个不同语境的中英泰例句，共${grammarContent.stats.reduce((n, s) => n + s.examples, 0)}句。范围依据大纲正文304–311页，讲解、例句、译文为未专业复核的学习草稿。主题数和用法数不是官方考试题数。详见 grammar-coverage.md。`,
-  `- ${questions.length}道分项练习含52道编写/官方样题、89道语法判断及120道基于原创释义的中英泰双向词义选择题。词义选择覆盖30个原创词条；并未覆盖所有词汇、阅读题型的充足训练量。`,
+  `- ${questions.length}道全中文分项练习含原有52道编写/官方样题、89道语法判断、120道中文释义选词／词语释义／语境填词／例句理解题，以及108道新增语境、搭配、语法、选句、阅读和排序原创题（各级36题）。新增选择题及中文词义题均有逐项说明，目标词已按累计大纲核对并关联原词条。120道中文词义练习覆盖30个原创词条；题库仍需持续增加，不能视作全词库或整套模拟的完整训练量。`,
   "- 三个等级共6个写作任务；真实图片保留来源。没有完整音频材料，听力模拟与整套模拟考试未启用。",
   "",
   "## 后续内容工作",

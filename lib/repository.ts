@@ -8,7 +8,10 @@ import type {
   Exam,
   Grammar,
   GrammarSummary,
+  Idiom,
+  IdiomSummary,
   Question,
+  QuestionSummary,
   Scope,
   Vocabulary,
   VocabularySummary,
@@ -109,6 +112,27 @@ export async function grammarRowDetail(
     null
   );
 }
+async function queryIdiomIndex(
+  q: string,
+  limit: number,
+): Promise<IdiomSummary[]> {
+  const search = toSimplified(normalizeSearch(q)).replace(/[\\%_]/g, "\\$&");
+  const { rows } = await getPool().query(
+    `SELECT id,term,pinyin,category,body->>'definition' AS definition,sort_order AS "order" FROM idioms WHERE ($1='' OR search_text LIKE $2 ESCAPE '\\') ORDER BY sort_order,id LIMIT $3`,
+    [search, `%${search}%`, limit],
+  );
+  return rows;
+}
+export async function idiomIndex(q = ""): Promise<IdiomSummary[]> {
+  return queryIdiomIndex(q, 2000);
+}
+export async function idiomDetail(id: string): Promise<Idiom | null> {
+  const { rows } = await getPool().query(
+    "SELECT body FROM idioms WHERE id=$1",
+    [id],
+  );
+  return rows[0]?.body ?? null;
+}
 export async function characterList(
   level: number,
   scope: Scope,
@@ -136,6 +160,23 @@ export async function questionList(
   );
   return r.rows.map((r) => r.body);
 }
+export async function questionIndex(
+  level: number,
+  ids?: string[],
+): Promise<QuestionSummary[]> {
+  const result = await getPool().query(
+    "SELECT id, level, type, body->>'sourceKind' AS source_kind, COALESCE(body->'relatedIds','[]'::jsonb) AS related_ids, body->>'skill' AS skill FROM questions WHERE ($2::text[] IS NULL AND level=$1) OR id=ANY($2::text[]) ORDER BY id",
+    [level, ids?.slice(0, 2000) ?? null],
+  );
+  return result.rows.map((row) => ({
+    id: row.id,
+    level: row.level,
+    type: row.type,
+    sourceKind: row.source_kind,
+    relatedIds: row.related_ids,
+    ...(row.skill ? { skill: row.skill } : {}),
+  }));
+}
 export async function questionsByIds(ids: string[]): Promise<Question[]> {
   if (!ids.length) return [];
   const r = await getPool().query(
@@ -145,9 +186,9 @@ export async function questionsByIds(ids: string[]): Promise<Question[]> {
   return r.rows.map((r) => r.body);
 }
 export async function globalSearch(query: string) {
-  if (!query.trim()) return { vocabulary: [], grammar: [] };
+  if (!query.trim()) return { vocabulary: [], grammar: [], idioms: [] };
   const search = `%${toSimplified(normalizeSearch(query)).replace(/[\\%_]/g, "\\$&")}%`;
-  const [v, g] = await Promise.all([
+  const [v, g, i] = await Promise.all([
     getPool().query(
       "SELECT id,level,word,pinyin,COALESCE(body->>'en','') AS en,COALESCE(body->>'th','') AS th FROM vocabulary WHERE search_text LIKE $1 ESCAPE '\\' ORDER BY (word=$2) DESC,source_number LIMIT 80",
       [search, toSimplified(query.trim())],
@@ -155,8 +196,9 @@ export async function globalSearch(query: string) {
     Promise.all([4, 5, 6].map((level) => grammarRowIndex(level, query))).then(
       (rows) => rows.flat().slice(0, 40),
     ),
+    queryIdiomIndex(query, 40),
   ]);
-  return { vocabulary: v.rows, grammar: g };
+  return { vocabulary: v.rows, grammar: g, idioms: i };
 }
 export async function relatedContent(ids: string[]) {
   const selected = ids.slice(0, 60);

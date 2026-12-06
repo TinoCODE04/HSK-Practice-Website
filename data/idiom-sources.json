@@ -1,0 +1,160 @@
+{
+  "version": "common-idioms-2026-12-06",
+  "checkedAt": "2026-12-06",
+  "policy": "词目供选材核对；解释、用法提示和使用例句为本站原创。未证实的词目不标为历年真题或高频考点。旧版官方样卷中的出现含干扰选项，不代表正确答案或新版等级。",
+  "sources": [
+    {
+      "id": "chinese-boost-user-idioms-pdf",
+      "title": "Chinese Boost：Idioms and proverbs Chinese vocabulary: Intermediate (HSK 4–6)",
+      "path": "D:/Downloads/idioms-and-proverbs-intermediate-chinese-vocabulary-list.pdf",
+      "pdfPageCount": 2,
+      "sha256": "f5d775d52bc799703d865296561deaac6b720da56a63b6f3a6cc7ca3752e30a3",
+      "license": "CC BY-SA 4.0（原文件声明）",
+      "role": "用户提供的学习选材参考；未复制其释义或例句",
+      "relation": "selection-reference",
+      "termsByPage": {
+        "1": ["马马虎虎", "自言自语", "百闻不如一见", "熟能生巧", "三心二意"],
+        "2": [
+          "不见不散",
+          "万事开头难",
+          "失败是成功之母",
+          "一模一样",
+          "众所周知",
+          "一帆风顺",
+          "人山人海",
+          "衣食住行",
+          "话里有话",
+          "言外之意"
+        ]
+      },
+      "excluded": [
+        "谚语",
+        "名句",
+        "比喻",
+        "形容",
+        "成语",
+        "方言",
+        "典故",
+        "格言",
+        "出处",
+        "含义"
+      ],
+      "note": "原文件25个词目中15个为本模块选用表达，10个为相关普通词汇；保留惯用语和谚语的类型区别。"
+    },
+    {
+      "id": "official-hsk6-legacy-sample",
+      "title": "汉考国际官网旧版HSK六级样卷",
+      "url": "https://www.chinesetest.cn/userfiles/file/HSK6.pdf",
+      "role": "可查证的旧版官方样题出现记录",
+      "relation": "sample-option",
+      "termsByPage": {
+        "11": [
+          "众所周知",
+          "实事求是",
+          "众说纷纭",
+          "大相径庭",
+          "五花八门",
+          "自相矛盾",
+          "七嘴八舌",
+          "不相上下"
+        ],
+        "12": ["根深蒂固"]
+      },
+      "locators": {
+        "11": "阅读第65题选项（含干扰项）",
+        "12": "阅读第68题C选项（含干扰项）"
+      },
+      "note": "旧版考试资料，仅说明词语曾出现在公开样卷选项，不证明高频、正确答案或HSK3.0等级。"
+    },
+    {
+      "id": "hskstory-common-idioms-reference",
+      "title": "HSKStory：HSK 3.0 Chengyu List",
+      "url": "https://hskstory.com/guides/hsk-30-chengyu-list",
+      "publishedUpdatedAt": "2026-10-10",
+      "relation": "selection-reference",
+      "role": "第三方词目参考；以用户大纲词库另行核对",
+      "terms": [
+        "一路顺风",
+        "丰富多彩",
+        "五颜六色",
+        "酸甜苦辣",
+        "一帆风顺",
+        "一模一样",
+        "人山人海",
+        "众所周知",
+        "千家万户",
+        "多才多艺",
+        "大吃一惊",
+        "家家户户",
+        "成千上万",
+        "自言自语",
+        "衣食住行"
+      ],
+      "note": "只核对名称，不复制文章释义和例句；第三方等级标注不作为官方依据。"
+    },
+    {
+      "id": "studocu-common-idioms-preview",
+      "title": "Studocu：THÀNH NGỮ HSK HAY THI 公开预览",
+      "url": "https://www.studocu.vn/vn/document/quang-tri-town-high-school/english-gramar/thanh-ngu-hsk-hay-thi/108683595",
+      "relation": "selection-reference",
+      "role": "用户分享的第三方选材参考，仅读取公开预览",
+      "terms": [
+        "爱不释手",
+        "不可思议",
+        "不相上下",
+        "层出不穷",
+        "称心如意",
+        "从容不迫",
+        "当务之急",
+        "得不偿失",
+        "得天独厚",
+        "丢三落四",
+        "东张西望",
+        "各抒己见",
+        "根深蒂固",
+        "供不应求",
+        "画蛇添足",
+        "恍然大悟",
+        "急功近利",
+        "急于求成",
+        "家喻户晓",
+        "见多识广",
+        "见义勇为",
+        "竭尽全力",
+        "津津有味",
+        "精打细算"
+      ],
+      "note": "未获得完整文档；标题中的常考不作为官方考试证据。"
+    },
+    {
+      "id": "studocu-100-idioms-preview",
+      "title": "Studocu：100成语公开预览",
+      "url": "https://www.studocu.vn/vn/document/truong-dai-hoc-thuong-mai/tieng-trung-thuong-mai/100-%E6%88%90%E8%AF%AD-100-cau-thanh-ngu-tieng-trung-hsk5/121117022",
+      "relation": "selection-reference",
+      "role": "用户分享的第三方选材参考，仅读取公开预览",
+      "terms": [
+        "画蛇添足",
+        "井底之蛙",
+        "对牛弹琴",
+        "亡羊补牢",
+        "事半功倍",
+        "画龙点睛",
+        "掩耳盗铃",
+        "自相矛盾",
+        "狐假虎威",
+        "一箭双雕",
+        "画饼充饥",
+        "盲人摸象",
+        "纸上谈兵"
+      ],
+      "note": "未获得完整文档；不是官方真题集，不复制原释义和例句。"
+    },
+    {
+      "id": "common-idiom-curation",
+      "title": "本站常用成语学习补充与原创讲解",
+      "relation": "learning-supplement",
+      "role": "补充日常、学习、工作中常见表达；解释与全部例句原创",
+      "note": "统一展示，不给补充词目编造HSK等级或考试频率；例句为真实语境风格的原创例句，并非真题、新闻或文学原文引句。"
+    }
+  ]
+}

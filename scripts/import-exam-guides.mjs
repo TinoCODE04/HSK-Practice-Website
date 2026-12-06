@@ -1,13 +1,12 @@
 import pg from "pg";
-import { readFile, mkdir, writeFile } from "node:fs/promises";
+import { mkdir, writeFile } from "node:fs/promises";
 import { loadExamContent } from "./exam-data.mjs";
+import { loadPracticeContent } from "./practice-data.mjs";
 import { simplifyLearningContent } from "../lib/chinese.ts";
 
 const exams = (await loadExamContent()).map(simplifyLearningContent);
 const adaptedIds = new Set(["q4-016", "q4-017", "q6-015"]);
-const questions = JSON.parse(
-  await readFile(new URL("../data/questions.json", import.meta.url), "utf8"),
-)
+const questions = (await loadPracticeContent())
   .filter((q) => adaptedIds.has(q.id))
   .map(simplifyLearningContent);
 const client = new pg.Client({ connectionString: process.env.DATABASE_URL });
@@ -42,9 +41,10 @@ try {
       [exam.level, JSON.stringify(exam)],
     );
   for (const q of questions)
-    await client.query("UPDATE questions SET body=$2 WHERE id=$1", [
+    await client.query("UPDATE questions SET body=$2,type=$3 WHERE id=$1", [
       q.id,
       JSON.stringify(q),
+      q.type,
     ]);
   await client.query("COMMIT");
   console.log(

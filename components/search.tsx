@@ -1,6 +1,7 @@
 "use client";
 import { useSearchParams, useRouter } from "next/navigation";
 import { useCatalog } from "@/hooks/use-catalog";
+import type { IdiomSummary } from "@/lib/types";
 import { useStudy } from "./study-provider";
 import { WordText } from "./study-parts";
 import {
@@ -19,6 +20,7 @@ type SearchResults = {
     th: string;
   }[];
   grammar: { id: string; level: number; title: string; pattern: string }[];
+  idioms: IdiomSummary[];
 };
 export function SearchPage() {
   const params = useSearchParams(),
@@ -46,7 +48,7 @@ export function SearchPage() {
         title="全站搜索"
         description={
           query
-            ? `“${query}” · 检索一至六级词汇与四至六级语法`
+            ? `“${query}” · 检索一至六级词汇、四至六级语法与通用成语`
             : "在页面顶部输入汉字、拼音、英文或泰语关键词"
         }
       />
@@ -59,7 +61,9 @@ export function SearchPage() {
         <DataError message={results.error} retry={results.retry} />
       ) : results.loading ? (
         <LoadingBlock />
-      ) : !results.data?.vocabulary.length && !results.data?.grammar.length ? (
+      ) : !results.data?.vocabulary.length &&
+        !results.data?.grammar.length &&
+        !results.data?.idioms?.length ? (
         <EmptyBlock />
       ) : (
         <>
@@ -94,6 +98,23 @@ export function SearchPage() {
                 <strong>{g.title}</strong>{" "}
                 <span className="source-label">HSK{g.level}</span>
                 <p>{g.pattern}</p>
+              </button>
+            ))}
+          </section>
+          <section className="search-section">
+            <h2>成语 · {results.data?.idioms?.length ?? 0}</h2>
+            {results.data?.idioms?.map((idiom) => (
+              <button
+                key={idiom.id}
+                className="search-result w-full text-left"
+                onClick={() =>
+                  router.push(`/idioms?id=${encodeURIComponent(idiom.id)}`)
+                }
+              >
+                <strong>{idiom.term}</strong>{" "}
+                <span className="pinyin">{idiom.pinyin}</span>{" "}
+                <span className="source-label">通用 · {idiom.category}</span>
+                <p>{idiom.definition}</p>
               </button>
             ))}
           </section>

@@ -1,0 +1,3198 @@
+[
+  {
+    "id": "exercise4-001",
+    "level": 4,
+    "type": "cloze",
+    "skill": "时间与安排",
+    "prompt": "出发前请再（　）一下护照有没有带，别到了机场才发现忘了。",
+    "options": [
+      "参观",
+      "邀请",
+      "表演",
+      "检查"
+    ],
+    "answer": 3,
+    "explanation": "出发前核实证件是否齐全，应用“检查”。",
+    "optionExplanations": [
+      "参观的对象是场所，不能参观是否带护照。",
+      "邀请通常接人或参加某活动，不接此处的疑问内容。",
+      "表演指展示节目，和核实证件无关。",
+      "出发前核实证件是否齐全，应用“检查”。"
+    ],
+    "relatedIds": [
+      "v-0693"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-002",
+    "level": 4,
+    "type": "cloze",
+    "skill": "生活语境",
+    "prompt": "这件外套的号码不（　），袖子太长了，我想换小一号的。",
+    "options": [
+      "热闹",
+      "及时",
+      "合适",
+      "准确"
+    ],
+    "answer": 2,
+    "explanation": "袖子太长说明尺码不适合，所以选“合适”。",
+    "optionExplanations": [
+      "热闹形容场面或气氛，与尺码无关。",
+      "及时强调在需要的时候完成，与大小无关。",
+      "袖子太长说明尺码不适合，所以选“合适”。",
+      "准确强调信息或判断正确，不用来说明衣服大小适不适合。"
+    ],
+    "relatedIds": [
+      "v-0669"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-003",
+    "level": 4,
+    "type": "cloze",
+    "skill": "变化与结果",
+    "prompt": "老师讲得很清楚，我终于（　）这道题为什么要这样做了。",
+    "options": [
+      "修理",
+      "明白",
+      "通知",
+      "举行"
+    ],
+    "answer": 1,
+    "explanation": "“明白……为什么……”表示理解原因，“终于”强调理解的结果。",
+    "optionExplanations": [
+      "修理用于坏了的物品，不表示理解。",
+      "“明白……为什么……”表示理解原因，“终于”强调理解的结果。",
+      "通知是把消息告诉别人，不能表示自己理解原因。",
+      "举行搭配活动或会议，不能搭配题目原因。"
+    ],
+    "relatedIds": [
+      "v-0771"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-004",
+    "level": 4,
+    "type": "cloze",
+    "skill": "工作任务",
+    "prompt": "会议改到三楼了，请你（　）其他同事，让他们别走错地方。",
+    "options": [
+      "通知",
+      "回答",
+      "商量",
+      "告别"
+    ],
+    "answer": 0,
+    "explanation": "“通知其他同事”是把已经确定的会议信息告诉他们。",
+    "optionExplanations": [
+      "“通知其他同事”是把已经确定的会议信息告诉他们。",
+      "回答是回应问题，这里是主动传达变动。",
+      "商量表示共同讨论，不直接以“其他同事”作此处宾语。",
+      "告别表示离别，不能表示告诉他人会议变动。"
+    ],
+    "relatedIds": [
+      "v-1750"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-005",
+    "level": 4,
+    "type": "cloze",
+    "skill": "数量与费用",
+    "prompt": "这张学生卡能打八折，比原价（　）了二十元。",
+    "options": [
+      "丰富",
+      "严格",
+      "热情",
+      "便宜"
+    ],
+    "answer": 3,
+    "explanation": "“比原价便宜了二十元”说明价格减少的具体数量。",
+    "optionExplanations": [
+      "丰富形容内容或数量充足，不能表示费用降低。",
+      "严格形容要求，和价格差无关。",
+      "热情形容态度，不能说明少花多少钱。",
+      "“比原价便宜了二十元”说明价格减少的具体数量。"
+    ],
+    "relatedIds": [
+      "v-0157"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-006",
+    "level": 4,
+    "type": "cloze",
+    "skill": "出行与方向",
+    "prompt": "请在下一站下车，从人行横道（　）马路，对面就是医院。",
+    "options": [
+      "沿着",
+      "离开",
+      "过",
+      "超过"
+    ],
+    "answer": 2,
+    "explanation": "“从人行横道过马路”表示从道路一侧到另一侧，和“对面”相呼应。",
+    "optionExplanations": [
+      "沿着马路是顺路行走，不能说明到达对面。",
+      "离开不表示从马路一边走到另一边。",
+      "“从人行横道过马路”表示从道路一侧到另一侧，和“对面”相呼应。",
+      "超过表示走到前方或超出数量，不表示横过道路。"
+    ],
+    "relatedIds": [
+      "v-0348"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-007",
+    "level": 4,
+    "type": "cloze",
+    "skill": "学习态度",
+    "prompt": "虽然只差一分没有通过，但他没有（　），而是认真准备下一次考试。",
+    "options": [
+      "出现",
+      "放弃",
+      "同意",
+      "打扰"
+    ],
+    "answer": 1,
+    "explanation": "后文继续准备，说明他没有停止努力，即“没有放弃”。",
+    "optionExplanations": [
+      "出现表示产生或来到，不能和后半句形成放弃与坚持的对照。",
+      "后文继续准备，说明他没有停止努力，即“没有放弃”。",
+      "同意需要意见或提议作对象，不能体现失败后的坚持。",
+      "打扰指影响别人，和是否继续备考无关。"
+    ],
+    "relatedIds": [
+      "v-1192"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-008",
+    "level": 4,
+    "type": "cloze",
+    "skill": "服务沟通",
+    "prompt": "周末包间很紧张，我们已经打电话把房间提前（　）好了，不用担心没有位置。",
+    "options": [
+      "订",
+      "借",
+      "排",
+      "换"
+    ],
+    "answer": 0,
+    "explanation": "“提前订好房间”说明已经预留位置，不是换房或借用物品。",
+    "optionExplanations": [
+      "“提前订好房间”说明已经预留位置，不是换房或借用物品。",
+      "餐厅付费预留房间通常用订，不是暂借物品的借。",
+      "排好通常指排列或安排顺序，不表示向餐厅预留包间。",
+      "换表示用另一间替代，题目没有原来已有房间的背景。"
+    ],
+    "relatedIds": [
+      "v-1158"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-009",
+    "level": 4,
+    "type": "collocation",
+    "skill": "动宾搭配",
+    "prompt": "请（　）申请表，再把它交到服务台。",
+    "options": [
+      "参加",
+      "发生",
+      "保持",
+      "填写"
+    ],
+    "answer": 3,
+    "explanation": "“填写申请表”表示按表格要求写入资料。",
+    "optionExplanations": [
+      "参加搭配活动或组织，不能参加申请表。",
+      "发生用于事件，不搭配申请表作宾语。",
+      "保持表示让状态持续，不表示把信息写入表格。",
+      "“填写申请表”表示按表格要求写入资料。"
+    ],
+    "relatedIds": [
+      "v-1727"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-010",
+    "level": 4,
+    "type": "collocation",
+    "skill": "生活搭配",
+    "prompt": "为了（　）身体，他每天步行半小时，周末还会游泳。",
+    "options": [
+      "检查",
+      "恢复",
+      "锻炼",
+      "照顾"
+    ],
+    "answer": 2,
+    "explanation": "步行和游泳都是运动，所以用“锻炼身体”概括这些活动。",
+    "optionExplanations": [
+      "检查身体是体检，步行和游泳不是检查动作。",
+      "恢复身体通常需说明恢复健康或状态，此处目的在日常运动。",
+      "步行和游泳都是运动，所以用“锻炼身体”概括这些活动。",
+      "照顾身体是一般关怀，步行游泳的具体活动用锻炼概括最准确。"
+    ],
+    "relatedIds": [
+      "v-0608"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-011",
+    "level": 4,
+    "type": "collocation",
+    "skill": "学习搭配",
+    "prompt": "她认真听取老师的（　），修改了作文的开头。",
+    "options": [
+      "味道",
+      "建议",
+      "温度",
+      "距离"
+    ],
+    "answer": 1,
+    "explanation": "“听取建议”是接受并考虑意见，后文修改作文与之对应。",
+    "optionExplanations": [
+      "味道不能与“听取”形成这一搭配。",
+      "“听取建议”是接受并考虑意见，后文修改作文与之对应。",
+      "温度是冷热程度，不能听取温度后改作文。",
+      "距离指空间或差距，不是可听取的意见。"
+    ],
+    "relatedIds": [
+      "v-1343"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-012",
+    "level": 4,
+    "type": "collocation",
+    "skill": "工作搭配",
+    "prompt": "请大家（　）安全，上下楼梯不要拥挤。",
+    "options": [
+      "注意",
+      "接受",
+      "符合",
+      "制造"
+    ],
+    "answer": 0,
+    "explanation": "“注意安全”是提醒人小心，后文不要拥挤说明具体要求。",
+    "optionExplanations": [
+      "“注意安全”是提醒人小心，后文不要拥挤说明具体要求。",
+      "接受搭配建议、邀请等，不与安全构成提醒人小心的表达。",
+      "符合通常搭配安全要求，不能直接表示上下楼梯要小心。",
+      "制造表示生产或造成，不表示关注自身安全。"
+    ],
+    "relatedIds": [
+      "v-0988"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-013",
+    "level": 4,
+    "type": "collocation",
+    "skill": "时间搭配",
+    "prompt": "这个问题比较复杂，我们还需要（　）一些时间讨论。",
+    "options": [
+      "借",
+      "装",
+      "洗",
+      "花"
+    ],
+    "answer": 3,
+    "explanation": "“花时间做某事”表示为某事投入时间。",
+    "optionExplanations": [
+      "借时间不是此处表示投入时间的常规搭配。",
+      "装搭配容器或物品，不能表示投入讨论时间。",
+      "洗不能与时间构成这一表达。",
+      "“花时间做某事”表示为某事投入时间。"
+    ],
+    "relatedIds": [
+      "v-0358"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-014",
+    "level": 4,
+    "type": "collocation",
+    "skill": "交流搭配",
+    "prompt": "如果你有不同的看法，可以（　）自己的意见。",
+    "options": [
+      "修好",
+      "搬走",
+      "提出",
+      "关上"
+    ],
+    "answer": 2,
+    "explanation": "“提出意见”表示把自己的看法表达出来。",
+    "optionExplanations": [
+      "修好用于坏物品，不能表示说出看法。",
+      "搬走用于可以移动的事物，不能搭配意见。",
+      "“提出意见”表示把自己的看法表达出来。",
+      "关上用于门窗等，不能搭配意见。"
+    ],
+    "relatedIds": [
+      "v-1729"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-015",
+    "level": 4,
+    "type": "grammar",
+    "skill": "把字句",
+    "prompt": "选择语序最自然的一句。",
+    "options": [
+      "请把门口的箱子到楼上搬去。",
+      "请把门口的箱子搬到楼上去。",
+      "请把搬到楼上去门口的箱子。",
+      "请门口把的箱子搬到楼上去。"
+    ],
+    "answer": 1,
+    "explanation": "把字句先交代被处理的“门口的箱子”，再说明动作及结果位置。",
+    "optionExplanations": [
+      "这里应说“搬到楼上去”，表示动作及到达位置。",
+      "把字句先交代被处理的“门口的箱子”，再说明动作及结果位置。",
+      "把后的宾语应在动词前，不能放到句尾。",
+      "把的位置破坏了“门口的箱子”这个名词短语。"
+    ],
+    "relatedIds": [
+      "g4-025"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-016",
+    "level": 4,
+    "type": "grammar",
+    "skill": "让步关系",
+    "prompt": "（　）路上很堵，他（　）按时到了。",
+    "options": [
+      "虽然／但是",
+      "因为／所以",
+      "只要／就",
+      "一边／一边"
+    ],
+    "answer": 0,
+    "explanation": "“虽然……但是……”表示不利条件没有改变按时到达的结果。",
+    "optionExplanations": [
+      "“虽然……但是……”表示不利条件没有改变按时到达的结果。",
+      "堵车与按时到达不是这里要表达的因果关系。",
+      "原句叙述已经发生的事实，不是充分条件。",
+      "堵车不是他同时做的两个动作之一。"
+    ],
+    "relatedIds": [
+      "g4-030"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-017",
+    "level": 4,
+    "type": "grammar",
+    "skill": "条件关系",
+    "prompt": "（　）带上学生证，（　）能享受学生票价。",
+    "options": [
+      "虽然／但是",
+      "不仅／而且",
+      "既然／那么",
+      "只有／才"
+    ],
+    "answer": 3,
+    "explanation": "“只有……才……”把带学生证作为享受学生价的必要条件。",
+    "optionExplanations": [
+      "这里表达享受优惠所需的条件，不是转折。",
+      "不是两方面的递进说明。",
+      "尚未确认对方带证，不能把它当作既定事实。",
+      "“只有……才……”把带学生证作为享受学生价的必要条件。"
+    ],
+    "relatedIds": [
+      "g4-031"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-018",
+    "level": 4,
+    "type": "grammar",
+    "skill": "动作频率",
+    "prompt": "我还没听清，请你（　）说一遍。",
+    "options": [
+      "已经",
+      "曾经",
+      "再",
+      "又"
+    ],
+    "answer": 2,
+    "explanation": "尚未进行的重复动作使用“再”，如“请再说一遍”。",
+    "optionExplanations": [
+      "已经说明完成，与请求再说不符。",
+      "曾经说明过去经历，不能修饰这里的请求。",
+      "尚未进行的重复动作使用“再”，如“请再说一遍”。",
+      "表示请求将来再做一次，通常用再，不用叙述已重复发生的又。"
+    ],
+    "relatedIds": [
+      "g4-007"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-019",
+    "level": 4,
+    "type": "grammar",
+    "skill": "比较句",
+    "prompt": "这条路比那条路（　）两公里。",
+    "options": [
+      "短地",
+      "短",
+      "很短",
+      "短得"
+    ],
+    "answer": 1,
+    "explanation": "“比……短两公里”用形容词直接接差量补语。",
+    "optionExplanations": [
+      "地通常连接状语和动词，不能连接形容词与差量。",
+      "“比……短两公里”用形容词直接接差量补语。",
+      "有明确差量的比字句不在形容词前加很。",
+      "此处应直接接数量差，不用短得。"
+    ],
+    "relatedIds": [
+      "g4-027"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-020",
+    "level": 4,
+    "type": "grammar",
+    "skill": "时间够不够",
+    "prompt": "离发车还有半小时，现在出门（　）。",
+    "options": [
+      "来得及",
+      "来不及了才",
+      "得来及",
+      "及得来"
+    ],
+    "answer": 0,
+    "explanation": "“来得及”表示时间足够完成动作，结构为“来＋得＋及”。",
+    "optionExplanations": [
+      "“来得及”表示时间足够完成动作，结构为“来＋得＋及”。",
+      "这个组合既改变语义，又不能独立作此处谓语。",
+      "“来得及”的词序不能改成得来及。",
+      "“来得及”是固定的可能表达，不能倒置。"
+    ],
+    "relatedIds": [
+      "g4-016"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-021",
+    "level": 4,
+    "type": "grammar",
+    "skill": "双重否定",
+    "prompt": "“这里的每一份材料都不能不检查。”意思是：",
+    "options": [
+      "任何材料都不用检查。",
+      "只检查一份就够了。",
+      "想检查哪一份都可以。",
+      "每一份材料都必须检查。"
+    ],
+    "answer": 3,
+    "explanation": "“不能不”通过双重否定表达必须，“每一份”说明没有例外。",
+    "optionExplanations": [
+      "“不能不”是必须，并非不用。",
+      "“每一份”要求全部检查，不是一份。",
+      "原句表达必要性，不是自由选择。",
+      "“不能不”通过双重否定表达必须，“每一份”说明没有例外。"
+    ],
+    "relatedIds": [
+      "g4-027"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-022",
+    "level": 4,
+    "type": "grammar",
+    "skill": "目的关系",
+    "prompt": "他把声音放轻，是（　）不吵醒正在睡觉的孩子。",
+    "options": [
+      "除了",
+      "按照",
+      "为了",
+      "由于"
+    ],
+    "answer": 2,
+    "explanation": "避免吵醒孩子是放轻声音的目的，用“为了”。",
+    "optionExplanations": [
+      "除了表示排除或补充，不表示目的。",
+      "按照引出依据，不搭配此处的避免结果。",
+      "避免吵醒孩子是放轻声音的目的，用“为了”。",
+      "由于引出原因，后面不接此处尚未发生的目的。"
+    ],
+    "relatedIds": [
+      "g4-032"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-023",
+    "level": 4,
+    "type": "sentence_cloze",
+    "skill": "时间顺序",
+    "prompt": "选择最适合填入文中空白处的一句。",
+    "options": [
+      "这本书的封面是蓝色的。",
+      "接着，她提交了预约申请。",
+      "最后，她把读完的书还回去了。",
+      "她从来不去图书馆。"
+    ],
+    "answer": 1,
+    "explanation": "先选书，再预约，收到通知后取书，事件顺序清楚。",
+    "optionExplanations": [
+      "封面颜色不能衔接选书、预约和取书的办事顺序。",
+      "先选书，再预约，收到通知后取书，事件顺序清楚。",
+      "还书发生在借书之后，不能放在取书通知之前。",
+      "与后文收到短信后去馆取书相冲突。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "小林先在网上选好了要借的书。（　）收到可以取书的短信后，她才去了图书馆。"
+  },
+  {
+    "id": "exercise4-024",
+    "level": 4,
+    "type": "sentence_cloze",
+    "skill": "转折衔接",
+    "prompt": "选择最适合填入文中空白处的一句。",
+    "options": [
+      "可是价格比我的预算高了不少。",
+      "所以我已经把它穿回家了。",
+      "而且它完全不需要花钱。",
+      "因为鞋盒放在门口。"
+    ],
+    "answer": 0,
+    "explanation": "前文喜欢鞋子，后文暂时不买，中间需要价格过高这一转折理由。",
+    "optionExplanations": [
+      "前文喜欢鞋子，后文暂时不买，中间需要价格过高这一转折理由。",
+      "已经买下与后文等打折再买矛盾。",
+      "免费与等待打折的理由不一致。",
+      "鞋盒位置不能说明推迟购买的决定。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "这双鞋我很喜欢，穿着也舒服。（　）我决定等打折的时候再买。"
+  },
+  {
+    "id": "exercise4-025",
+    "level": 4,
+    "type": "sentence_cloze",
+    "skill": "因果衔接",
+    "prompt": "选择最适合填入文中空白处的一句。",
+    "options": [
+      "郊外的风景一直很漂亮。",
+      "大家早就到了郊外。",
+      "电影院去年重新装修过。",
+      "因为天气预报说会有大雨。"
+    ],
+    "answer": 3,
+    "explanation": "大雨解释取消户外活动，也让留校看电影成为合理替代。",
+    "optionExplanations": [
+      "风景漂亮不构成取消郊游的原因。",
+      "与留在学校的替代安排不连贯。",
+      "与取消郊游及学校内安排缺少联系。",
+      "大雨解释取消户外活动，也让留校看电影成为合理替代。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "周末的郊游取消了。（　）老师建议大家留在学校看电影。"
+  },
+  {
+    "id": "exercise4-026",
+    "level": 4,
+    "type": "sentence_cloze",
+    "skill": "指代衔接",
+    "prompt": "选择最适合填入文中空白处的一句。",
+    "options": [
+      "我明天准备把伞送给他。",
+      "我从来没有买过伞。",
+      "请他今天下班前把伞还给我。",
+      "请他以后都不用还了。"
+    ],
+    "answer": 2,
+    "explanation": "“这样”指今天收回伞，才使明天能够再次使用。",
+    "optionExplanations": [
+      "赠送与自己明天仍要使用的安排不吻合。",
+      "与前文拥有并借出那把伞冲突。",
+      "“这样”指今天收回伞，才使明天能够再次使用。",
+      "不归还就不能保证明天使用。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "我把那把红色的伞借给了同事。（　）这样我明天出门还能用。"
+  },
+  {
+    "id": "exercise4-027",
+    "level": 4,
+    "type": "sentence_cloze",
+    "skill": "说明与例子",
+    "prompt": "选择最适合填入文中空白处的一句。",
+    "options": [
+      "昨天的午饭有点咸。",
+      "比如学到“预订”，我会写一句订餐厅的话。",
+      "我只记住纸上有多少个词。",
+      "我从来不看这些词是什么意思。"
+    ],
+    "answer": 1,
+    "explanation": "以“预订”的造句作例子，具体说明前文的学习方法。",
+    "optionExplanations": [
+      "与新词学习的方法没有衔接。",
+      "以“预订”的造句作例子，具体说明前文的学习方法。",
+      "数词量不能示范造句或帮助理解用法。",
+      "不理解意思与前文主动造句的方法不连贯。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "学习新词时，我会试着用它造句。（　）这样就更容易记住它的用法。"
+  },
+  {
+    "id": "exercise4-028",
+    "level": 4,
+    "type": "sentence_cloze",
+    "skill": "建议与结果",
+    "prompt": "选择最适合填入文中空白处的一句。",
+    "options": [
+      "每个箱子上都有文字和图片说明。",
+      "所有箱子都被搬走了。",
+      "箱子只允许工作人员打开。",
+      "附近的一家书店关门了。"
+    ],
+    "answer": 0,
+    "explanation": "文字和图片帮助居民分清类别，衔接后文的方便。",
+    "optionExplanations": [
+      "文字和图片帮助居民分清类别，衔接后文的方便。",
+      "箱子已搬走与后文分类投放方便矛盾。",
+      "居民不能使用便不能推出大家扔垃圾方便。",
+      "书店与分清垃圾类别无关。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "社区新装了垃圾分类箱。（　）大家分清以后，扔垃圾就方便多了。"
+  },
+  {
+    "id": "exercise4-029",
+    "level": 4,
+    "type": "reading",
+    "skill": "理解信息与推断",
+    "prompt": "原定周二上游泳课的同学应当怎么做？",
+    "options": [
+      "周二到健身房上游泳课。",
+      "重新报名后才能上课。",
+      "等维修结束后再决定是否联系前台。",
+      "周四同一时间去上课。"
+    ],
+    "answer": 3,
+    "explanation": "通知直接说明周二的课程改到周四同一时间。",
+    "optionExplanations": [
+      "健身房开放并不表示游泳课转移到健身房。",
+      "通知明确说明不必重新报名。",
+      "不能周四上课的同学须在本周五前联系。",
+      "通知直接说明周二的课程改到周四同一时间。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "学校游泳馆下周一至周三维修，暂停开放。原来在周二上课的同学改到周四同一时间上课，不必重新报名。如果周四不能来，请在本周五前联系前台调整。维修期间，健身房照常开放。"
+  },
+  {
+    "id": "exercise4-030",
+    "level": 4,
+    "type": "reading",
+    "skill": "理解信息与推断",
+    "prompt": "谁需要在本周五前联系前台？",
+    "options": [
+      "想去健身房的所有人。",
+      "负责维修游泳馆的工人。",
+      "周四不能参加补课的同学。",
+      "所有已经报名的同学。"
+    ],
+    "answer": 2,
+    "explanation": "“如果周四不能来”限定了需要提前联系的人。",
+    "optionExplanations": [
+      "健身房照常开放，通知未要求使用者联系。",
+      "联系要求针对调整课程的同学，不是工人。",
+      "“如果周四不能来”限定了需要提前联系的人。",
+      "只要求周四不能来的同学联系，不是所有人。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "学校游泳馆下周一至周三维修，暂停开放。原来在周二上课的同学改到周四同一时间上课，不必重新报名。如果周四不能来，请在本周五前联系前台调整。维修期间，健身房照常开放。"
+  },
+  {
+    "id": "exercise4-031",
+    "level": 4,
+    "type": "reading",
+    "skill": "理解信息与推断",
+    "prompt": "小赵为什么开始骑车上班？",
+    "options": [
+      "他想参加自行车比赛。",
+      "搬家后公司离家近了。",
+      "公交车已经停开了。",
+      "公司要求所有员工骑车。"
+    ],
+    "answer": 1,
+    "explanation": "开始骑车前提是搬家后离公司只有两公里。",
+    "optionExplanations": [
+      "文中谈的是通勤和活动，没有比赛计划。",
+      "开始骑车前提是搬家后离公司只有两公里。",
+      "文中下雨仍坐公交，说明公交并未停开。",
+      "文中没有公司作出这种要求的信息。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "小赵以前上班总坐公交车。搬家以后，公司离家只有两公里，他开始骑自行车。下雨时他仍然坐公交，因为路上比较滑。他说，骑车不一定每天都能节省时间，但能让自己多活动，精神也比以前好。"
+  },
+  {
+    "id": "exercise4-032",
+    "level": 4,
+    "type": "reading",
+    "skill": "理解信息与推断",
+    "prompt": "小赵认为骑车带来的好处是什么？",
+    "options": [
+      "增加活动，精神更好。",
+      "每天都比公交快。",
+      "下雨时路上更安全。",
+      "不用再考虑天气。"
+    ],
+    "answer": 0,
+    "explanation": "文末明确把更多活动和更好的精神状态作为好处。",
+    "optionExplanations": [
+      "文末明确把更多活动和更好的精神状态作为好处。",
+      "原文特别说明不一定每天都节省时间。",
+      "路滑正是他雨天不骑车的原因。",
+      "他根据下雨与否选择交通工具，仍需考虑天气。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "小赵以前上班总坐公交车。搬家以后，公司离家只有两公里，他开始骑自行车。下雨时他仍然坐公交，因为路上比较滑。他说，骑车不一定每天都能节省时间，但能让自己多活动，精神也比以前好。"
+  },
+  {
+    "id": "exercise4-033",
+    "level": 4,
+    "type": "reading",
+    "skill": "理解信息与推断",
+    "prompt": "买家为什么对书桌有意见？",
+    "options": [
+      "书桌的颜色与约定不同。",
+      "小周拒绝让买家看桌子。",
+      "桌子已经卖给了别人。",
+      "划痕没有在照片中清楚展示。"
+    ],
+    "answer": 3,
+    "explanation": "买家发现划痕后认为照片没有说明清楚，这是争议原因。",
+    "optionExplanations": [
+      "文中提到的是划痕，没有颜色争议。",
+      "买家已经来取并查看桌子，不存在拒绝查看。",
+      "双方仍在商量价格，未说卖给其他人。",
+      "买家发现划痕后认为照片没有说明清楚，这是争议原因。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "小周在二手平台出售一张书桌，照片拍得很漂亮。买家来取桌子时发现一条划痕，觉得照片没有说明清楚。小周向对方道歉，重新商量了价格。此后，他每次出售旧物都会拍下有损坏的地方，并写明具体情况。"
+  },
+  {
+    "id": "exercise4-034",
+    "level": 4,
+    "type": "reading",
+    "skill": "理解信息与推断",
+    "prompt": "这次经历让小周作出了什么改变？",
+    "options": [
+      "只拍物品最漂亮的角度。",
+      "不再与买家商量价格。",
+      "出售旧物时主动说明损坏。",
+      "再也不出售任何旧物。"
+    ],
+    "answer": 2,
+    "explanation": "最后一句说明他开始拍损坏处、写明具体情况。",
+    "optionExplanations": [
+      "此后会拍损坏处，正好相反。",
+      "文中没有作出这种决定。",
+      "最后一句说明他开始拍损坏处、写明具体情况。",
+      "文中“每次出售”说明他仍然出售旧物。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "小周在二手平台出售一张书桌，照片拍得很漂亮。买家来取桌子时发现一条划痕，觉得照片没有说明清楚。小周向对方道歉，重新商量了价格。此后，他每次出售旧物都会拍下有损坏的地方，并写明具体情况。"
+  },
+  {
+    "id": "exercise4-035",
+    "level": 4,
+    "type": "sentence_ordering",
+    "skill": "句子语序",
+    "prompt": "把词语排成一句自然的请求。",
+    "options": [
+      "把填写好的表格",
+      "交给",
+      "请你",
+      "前台的工作人员"
+    ],
+    "answer": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "explanation": "请你＋把填写好的表格＋交给＋前台的工作人员。把后接处理对象，“交给”后接接收者。",
+    "relatedIds": [
+      "g4-025"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise4-036",
+    "level": 4,
+    "type": "sentence_ordering",
+    "skill": "句子语序",
+    "prompt": "把词语排成一个完整的条件句。",
+    "options": [
+      "就能看到入口",
+      "走到路口",
+      "只要你",
+      "向右转"
+    ],
+    "answer": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "explanation": "只要你＋走到路口＋向右转＋就能看到入口。“只要”引出条件，“就”引出结果。",
+    "relatedIds": [
+      "g4-031"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-001",
+    "level": 5,
+    "type": "cloze",
+    "skill": "副词与情境",
+    "prompt": "考虑到不少游客刚开始学中文，讲解员会（　）用简单的词语，避免太难的表达。",
+    "options": [
+      "从未",
+      "一向不",
+      "尽量",
+      "尚未"
+    ],
+    "answer": 2,
+    "explanation": "“尽量”表示在可能范围内努力做到，与为了听懂而减少难词的语境相符。",
+    "optionExplanations": [
+      "从未是否定过去经历，与主动采用简单词语的安排矛盾。",
+      "一向不表示长期否定，与后半句避免难词的目的相反。",
+      "“尽量”表示在可能范围内努力做到，与为了听懂而减少难词的语境相符。",
+      "尚未表示到现在没有完成，不表达在能力范围内努力做到。"
+    ],
+    "relatedIds": [
+      "v-2607"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-002",
+    "level": 5,
+    "type": "cloze",
+    "skill": "决策语境",
+    "prompt": "这份调查只采访了五个人，样本太少，还不能据此作出可靠的（　）。",
+    "options": [
+      "纪律",
+      "结论",
+      "手续",
+      "场面"
+    ],
+    "answer": 1,
+    "explanation": "调查证据能否支持的最终判断是“结论”，常说作出结论。",
+    "optionExplanations": [
+      "纪律指共同遵守的规则，不是此处的研究判断。",
+      "调查证据能否支持的最终判断是“结论”，常说作出结论。",
+      "手续是办事程序，不是调查推得的判断。",
+      "场面指情景，不能从调查作出场面。"
+    ],
+    "relatedIds": [
+      "v-2579"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-003",
+    "level": 5,
+    "type": "cloze",
+    "skill": "合作与沟通",
+    "prompt": "双方对交货时间意见不同，通过反复（　）表达各自的需要，最后达成了一致。",
+    "options": [
+      "沟通",
+      "通知",
+      "批准",
+      "宣布"
+    ],
+    "answer": 0,
+    "explanation": "“沟通”突出双方交流信息、表达需要，便于解决分歧。",
+    "optionExplanations": [
+      "“沟通”突出双方交流信息、表达需要，便于解决分歧。",
+      "通知是单向传达已确定事项，不突出双方交流需要。",
+      "批准是上级同意请求，双方在平等协商而非审批。",
+      "宣布是公开传达决定，不是达成一致前的相互交流。"
+    ],
+    "relatedIds": [
+      "v-2421"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-004",
+    "level": 5,
+    "type": "cloze",
+    "skill": "信息核实",
+    "prompt": "这张截图没有注明日期，转发前应先（　）信息是否仍然有效。",
+    "options": [
+      "承认",
+      "承担",
+      "采用",
+      "确认"
+    ],
+    "answer": 3,
+    "explanation": "“确认……是否……”表示检查并弄清信息的实际状态。",
+    "optionExplanations": [
+      "承认表示认可事实或自己的行为，不等于查验有效性。",
+      "承担接责任或任务，不能接是否有效的疑问内容。",
+      "采用是选择使用，转发前还应先判断信息有效性。",
+      "“确认……是否……”表示检查并弄清信息的实际状态。"
+    ],
+    "relatedIds": [
+      "v-2905"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-005",
+    "level": 5,
+    "type": "cloze",
+    "skill": "计划与执行",
+    "prompt": "原方案成本过高，团队决定先做小范围试验，再根据结果（　）计划。",
+    "options": [
+      "招待",
+      "庆祝",
+      "调整",
+      "排队"
+    ],
+    "answer": 2,
+    "explanation": "根据试验结果改变计划的内容或安排，应用“调整”。",
+    "optionExplanations": [
+      "招待的对象通常是客人，不是计划。",
+      "庆祝用于值得高兴的事件，不表示修改方案。",
+      "根据试验结果改变计划的内容或安排，应用“调整”。",
+      "排队表示人依次排列，不能支配计划。"
+    ],
+    "relatedIds": [
+      "v-3125"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-006",
+    "level": 5,
+    "type": "cloze",
+    "skill": "正式表达",
+    "prompt": "展览面向公众免费开放，目的是让更多人（　）本地的历史文化。",
+    "options": [
+      "轮流",
+      "了解",
+      "承认",
+      "批准"
+    ],
+    "answer": 1,
+    "explanation": "展览帮助公众获得相关知识，即“了解”本地历史文化。",
+    "optionExplanations": [
+      "轮流是副词，不能在此支配历史文化作宾语。",
+      "展览帮助公众获得相关知识，即“了解”本地历史文化。",
+      "承认是肯定事实或身份，不等于获取历史文化知识。",
+      "批准是上级同意请求，公众不是来批准历史文化的。"
+    ],
+    "relatedIds": [
+      "v-0753"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-007",
+    "level": 5,
+    "type": "cloze",
+    "skill": "行动与结果",
+    "prompt": "合作遇到问题时，双方愿意坦诚交流，是因为多年来建立了相互（　）。",
+    "options": [
+      "信任",
+      "怀疑",
+      "误会",
+      "责备"
+    ],
+    "answer": 0,
+    "explanation": "信任使双方愿意坦诚表达，也能支持长期合作。",
+    "optionExplanations": [
+      "信任使双方愿意坦诚表达，也能支持长期合作。",
+      "怀疑会妨碍坦诚交流，与长期合作的积极原因不符。",
+      "误会是理解错误，不是愿意坦诚合作的有利基础。",
+      "责备是指责对方，不能表达相互相信的基础。"
+    ],
+    "relatedIds": [
+      "v-3291"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-008",
+    "level": 5,
+    "type": "cloze",
+    "skill": "情境判断",
+    "prompt": "她提前半小时出门，就是想减少交通意外对考试安排的（　）。",
+    "options": [
+      "预测",
+      "建议",
+      "说明",
+      "影响"
+    ],
+    "answer": 3,
+    "explanation": "“对……的影响”说明一件事对另一件事产生的作用。",
+    "optionExplanations": [
+      "预测是对未来作判断，不是意外对安排产生的作用。",
+      "建议是人提出的意见，意外不会对安排提出建议。",
+      "说明是解释内容，不表示意外改变安排的作用。",
+      "“对……的影响”说明一件事对另一件事产生的作用。"
+    ],
+    "relatedIds": [
+      "v-0929"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-009",
+    "level": 5,
+    "type": "collocation",
+    "skill": "论证搭配",
+    "prompt": "作者通过三个具体事例（　）了自己的观点。",
+    "options": [
+      "接待",
+      "驾驶",
+      "说明",
+      "履行"
+    ],
+    "answer": 2,
+    "explanation": "用具体事例把观点解释清楚，可以说“说明观点”。",
+    "optionExplanations": [
+      "接待的对象是来访者，不是观点。",
+      "驾驶搭配车辆等，不表示解释观点。",
+      "用具体事例把观点解释清楚，可以说“说明观点”。",
+      "履行搭配义务、承诺，不搭配观点。"
+    ],
+    "relatedIds": [
+      "v-1698"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-010",
+    "level": 5,
+    "type": "collocation",
+    "skill": "组织搭配",
+    "prompt": "开会前，请先（　）各部门已经写好的意见，统一交给主持人。",
+    "options": [
+      "发布",
+      "收集",
+      "批准",
+      "争论"
+    ],
+    "answer": 1,
+    "explanation": "“收集意见”指把分散的意见集中起来，便于统一提交。",
+    "optionExplanations": [
+      "发布是向外公开，题目先要把已写好的意见集中起来。",
+      "“收集意见”指把分散的意见集中起来，便于统一提交。",
+      "批准是同意请求，不是收齐各部门意见。",
+      "争论意见通常用就某事争论，且不表示把材料集中。"
+    ],
+    "relatedIds": [
+      "v-3048"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-011",
+    "level": 5,
+    "type": "collocation",
+    "skill": "责任搭配",
+    "prompt": "发现产品存在问题后，公司主动（　）责任。",
+    "options": [
+      "承担",
+      "享受",
+      "参观",
+      "浏览"
+    ],
+    "answer": 0,
+    "explanation": "“承担责任”表示接受并履行自己应负的责任。",
+    "optionExplanations": [
+      "“承担责任”表示接受并履行自己应负的责任。",
+      "享受搭配服务、待遇，不适合责任。",
+      "参观搭配地点，不表示接受责任。",
+      "浏览搭配网页、资料，不搭配责任。"
+    ],
+    "relatedIds": [
+      "v-2132"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-012",
+    "level": 5,
+    "type": "collocation",
+    "skill": "学习搭配",
+    "prompt": "写完初稿后，她又（　）了文章的结构。",
+    "options": [
+      "存款",
+      "洗涤",
+      "购买",
+      "修改"
+    ],
+    "answer": 3,
+    "explanation": "对已写内容重新调整，用“修改文章的结构”。",
+    "optionExplanations": [
+      "存款指把钱存入银行，不能搭配结构。",
+      "洗涤用于清洁，不能搭配文章结构。",
+      "购买无法表达对已有文章结构的调整。",
+      "对已写内容重新调整，用“修改文章的结构”。"
+    ],
+    "relatedIds": [
+      "v-3299"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-013",
+    "level": 5,
+    "type": "collocation",
+    "skill": "问题处理",
+    "prompt": "对于读者提出的具体问题，工作人员应该耐心（　），而不是回避。",
+    "options": [
+      "提出",
+      "产生",
+      "回答",
+      "保留"
+    ],
+    "answer": 2,
+    "explanation": "“回答问题”表示对别人的提问作出回应，和回避形成对照。",
+    "optionExplanations": [
+      "问题已由读者提出，工作人员需要回答，不是再提出疑问。",
+      "产生疑问是有了问题，不表示回应读者。",
+      "“回答问题”表示对别人的提问作出回应，和回避形成对照。",
+      "保留疑问让问题继续存在，与耐心回答的目标不同。"
+    ],
+    "relatedIds": [
+      "v-0682"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-014",
+    "level": 5,
+    "type": "collocation",
+    "skill": "合作搭配",
+    "prompt": "双方已就条款达成一致，通过签字盖章正式（　）了合作协议。",
+    "options": [
+      "履行",
+      "签订",
+      "违反",
+      "讨论"
+    ],
+    "answer": 1,
+    "explanation": "“签订协议”指通过签字等形式正式确立约定；履行是之后执行。",
+    "optionExplanations": [
+      "履行指按已有协议执行，签字盖章是订立协议。",
+      "“签订协议”指通过签字等形式正式确立约定；履行是之后执行。",
+      "违反是没有按约定执行，和正式达成协议不同。",
+      "条款已达成一致，签字盖章不是继续讨论。"
+    ],
+    "relatedIds": [
+      "v-2855"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-015",
+    "level": 5,
+    "type": "grammar",
+    "skill": "起点与持续",
+    "prompt": "选择时间关系和语序都正确的一句。",
+    "options": [
+      "自新制度实施以来，办事速度明显提高了。",
+      "自新制度明天实施以来，速度已经提高了。",
+      "新制度以来自实施，办事速度提高了。",
+      "以来新制度实施自，速度提高了。"
+    ],
+    "answer": 0,
+    "explanation": "“自＋过去事件＋以来”说明从该事件发生直到现在的变化。",
+    "optionExplanations": [
+      "“自＋过去事件＋以来”说明从该事件发生直到现在的变化。",
+      "“以来”从过去起点延续到现在，不能以明天为已发生起点。",
+      "“自……以来”的两部分必须包围时间或事件起点。",
+      "介词和方位成分的位置颠倒，不能构成起点表达。"
+    ],
+    "relatedIds": [
+      "g5-013"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-016",
+    "level": 5,
+    "type": "grammar",
+    "skill": "意外结果",
+    "prompt": "他本来以为申请会被拒绝，没想到（　）通过了。",
+    "options": [
+      "反正",
+      "从而",
+      "逐渐",
+      "居然"
+    ],
+    "answer": 3,
+    "explanation": "“没想到”提示与原预期相反，“居然”表示惊讶。",
+    "optionExplanations": [
+      "反正表示无论怎样结果相同，不表示意外。",
+      "从而引出前因导致的结果，不突出与预期相反。",
+      "通过申请在这里是一个结果，不是逐步发展的过程。",
+      "“没想到”提示与原预期相反，“居然”表示惊讶。"
+    ],
+    "relatedIds": [
+      "g5-008"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-017",
+    "level": 5,
+    "type": "grammar",
+    "skill": "触发条件",
+    "prompt": "系统（　）检测到异常，（　）会立即停止运行。",
+    "options": [
+      "与其／不如",
+      "一边／一边",
+      "一旦／就",
+      "不但／而且"
+    ],
+    "answer": 2,
+    "explanation": "“一旦……就……”说明条件出现后立即触发后项。",
+    "optionExplanations": [
+      "原句不是比较两种选择的优劣。",
+      "停止与检测之间是触发关系，不是同时进行两个动作。",
+      "“一旦……就……”说明条件出现后立即触发后项。",
+      "不是两方面的递进说明，而是触发条件与结果。"
+    ],
+    "relatedIds": [
+      "g5-026"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-018",
+    "level": 5,
+    "type": "grammar",
+    "skill": "必要条件",
+    "prompt": "（　）确认所有数据都已备份，（　）可以删除旧文件。",
+    "options": [
+      "不是／而是",
+      "只有／才",
+      "无论／都",
+      "尽管／仍然"
+    ],
+    "answer": 1,
+    "explanation": "删除旧文件以完成备份为必要前提，所以用“只有……才……”。",
+    "optionExplanations": [
+      "原句不是纠正某个判断，而是规定前提。",
+      "删除旧文件以完成备份为必要前提，所以用“只有……才……”。",
+      "确认备份是限制条件，并非无论是否备份都能删除。",
+      "这里没有承认不利事实后的转折。"
+    ],
+    "relatedIds": [
+      "g5-028"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-019",
+    "level": 5,
+    "type": "grammar",
+    "skill": "让步条件",
+    "prompt": "（　）只剩最后一天，我们（　）要把计划认真完成。",
+    "options": [
+      "哪怕／也",
+      "因为／才",
+      "一旦／便",
+      "或者／或者"
+    ],
+    "answer": 0,
+    "explanation": "“哪怕……也……”表示即使条件不利，决定也不改变。",
+    "optionExplanations": [
+      "“哪怕……也……”表示即使条件不利，决定也不改变。",
+      "剩最后一天不是这里强调的唯一动机。",
+      "原句强调困难条件下仍坚持，不是触发反应。",
+      "并不存在两个可供选择的方案。"
+    ],
+    "relatedIds": [
+      "g5-027"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-020",
+    "level": 5,
+    "type": "grammar",
+    "skill": "目的关系",
+    "prompt": "图书馆增设了夜间自助还书口，为的是（　）。",
+    "options": [
+      "由于读者已经还完了所有书",
+      "尽管读者住得很远",
+      "自从读者搬家以来",
+      "方便白天没有时间的读者"
+    ],
+    "answer": 3,
+    "explanation": "“为的是”后面说明安排想达到的目标，此处是方便特定读者。",
+    "optionExplanations": [
+      "为的是后面需要目的，不能接由于引出的原因。",
+      "尽管引出让步条件，不能直接充当这个目的。",
+      "自从以来说明时间范围，不是增设还书口的目的。",
+      "“为的是”后面说明安排想达到的目标，此处是方便特定读者。"
+    ],
+    "relatedIds": [
+      "g5-028"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-021",
+    "level": 5,
+    "type": "grammar",
+    "skill": "趋向补语状态义",
+    "prompt": "讨论还没结束，我们继续谈（　），看看能不能找到共同点。",
+    "options": [
+      "出来",
+      "上来",
+      "下去",
+      "回来"
+    ],
+    "answer": 2,
+    "explanation": "“谈下去”中的下去表示动作持续，和继续相呼应。",
+    "optionExplanations": [
+      "出来可表示结果显现，不与继续构成此处延续义。",
+      "上来不能在此表达谈话继续的状态。",
+      "“谈下去”中的下去表示动作持续，和继续相呼应。",
+      "回来强调返回原位置或恢复，不能表示这里的继续。"
+    ],
+    "relatedIds": [
+      "g5-021"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-022",
+    "level": 5,
+    "type": "grammar",
+    "skill": "相反结果",
+    "prompt": "“他没有因失败而停下，反而更努力了。”最恰当的理解是：",
+    "options": [
+      "他努力是因为从来没有失败。",
+      "失败后更努力，与可能退缩的预期相反。",
+      "失败导致他完全失去了动力。",
+      "他在失败之前就停止了学习。"
+    ],
+    "answer": 1,
+    "explanation": "“反而”引出与通常预期相反的结果，失败没有使他退缩。",
+    "optionExplanations": [
+      "原句明确发生了失败。",
+      "“反而”引出与通常预期相反的结果，失败没有使他退缩。",
+      "与“更努力”直接矛盾。",
+      "原句没有失败前停止的意思。"
+    ],
+    "relatedIds": [
+      "g5-028"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-023",
+    "level": 5,
+    "type": "sentence_cloze",
+    "skill": "转折与指代",
+    "prompt": "选择最适合填入文中空白处的一句。",
+    "options": [
+      "不过，员工还需要时间熟悉它的操作。",
+      "所以，所有员工已经完全掌握了操作。",
+      "订单从来不需要任何人处理。",
+      "与此同时，公司的食堂换了菜单。"
+    ],
+    "answer": 0,
+    "explanation": "“它”指新系统，操作尚不熟悉解释先培训再上线的安排。",
+    "optionExplanations": [
+      "“它”指新系统，操作尚不熟悉解释先培训再上线的安排。",
+      "若已完全掌握，后文先培训的决定缺少依据。",
+      "与前文减少人工录入的背景不协调，也不解释培训。",
+      "食堂菜单与系统上线培训没有逻辑联系。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "新系统能自动整理订单，减少了人工录入。（　）因此，团队决定先培训员工，再全面上线。"
+  },
+  {
+    "id": "exercise5-024",
+    "level": 5,
+    "type": "sentence_cloze",
+    "skill": "因果与措施",
+    "prompt": "选择最适合填入文中空白处的一句。",
+    "options": [
+      "因此，社区决定取消所有分类箱。",
+      "不过，居民从来没有产生过垃圾。",
+      "于是，社区把说明书收进了仓库。",
+      "为此，社区把常见物品的分类说明贴在投放点。"
+    ],
+    "answer": 3,
+    "explanation": "居民缺少分类信息，在投放点展示说明才能解决问题。",
+    "optionExplanations": [
+      "取消分类箱不能帮助查到分类答案。",
+      "与愿意分类却不清楚标准的调查背景相冲突。",
+      "说明无法被查看，不能实现投放前查答案。",
+      "居民缺少分类信息，在投放点展示说明才能解决问题。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "调查显示，不少居民愿意分类投放垃圾，却不清楚具体标准。（　）这样，大家在投放前就能快速查到答案。"
+  },
+  {
+    "id": "exercise5-025",
+    "level": 5,
+    "type": "sentence_cloze",
+    "skill": "论述展开",
+    "prompt": "选择最适合填入文中空白处的一句。",
+    "options": [
+      "只要卖得多，其他方面就完全不重要。",
+      "有些书印刷得十分精美。",
+      "它组织的读书会和作者见面会同样值得关注。",
+      "它的书架一共有六层。"
+    ],
+    "answer": 2,
+    "explanation": "读书会和见面会为“这些活动”提供明确指代，并补充销量之外的价值。",
+    "optionExplanations": [
+      "与开头不能只看销量的观点相反。",
+      "印刷质量不是后文“这些活动”的指代对象。",
+      "读书会和见面会为“这些活动”提供明确指代，并补充销量之外的价值。",
+      "“这些活动”不能指代书架的层数。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "评价一家书店，不能只看它卖出了多少书。（　）这些活动让书店成为读者交流的场所。"
+  },
+  {
+    "id": "exercise5-026",
+    "level": 5,
+    "type": "sentence_cloze",
+    "skill": "对照关系",
+    "prompt": "选择最适合填入文中空白处的一句。",
+    "options": [
+      "昨天食堂的饭菜很受欢迎。",
+      "如今，技术人员会根据运行数据提前检查异常。",
+      "现在大家仍然完全不看设备的状态。",
+      "所有设备都不再需要任何维护。"
+    ],
+    "answer": 1,
+    "explanation": "从坏后维修转为数据预警、提前检查，解释了减少停工损失的“变化”。",
+    "optionExplanations": [
+      "与设备维修方式的变化无关。",
+      "从坏后维修转为数据预警、提前检查，解释了减少停工损失的“变化”。",
+      "不能体现减少意外停工的积极变化。",
+      "并无这种依据，也不能解释运行数据的作用。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "传统做法是等设备坏了以后再维修。（　）这种变化能减少突然停工造成的损失。"
+  },
+  {
+    "id": "exercise5-027",
+    "level": 5,
+    "type": "sentence_cloze",
+    "skill": "限制与结论",
+    "prompt": "选择最适合填入文中空白处的一句。",
+    "options": [
+      "因此，暂时不能把结果当作所有城市长期情况的代表。",
+      "所以，它已经证明所有城市一年四季都完全相同。",
+      "于是，所有出行问题都已得到解决。",
+      "然而，三个城市从来没有任何居民。"
+    ],
+    "answer": 0,
+    "explanation": "一周、三个城市构成证据范围限制，因此需要避免推广到所有城市和长期情况。",
+    "optionExplanations": [
+      "一周、三个城市构成证据范围限制，因此需要避免推广到所有城市和长期情况。",
+      "调查时间和城市范围都不足以支持这种泛化。",
+      "记录情况不等于解决了所有问题。",
+      "与调查出行情况的前提冲突。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "这份报告记录了三个城市的出行情况，但调查只持续了一周。（　）后续还需要更长时间的观察。"
+  },
+  {
+    "id": "exercise5-028",
+    "level": 5,
+    "type": "sentence_cloze",
+    "skill": "先后与反馈",
+    "prompt": "选择最适合填入文中空白处的一句。",
+    "options": [
+      "试用还没开始，最终版本就已公开出售。",
+      "他们把所有用户意见都删除了，不作处理。",
+      "产品的包装盒放在另一间办公室。",
+      "他们把试用中发现的问题整理成清单，逐项修改。"
+    ],
+    "answer": 3,
+    "explanation": "收集试用反馈、逐项修改，正好连接试用和解决问题后发布两个阶段。",
+    "optionExplanations": [
+      "与先试用后正式发布的顺序冲突。",
+      "不处理意见不能衔接主要问题解决。",
+      "包装盒位置不能衔接试用与问题修改。",
+      "收集试用反馈、逐项修改，正好连接试用和解决问题后发布两个阶段。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "团队没有立即推出最终产品，而是先邀请十位用户试用。（　）等主要问题解决后，才安排正式发布。"
+  },
+  {
+    "id": "exercise5-029",
+    "level": 5,
+    "type": "reading",
+    "skill": "理解信息与推断",
+    "prompt": "店主改变经营方式后，最先出现的变化是什么？",
+    "options": [
+      "所有读者都放弃了网上购书。",
+      "书店停止出售图书。",
+      "书店逐渐成为居民交流的场所。",
+      "销售额在当天大幅上涨。"
+    ],
+    "answer": 2,
+    "explanation": "原文的重点是居民开始把书店当作交流场所，而非立即增加销售。",
+    "optionExplanations": [
+      "只说一些人活动后顺便购书，未说所有人放弃网购。",
+      "仍有读者顺便买书，说明没有停止售书。",
+      "原文的重点是居民开始把书店当作交流场所，而非立即增加销售。",
+      "原文明确说销售额没有立刻增加。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "一家社区书店原来只卖书，顾客停留时间很短。店主后来把靠窗的位置改成阅读区，每周举办一次小型读书会。销售额没有立刻增加，但越来越多的居民把这里当作交流的地方。一些原本只在网上买书的人，也会在参加活动后顺便买一本。店主认为，书店不能仅仅追求一次交易，更要让读者愿意反复回来。"
+  },
+  {
+    "id": "exercise5-030",
+    "level": 5,
+    "type": "reading",
+    "skill": "理解信息与推断",
+    "prompt": "店主最后一句话强调了什么？",
+    "options": [
+      "读者只要来过一次就不必再来。",
+      "通过持续的阅读体验建立长期关系。",
+      "每次活动都应当只推销最贵的书。",
+      "交流活动应完全替代图书销售。"
+    ],
+    "answer": 1,
+    "explanation": "让读者反复回来，表示重视长期关系和持续体验。",
+    "optionExplanations": [
+      "与“反复回来”正相反。",
+      "让读者反复回来，表示重视长期关系和持续体验。",
+      "文中反对仅追求一次交易，没有强调高价销售。",
+      "店主保留销售，只是扩展书店的功能。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "一家社区书店原来只卖书，顾客停留时间很短。店主后来把靠窗的位置改成阅读区，每周举办一次小型读书会。销售额没有立刻增加，但越来越多的居民把这里当作交流的地方。一些原本只在网上买书的人，也会在参加活动后顺便买一本。店主认为，书店不能仅仅追求一次交易，更要让读者愿意反复回来。"
+  },
+  {
+    "id": "exercise5-031",
+    "level": 5,
+    "type": "reading",
+    "skill": "理解信息与推断",
+    "prompt": "公司为什么调整全天在线的要求？",
+    "options": [
+      "频繁回复消息影响了员工专注工作。",
+      "所有员工都无法使用网络。",
+      "公司取消了全部沟通任务。",
+      "居家办公已经永久终止。"
+    ],
+    "answer": 0,
+    "explanation": "员工反馈消息打断专注工作，这是调整的直接原因。",
+    "optionExplanations": [
+      "员工反馈消息打断专注工作，这是调整的直接原因。",
+      "原文没有网络不可用的信息。",
+      "仍保留每天两个集中沟通时段。",
+      "文章讨论的是沟通方式调整，并未终止居家办公。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "某公司试行每周一天居家办公。开始时，负责人担心沟通不及时，要求大家全天保持在线。员工反馈，频繁回复消息反而打断了需要专心完成的工作。经过讨论，公司改为每天两个固定时段集中沟通，其他时间以任务完成情况为准。一个月后，沟通没有减少，返工却少了。负责人意识到，有效管理不一定意味着随时都能找到每一个人。"
+  },
+  {
+    "id": "exercise5-032",
+    "level": 5,
+    "type": "reading",
+    "skill": "理解信息与推断",
+    "prompt": "负责人对管理的认识发生了什么变化？",
+    "options": [
+      "只要不停发消息，工作就一定完成。",
+      "任何工作都不需要交流。",
+      "员工是否完成任务不重要。",
+      "应关注协作效果，而非始终在线。"
+    ],
+    "answer": 3,
+    "explanation": "沟通未减少、返工减少，支持关注效果而不是随时在线。",
+    "optionExplanations": [
+      "这正是实际效果否定的过度推断。",
+      "公司仍安排固定沟通，未否定交流本身。",
+      "调整后明确以任务完成情况为准。",
+      "沟通未减少、返工减少，支持关注效果而不是随时在线。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "某公司试行每周一天居家办公。开始时，负责人担心沟通不及时，要求大家全天保持在线。员工反馈，频繁回复消息反而打断了需要专心完成的工作。经过讨论，公司改为每天两个固定时段集中沟通，其他时间以任务完成情况为准。一个月后，沟通没有减少，返工却少了。负责人意识到，有效管理不一定意味着随时都能找到每一个人。"
+  },
+  {
+    "id": "exercise5-033",
+    "level": 5,
+    "type": "reading",
+    "skill": "理解信息与推断",
+    "prompt": "博物馆增加不同路线的主要依据是什么？",
+    "options": [
+      "馆方不再允许家庭参观。",
+      "所有游客都要求缩短开放时间。",
+      "不同游客的兴趣和需求存在差异。",
+      "原有的所有展品都被移走了。"
+    ],
+    "answer": 2,
+    "explanation": "家庭与研究型游客关注点不同，推动馆方提供不同路线。",
+    "optionExplanations": [
+      "增加亲子路线正是方便家庭参观。",
+      "文章未提开放时间的要求。",
+      "家庭与研究型游客关注点不同，推动馆方提供不同路线。",
+      "文中没有移走展品，只改变路线安排。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "一家博物馆推出预约讲解服务后，工作人员发现，同一条参观路线并不适合所有人。带孩子的家庭更愿意停下来体验互动展品，研究历史的游客则希望听到更多背景资料。于是，博物馆在保留基础路线的同时，增加了亲子路线和专题路线。游客可以根据兴趣选择，也可以中途调整。馆方表示，增加选择并不是让讲解更复杂，而是让不同参观需求得到更合适的回应。"
+  },
+  {
+    "id": "exercise5-034",
+    "level": 5,
+    "type": "reading",
+    "skill": "理解信息与推断",
+    "prompt": "关于新路线，下面哪项符合文章？",
+    "options": [
+      "讲解不再包含任何历史背景。",
+      "基础路线保留，游客还可按兴趣选择。",
+      "游客一旦选择就绝对不能调整。",
+      "每位游客必须依次走完所有路线。"
+    ],
+    "answer": 1,
+    "explanation": "新方案保留基础路线，同时增加选择和调整的灵活性。",
+    "optionExplanations": [
+      "专题路线回应了需要更多背景的游客。",
+      "新方案保留基础路线，同时增加选择和调整的灵活性。",
+      "原文明确可以中途调整。",
+      "文章说根据兴趣选择，不要求全部走完。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "一家博物馆推出预约讲解服务后，工作人员发现，同一条参观路线并不适合所有人。带孩子的家庭更愿意停下来体验互动展品，研究历史的游客则希望听到更多背景资料。于是，博物馆在保留基础路线的同时，增加了亲子路线和专题路线。游客可以根据兴趣选择，也可以中途调整。馆方表示，增加选择并不是让讲解更复杂，而是让不同参观需求得到更合适的回应。"
+  },
+  {
+    "id": "exercise5-035",
+    "level": 5,
+    "type": "ordering",
+    "skill": "段落衔接",
+    "prompt": "按问题、调查、措施、结果的顺序排列下面四段。",
+    "options": [
+      "于是，社区在入口设置了清楚的引导牌。",
+      "一段时间后，前台接到的问路电话明显减少。",
+      "新图书馆开放后，许多读者反映找不到借还书处。",
+      "工作人员走访后发现，原有标志太小，而且安装位置偏高。"
+    ],
+    "answer": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "explanation": "C提出找不到借还书处的问题，D调查原因，A用“于是”提出措施，B说明一段时间后的结果。",
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise5-036",
+    "level": 5,
+    "type": "sentence_ordering",
+    "skill": "多项状语",
+    "prompt": "按自然语序组成一句话。",
+    "options": [
+      "认真地检查了",
+      "昨天上午",
+      "在办公室里",
+      "他",
+      "每一份申请材料"
+    ],
+    "answer": [
+      3,
+      1,
+      2,
+      0,
+      4
+    ],
+    "explanation": "他＋昨天上午＋在办公室里＋认真地检查了＋每一份申请材料。主语后依次安排时间、地点、方式和动作。",
+    "relatedIds": [
+      "g5-019"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-001",
+    "level": 6,
+    "type": "cloze",
+    "skill": "论述语境",
+    "prompt": "研究只观察到两种现象同时出现，还缺少排除其他因素的证据。若要（　）二者确有因果关系，仍需进一步研究。",
+    "options": [
+      "否认",
+      "证明",
+      "假设",
+      "猜测"
+    ],
+    "answer": 1,
+    "explanation": "研究想用证据证实关系，应用“证明”；假设和猜测都未说明已经证实。",
+    "optionExplanations": [
+      "否认是说不存在，不能表达把存在因果关系的主张证实。",
+      "研究想用证据证实关系，应用“证明”；假设和猜测都未说明已经证实。",
+      "假设可先提出待验证的情况，不等于用证据证实。",
+      "猜测并不要求充分证据，不是进一步研究想达到的证实目标。"
+    ],
+    "relatedIds": [
+      "v-1934"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-002",
+    "level": 6,
+    "type": "cloze",
+    "skill": "政策语境",
+    "prompt": "新方案既要提高办事效率，也要（　）不同人群的实际需求，不能只追求处理速度。",
+    "options": [
+      "满足",
+      "压缩",
+      "回避",
+      "取代"
+    ],
+    "answer": 0,
+    "explanation": "“满足需求”是让服务符合实际需要，与提高效率共同构成目标。",
+    "optionExplanations": [
+      "“满足需求”是让服务符合实际需要，与提高效率共同构成目标。",
+      "压缩是减少规模，不能回应照顾不同需求的目标。",
+      "回避需求与全面考虑不同人群的目标相反。",
+      "取代表示代替，不是对需求作出回应。"
+    ],
+    "relatedIds": [
+      "v-2751"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-003",
+    "level": 6,
+    "type": "cloze",
+    "skill": "研究与证据",
+    "prompt": "证词互相矛盾，调查人员决定继续（　）证据，待材料齐全后再判断。",
+    "options": [
+      "公布",
+      "隐瞒",
+      "销毁",
+      "搜集"
+    ],
+    "answer": 3,
+    "explanation": "“搜集证据”是主动获取、集中调查材料，区别于公开或销毁。",
+    "optionExplanations": [
+      "公布是向外发布，材料尚未齐全时应先获取。",
+      "隐瞒是把证据藏起来，不是为判断补足材料。",
+      "销毁会减少材料，与待材料齐全后判断相反。",
+      "“搜集证据”是主动获取、集中调查材料，区别于公开或销毁。"
+    ],
+    "relatedIds": [
+      "v-4844"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-004",
+    "level": 6,
+    "type": "cloze",
+    "skill": "细微语义",
+    "prompt": "这些建议并非要（　）传统方法的价值，而是希望在其基础上补充新的工具。",
+    "options": [
+      "承认",
+      "保留",
+      "否定",
+      "继承"
+    ],
+    "answer": 2,
+    "explanation": "“并非否定价值，而是补充工具”澄清新建议不是排斥旧方法。",
+    "optionExplanations": [
+      "后文在原基础上补充，实际承认价值，而不是并非承认。",
+      "保留价值不等于排斥旧方法，不能构成这里澄清误解的否定对象。",
+      "“并非否定价值，而是补充工具”澄清新建议不是排斥旧方法。",
+      "继承强调延续，后文正是延续基础并补充。"
+    ],
+    "relatedIds": [
+      "v-2363"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-005",
+    "level": 6,
+    "type": "cloze",
+    "skill": "公共议题",
+    "prompt": "如果只看眼前收益，不把维护费用算进去，就会（　）项目的长期成本。",
+    "options": [
+      "重视",
+      "忽视",
+      "控制",
+      "节约"
+    ],
+    "answer": 1,
+    "explanation": "没有把维护费用纳入考虑，是忽视成本，并不表示实际成本降低。",
+    "optionExplanations": [
+      "题目正是没有充分考虑成本，不能说重视。",
+      "没有把维护费用纳入考虑，是忽视成本，并不表示实际成本降低。",
+      "未计算费用不能等同于已经采取措施控制成本。",
+      "少算费用不等于实际少花钱，不能说节约。"
+    ],
+    "relatedIds": [
+      "v-2516"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-006",
+    "level": 6,
+    "type": "cloze",
+    "skill": "条件与限制",
+    "prompt": "措施要持续实施，不能只有宣传，还需要经费、人员等资源作（　）。",
+    "options": [
+      "保障",
+      "限制",
+      "负担",
+      "借口"
+    ],
+    "answer": 0,
+    "explanation": "“资源作保障”强调经费、人员为持续实施提供支持。",
+    "optionExplanations": [
+      "“资源作保障”强调经费、人员为持续实施提供支持。",
+      "资源在这里用来支持实施，不是限制实施。",
+      "资金人员在句中是支持条件，不是在描述额外压力。",
+      "借口是托辞，不能表示持续实施所需的真实支持。"
+    ],
+    "relatedIds": [
+      "v-3633"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-007",
+    "level": 6,
+    "type": "cloze",
+    "skill": "论述逻辑",
+    "prompt": "把对方的话理解成与其原意不同的意思，就可能（　）对方的立场。",
+    "options": [
+      "赞同",
+      "证实",
+      "尊重",
+      "误解"
+    ],
+    "answer": 3,
+    "explanation": "“误解”指错误理解，题干已经明确理解偏离原意。",
+    "optionExplanations": [
+      "赞同是认可观点，不表示理解与原意不同。",
+      "证实强调用证据证明成立，不表示理解有误。",
+      "尊重是对待人的态度，不直接说明理解是否准确。",
+      "“误解”指错误理解，题干已经明确理解偏离原意。"
+    ],
+    "relatedIds": [
+      "v-4996"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-008",
+    "level": 6,
+    "type": "cloze",
+    "skill": "风险与措施",
+    "prompt": "考核方式还在试行，应吸收反馈逐步（　）细节，使方案更加周全。",
+    "options": [
+      "省略",
+      "掩盖",
+      "完善",
+      "回避"
+    ],
+    "answer": 2,
+    "explanation": "“完善细节”表示补充和改进不足，使方案更周全。",
+    "optionExplanations": [
+      "省略是把内容去掉，不能说明补足不足、使方案周全。",
+      "掩盖是隐藏问题，不会使方案更周全。",
+      "“完善细节”表示补充和改进不足，使方案更周全。",
+      "回避细节是绕开问题，与逐步改进相反。"
+    ],
+    "relatedIds": [
+      "v-3177"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-009",
+    "level": 6,
+    "type": "collocation",
+    "skill": "论证搭配",
+    "prompt": "报告主动说明样本数量不足，提醒读者注意数据的（　），不要无限推广结论。",
+    "options": [
+      "精确",
+      "局限",
+      "优势",
+      "来源"
+    ],
+    "answer": 1,
+    "explanation": "“数据的局限”指数据适用范围或代表性存在限制，因而不能无限推广。",
+    "optionExplanations": [
+      "精确说明准确程度，不能直接表示样本范围的限制。",
+      "“数据的局限”指数据适用范围或代表性存在限制，因而不能无限推广。",
+      "优势是有利之处，不能概括样本不足。",
+      "来源说明材料从何而来，不等于样本不足带来的适用限制。"
+    ],
+    "relatedIds": [
+      "v-4359"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-010",
+    "level": 6,
+    "type": "collocation",
+    "skill": "制度搭配",
+    "prompt": "机构建立定期（　）机制，通过检查实施效果及时发现问题。",
+    "options": [
+      "评估",
+      "批准",
+      "申报",
+      "宣传"
+    ],
+    "answer": 0,
+    "explanation": "“定期评估”是定时检查、判断效果，便于发现问题和改进。",
+    "optionExplanations": [
+      "“定期评估”是定时检查、判断效果，便于发现问题和改进。",
+      "批准是允许请求，不是检查已实施的效果。",
+      "申报是提交申请材料，发生在检查实施效果之前。",
+      "宣传是介绍推广，不等于判断实施效果。"
+    ],
+    "relatedIds": [
+      "v-4599"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-011",
+    "level": 6,
+    "type": "collocation",
+    "skill": "责任与行动",
+    "prompt": "措施不能只写在手册里，还要由责任部门真正（　），才能改变实际工作。",
+    "options": [
+      "起草",
+      "讨论",
+      "公布",
+      "执行"
+    ],
+    "answer": 3,
+    "explanation": "“执行措施”是把已经制定的要求付诸行动，区别于起草、讨论或公布。",
+    "optionExplanations": [
+      "起草是拟写规定，题目强调写成后付诸行动。",
+      "讨论可交流意见，但不等于落实行动。",
+      "公布让别人知道内容，仍不等于按照措施行动。",
+      "“执行措施”是把已经制定的要求付诸行动，区别于起草、讨论或公布。"
+    ],
+    "relatedIds": [
+      "v-3516"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-012",
+    "level": 6,
+    "type": "collocation",
+    "skill": "研究搭配",
+    "prompt": "研究团队使用独立实验，对先前的推测进行了（　），以检查它是否成立。",
+    "options": [
+      "转述",
+      "猜想",
+      "验证",
+      "命名"
+    ],
+    "answer": 2,
+    "explanation": "“验证推测”用证据或实验检查推测的可靠性。",
+    "optionExplanations": [
+      "转述只是把别人的话说一遍，不检验是否成立。",
+      "猜想是提出可能解释，不是通过实验检验。",
+      "“验证推测”用证据或实验检查推测的可靠性。",
+      "命名是给出名称，不判断推测是否正确。"
+    ],
+    "relatedIds": [
+      "v-5123"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-013",
+    "level": 6,
+    "type": "collocation",
+    "skill": "公共表达",
+    "prompt": "回应公众疑问时，首先应（　）事实经过，把事情是怎样发生的讲清楚。",
+    "options": [
+      "隐瞒",
+      "说明",
+      "删改",
+      "回避"
+    ],
+    "answer": 1,
+    "explanation": "“说明事实经过”就是把事件的实际发展解释清楚。",
+    "optionExplanations": [
+      "隐瞒把信息藏起来，与讲清楚相反。",
+      "“说明事实经过”就是把事件的实际发展解释清楚。",
+      "删改事实经过可能改变内容，不能表达如实讲解。",
+      "回避不作说明，不能回应公众疑问。"
+    ],
+    "relatedIds": [
+      "v-1698"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-014",
+    "level": 6,
+    "type": "collocation",
+    "skill": "规划搭配",
+    "prompt": "制定计划前必须充分调查，使计划建立在可靠信息的（　）上。",
+    "options": [
+      "基础",
+      "结果",
+      "代价",
+      "表面"
+    ],
+    "answer": 0,
+    "explanation": "“建立在……基础上”指出计划所依赖的前提和依据。",
+    "optionExplanations": [
+      "“建立在……基础上”指出计划所依赖的前提和依据。",
+      "此处说明计划依赖的依据，而不是计划已经完成后的结果。",
+      "代价表示为目标付出的牺牲，不表示支撑计划的依据。",
+      "表面是外在现象，不能概括可靠信息形成的依据。"
+    ],
+    "relatedIds": [
+      "v-1368"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-015",
+    "level": 6,
+    "type": "grammar",
+    "skill": "否定过强推断",
+    "prompt": "“参加培训未必能立刻解决所有问题”表示：",
+    "options": [
+      "培训一定完全没有用。",
+      "所有问题已经解决。",
+      "只要培训就必然立刻解决问题。",
+      "培训可能有帮助，但结果并非必然。"
+    ],
+    "answer": 3,
+    "explanation": "“未必”表示不一定，限制的是结果的必然性，不是否定全部可能。",
+    "optionExplanations": [
+      "未必否定必然性，并不等于完全无用。",
+      "原句讨论培训效果的不确定性，没有说问题已解决。",
+      "这正是“未必”所限制的过强推断。",
+      "“未必”表示不一定，限制的是结果的必然性，不是否定全部可能。"
+    ],
+    "relatedIds": [
+      "g6-008"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-016",
+    "level": 6,
+    "type": "grammar",
+    "skill": "唯一例外",
+    "prompt": "（　）出现紧急情况，否则会议将按原计划进行。",
+    "options": [
+      "尽管",
+      "由于",
+      "除非",
+      "无论"
+    ],
+    "answer": 2,
+    "explanation": "“除非……否则……”说明只有紧急情况才会改变原计划。",
+    "optionExplanations": [
+      "尽管引出让步事实，不能构成除外条件。",
+      "由于引出原因，不与否则形成唯一例外。",
+      "“除非……否则……”说明只有紧急情况才会改变原计划。",
+      "无论需接任意条件，并与都或也呼应，不能配此处否则。"
+    ],
+    "relatedIds": [
+      "g6-027"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-017",
+    "level": 6,
+    "type": "grammar",
+    "skill": "全称条件",
+    "prompt": "不管方案由谁提出，只要有依据，都应该认真讨论。哪句意思最接近？",
+    "options": [
+      "提议者身份比依据更重要。",
+      "无论提议者是谁，有依据的方案都值得讨论。",
+      "只有负责人提出的方案才能讨论。",
+      "没有依据的方案更值得讨论。"
+    ],
+    "answer": 1,
+    "explanation": "“不管……都……”表明提议者变化不会改变对有依据方案的态度。",
+    "optionExplanations": [
+      "原句恰恰强调不能以身份排除方案。",
+      "“不管……都……”表明提议者变化不会改变对有依据方案的态度。",
+      "原句不限制提议者身份。",
+      "原句明确把有依据作为讨论条件。"
+    ],
+    "relatedIds": [
+      "g6-026"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-018",
+    "level": 6,
+    "type": "grammar",
+    "skill": "简洁让步",
+    "prompt": "选出能表达“即使事情已很困难，也仍应继续核实”的一句。",
+    "options": [
+      "再困难，也得把事实核实清楚。",
+      "越困难，就越不用核实事实。",
+      "困难一结束，就已经不用核实。",
+      "不是困难，而是所有事实都已清楚。"
+    ],
+    "answer": 0,
+    "explanation": "“再……也……”在此相当于无论多么困难仍要做后项。",
+    "optionExplanations": [
+      "“再……也……”在此相当于无论多么困难仍要做后项。",
+      "后项放弃核实，与题目要求相反。",
+      "没有表达困难条件下仍坚持核实。",
+      "改成纠正判断，没有表达让步坚持。"
+    ],
+    "relatedIds": [
+      "g6-026"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-019",
+    "level": 6,
+    "type": "grammar",
+    "skill": "时间界限",
+    "prompt": "“截至周五下午三点，报名人数为八十人”能推出什么？",
+    "options": [
+      "三点以后绝对不会再有人报名。",
+      "八十人全都在三点整报名。",
+      "周五之前没有任何人报名。",
+      "八十人是该时间点统计到的报名人数。"
+    ],
+    "answer": 3,
+    "explanation": "“截至”标明统计或状态的时间界限，不能额外推断后续规则。",
+    "optionExplanations": [
+      "截至说明统计界限，不自动等于报名截止规则。",
+      "统计界限不是所有人的具体报名时刻。",
+      "截至时点的累计数字不能推出之前无人报名。",
+      "“截至”标明统计或状态的时间界限，不能额外推断后续规则。"
+    ],
+    "relatedIds": [
+      "g6-015"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-020",
+    "level": 6,
+    "type": "grammar",
+    "skill": "目的表达",
+    "prompt": "请在文件名中标出日期，（　）日后查找不同版本。",
+    "options": [
+      "纵然",
+      "何况",
+      "以便",
+      "鉴于"
+    ],
+    "answer": 2,
+    "explanation": "“以便”引出前项措施想带来的便利，即便于日后查找。",
+    "optionExplanations": [
+      "纵然引出让步条件，不能表示方便查找的目的。",
+      "何况用于递进补充理由，不能表达操作目的。",
+      "“以便”引出前项措施想带来的便利，即便于日后查找。",
+      "鉴于引出考虑到的原因，不引出尚未实现的目的。"
+    ],
+    "relatedIds": [
+      "g6-028"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-021",
+    "level": 6,
+    "type": "grammar",
+    "skill": "程度补语",
+    "prompt": "“他对这套流程熟悉透了”中的“透了”主要表示：",
+    "options": [
+      "他只熟悉流程的一小部分。",
+      "熟悉的程度很深。",
+      "他刚开始接触这套流程。",
+      "流程从物体里穿过去了。"
+    ],
+    "answer": 1,
+    "explanation": "形容词后“透了”可表示程度极深，如熟悉透了、失望透了。",
+    "optionExplanations": [
+      "与程度很深的意义相反。",
+      "形容词后“透了”可表示程度极深，如熟悉透了、失望透了。",
+      "“透了”强调程度达到很深，不是刚开始。",
+      "这里是抽象程度补语，不是空间穿透。"
+    ],
+    "relatedIds": [
+      "g6-023"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-022",
+    "level": 6,
+    "type": "grammar",
+    "skill": "让步与结果",
+    "prompt": "（　）最终没有被采用，这项建议（　）为讨论提供了新的角度。",
+    "options": [
+      "即便／也",
+      "由于／才",
+      "只有／才",
+      "不是／而是"
+    ],
+    "answer": 0,
+    "explanation": "“即便……也……”承认未采用这一情况，仍肯定其讨论价值。",
+    "optionExplanations": [
+      "“即便……也……”承认未采用这一情况，仍肯定其讨论价值。",
+      "未采用与提供角度不是此处要表达的因果条件。",
+      "不是把未采用当作产生新角度的必要条件。",
+      "原句不是否定前项后改说另一事实。"
+    ],
+    "relatedIds": [
+      "g6-028"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-023",
+    "level": 6,
+    "type": "sentence_cloze",
+    "skill": "证据与推断",
+    "prompt": "选择最适合填入文中空白处的一句。",
+    "options": [
+      "这已经足以证明新系统是唯一原因。",
+      "因此，所有原始记录都应立即销毁。",
+      "由此可见，任何比较都毫无意义。",
+      "不能仅凭这一变化，就把效果全部归因于新系统。"
+    ],
+    "answer": 3,
+    "explanation": "两个因素同时变化，不能将结果全部归因于其中一个，因而需要进一步比较。",
+    "optionExplanations": [
+      "窗口数量同时变化，无法排除其他因素。",
+      "销毁记录不利于后文进一步比较因素。",
+      "后文仍开展比较，前句不应否定比较的价值。",
+      "两个因素同时变化，不能将结果全部归因于其中一个，因而需要进一步比较。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "试点地区的办事时间缩短了，但同期还增加了窗口数量。（　）研究者因此决定进一步比较不同因素的影响。"
+  },
+  {
+    "id": "exercise6-024",
+    "level": 6,
+    "type": "sentence_cloze",
+    "skill": "价值与方法",
+    "prompt": "选择最适合填入文中空白处的一句。",
+    "options": [
+      "只要拆除全部建筑，就能保留原有空间。",
+      "任何设施改进都必然破坏保护工作。",
+      "适度改善排水、照明等设施，同样可能有利于保护。",
+      "因此，所有居民都必须永久搬走。"
+    ],
+    "answer": 2,
+    "explanation": "先区分保护和静止不变，再举基础设施改善作例子，衔接尊重空间与生活的判断标准。",
+    "optionExplanations": [
+      "拆除全部建筑与保留原有空间矛盾。",
+      "与首句不意味着固定在过去的观点相反。",
+      "先区分保护和静止不变，再举基础设施改善作例子，衔接尊重空间与生活的判断标准。",
+      "后文强调尊重居民生活，不支持无条件永久搬离。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "保护老街并不意味着把它固定在过去。（　）关键在于改变是否尊重原有空间和居民的生活。"
+  },
+  {
+    "id": "exercise6-025",
+    "level": 6,
+    "type": "sentence_cloze",
+    "skill": "概念区分",
+    "prompt": "选择最适合填入文中空白处的一句。",
+    "options": [
+      "公开的唯一目的，是减少文件的数量。",
+      "还应让公众能找到、读懂与自身相关的内容。",
+      "文件越难查找，就越能说明公开充分。",
+      "文件一经上传，就不再需要任何说明。"
+    ],
+    "answer": 1,
+    "explanation": "从可获取推进到能找到、读懂，解释了公开还需提高可理解性。",
+    "optionExplanations": [
+      "文中讨论获取和理解，没有把减少数量定为唯一目的。",
+      "从可获取推进到能找到、读懂，解释了公开还需提高可理解性。",
+      "查找困难不能支持实际理解。",
+      "这忽略了后文对实际可理解的要求。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "信息公开不只是把大量文件放到网上。（　）否则，形式上的可获取并不等于实际上的可理解。"
+  },
+  {
+    "id": "exercise6-026",
+    "level": 6,
+    "type": "sentence_cloze",
+    "skill": "机制与结果",
+    "prompt": "选择最适合填入文中空白处的一句。",
+    "options": [
+      "因此，需要区分合理探索中的失误与明显违反程序的行为。",
+      "所以，无论采取什么手段，都只应奖励成功者。",
+      "探索失败说明任何创新都不应继续。",
+      "项目规模越大，就越不需要程序。"
+    ],
+    "answer": 0,
+    "explanation": "合理探索与程序违规的区分，同时回应允许失败和不回避责任两个目标。",
+    "optionExplanations": [
+      "合理探索与程序违规的区分，同时回应允许失败和不回避责任两个目标。",
+      "与允许探索失败、不只看结果的主张相反。",
+      "过度概括，也与允许合理失败矛盾。",
+      "没有依据，且削弱防止回避责任的要求。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "评价创新项目时，既要允许探索失败，也要防止以试错为由回避责任。（　）有了这种区分，评价才不会只看结果好坏。"
+  },
+  {
+    "id": "exercise6-027",
+    "level": 6,
+    "type": "sentence_cloze",
+    "skill": "限制与修正",
+    "prompt": "选择最适合填入文中空白处的一句。",
+    "options": [
+      "所以，它的每一个结果都无需质疑。",
+      "由此可见，所有资料都必然是假的。",
+      "筛选速度越快，信息就必然越真实。",
+      "因此，使用者仍须检查信息来源和筛选偏差。"
+    ],
+    "answer": 3,
+    "explanation": "从数据影响引出核查来源和偏差，再强调重要决定中人工核查的必要性。",
+    "optionExplanations": [
+      "与受训练数据影响以及需要核查的提醒相反。",
+      "数据影响结果不等于所有资料都假。",
+      "速度不能保证真实性，属于无根据推断。",
+      "从数据影响引出核查来源和偏差，再强调重要决定中人工核查的必要性。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "算法能帮助筛选资料，但其结果受训练数据影响。（　）尤其涉及重要决定时，更不能省去人工核查。"
+  },
+  {
+    "id": "exercise6-028",
+    "level": 6,
+    "type": "sentence_cloze",
+    "skill": "政策平衡",
+    "prompt": "选择最适合填入文中空白处的一句。",
+    "options": [
+      "因此，所有服务都改成只对年轻人开放。",
+      "社区决定同时关闭线上平台与人工窗口。",
+      "社区于是保留人工窗口，并安排志愿者协助使用线上平台。",
+      "于是，社区要求每位老人必须独自完成线上操作。"
+    ],
+    "answer": 2,
+    "explanation": "保留人工窗口与提供线上协助，使两种渠道互补并回应不同人群需求。",
+    "optionExplanations": [
+      "与避免便利只属于一部分人的目标冲突。",
+      "关闭所有渠道不能实现相互补充。",
+      "保留人工窗口与提供线上协助，使两种渠道互补并回应不同人群需求。",
+      "强制独自线上操作没有回应担忧，也不符合两种渠道互补。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "老龄化社区推广线上预约时，有人担心线下服务会被取消。（　）两种渠道相互补充，才能避免便利只属于一部分人。"
+  },
+  {
+    "id": "exercise6-029",
+    "level": 6,
+    "type": "reading",
+    "skill": "理解信息与推断",
+    "prompt": "居民意见主要促使设计团队重新考虑什么？",
+    "options": [
+      "是否完全取消安全改造。",
+      "普通设施承载的日常生活记忆。",
+      "旧铁路能否恢复长途客运。",
+      "怎样把所有地方改成统一外观。"
+    ],
+    "answer": 1,
+    "explanation": "居民强调站牌和修理铺记录日常经历，使团队注意普通空间的记忆价值。",
+    "optionExplanations": [
+      "修理铺仍进行了安全改造，并未取消。",
+      "居民强调站牌和修理铺记录日常经历，使团队注意普通空间的记忆价值。",
+      "文中项目是步行空间，没有恢复客运的讨论。",
+      "居民意见反而促使团队放弃部分统一拆除。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "某城市将一条旧铁路改造成步行空间。最初的设计方案追求统一景观，准备拆掉沿线的小修理铺和旧站牌。公开征求意见时，居民指出，这些设施虽然不起眼，却记录着工人上下班、邻里往来的日常经历。设计团队随后保留了部分站牌，也让修理铺在安全改造后继续营业。项目负责人说，城市记忆并非只存在于被保护的大建筑中，也存在于普通人反复使用的空间里。更新的价值不应仅以照片是否漂亮来衡量。"
+  },
+  {
+    "id": "exercise6-030",
+    "level": 6,
+    "type": "reading",
+    "skill": "理解信息与推断",
+    "prompt": "作者借项目负责人的话主要强调什么？",
+    "options": [
+      "城市更新应同时考虑生活延续与空间意义。",
+      "只要拍照漂亮，就无需听居民意见。",
+      "只有大型建筑才值得保护。",
+      "所有旧设施都应无条件原样保留。"
+    ],
+    "answer": 0,
+    "explanation": "从普通人的反复使用和日常记忆出发，提出超越外观的更新评价。",
+    "optionExplanations": [
+      "从普通人的反复使用和日常记忆出发，提出超越外观的更新评价。",
+      "末句明确否定仅以照片漂亮衡量。",
+      "原文明确记忆不只存在于大建筑。",
+      "文中只保留部分站牌，修理铺经过安全改造，并非无条件保留。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "某城市将一条旧铁路改造成步行空间。最初的设计方案追求统一景观，准备拆掉沿线的小修理铺和旧站牌。公开征求意见时，居民指出，这些设施虽然不起眼，却记录着工人上下班、邻里往来的日常经历。设计团队随后保留了部分站牌，也让修理铺在安全改造后继续营业。项目负责人说，城市记忆并非只存在于被保护的大建筑中，也存在于普通人反复使用的空间里。更新的价值不应仅以照片是否漂亮来衡量。"
+  },
+  {
+    "id": "exercise6-031",
+    "level": 6,
+    "type": "reading",
+    "skill": "理解信息与推断",
+    "prompt": "研究团队为什么不支持立即作出必然有效的承诺？",
+    "options": [
+      "调查已证明写笔记必然降低成绩。",
+      "所有学生投入的学习时间完全相同。",
+      "团队认为阅读与学习完全无关。",
+      "调查尚未排除其他因素，不能确定因果。"
+    ],
+    "answer": 3,
+    "explanation": "联系不等于因果，学习时间和方法都可能影响结果。",
+    "optionExplanations": [
+      "原文发现正向联系，没有证明降低成绩。",
+      "学习时间恰是可能影响结果、尚需控制的因素。",
+      "团队研究的正是阅读习惯和学习之间的联系。",
+      "联系不等于因果，学习时间和方法都可能影响结果。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "一所大学对学生的阅读习惯进行了调查，发现经常写阅读笔记的学生，课程成绩平均更高。有人据此建议，只要强制每名学生写笔记，就能提升所有人的成绩。研究团队却提醒，调查记录的是两者之间的联系，并未证明写笔记是成绩提高的唯一原因。愿意写笔记的学生可能本来就投入了更多学习时间，也可能掌握了更有效的方法。团队计划在控制学习时间等条件后开展进一步研究。对于教学实践，现阶段更合理的做法是提供记录和反思的方法，而不是承诺一种方法必然适合所有人。"
+  },
+  {
+    "id": "exercise6-032",
+    "level": 6,
+    "type": "reading",
+    "skill": "理解信息与推断",
+    "prompt": "以下哪种教学做法最符合文章的建议？",
+    "options": [
+      "禁止学生使用阅读笔记。",
+      "只按笔记页数评定学生全部课程成绩。",
+      "教给学生记录和反思方法，并观察其适用情况。",
+      "向所有人保证写笔记后成绩一定提高。"
+    ],
+    "answer": 2,
+    "explanation": "文章支持提供方法并关注适用性，而不是统一作出效果保证。",
+    "optionExplanations": [
+      "不能证明唯一因果不等于应禁止这一方法。",
+      "文中未支持页数评价，也忽略方法质量和学习效果。",
+      "文章支持提供方法并关注适用性，而不是统一作出效果保证。",
+      "文末反对承诺一种方法必然适合所有人。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "一所大学对学生的阅读习惯进行了调查，发现经常写阅读笔记的学生，课程成绩平均更高。有人据此建议，只要强制每名学生写笔记，就能提升所有人的成绩。研究团队却提醒，调查记录的是两者之间的联系，并未证明写笔记是成绩提高的唯一原因。愿意写笔记的学生可能本来就投入了更多学习时间，也可能掌握了更有效的方法。团队计划在控制学习时间等条件后开展进一步研究。对于教学实践，现阶段更合理的做法是提供记录和反思的方法，而不是承诺一种方法必然适合所有人。"
+  },
+  {
+    "id": "exercise6-033",
+    "level": 6,
+    "type": "reading",
+    "skill": "理解信息与推断",
+    "prompt": "走访结果暴露了原有指标的什么不足？",
+    "options": [
+      "只要保留窗口，就不能提供线上服务。",
+      "线上比例上升不一定代表居民办事更便利。",
+      "线上申请比例永远无法统计。",
+      "所有居民都已熟练独立使用平台。"
+    ],
+    "answer": 1,
+    "explanation": "代办和重复询问表明渠道使用增加不能直接等于获得服务更容易。",
+    "optionExplanations": [
+      "平台同时保留两种渠道，事实否定这一说法。",
+      "代办和重复询问表明渠道使用增加不能直接等于获得服务更容易。",
+      "文中已经统计出逐月上升，问题不在能否统计。",
+      "有人需家人代办，说明并非所有人独立熟练。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "某公共服务平台上线后，统计显示线上申请比例逐月上升。管理部门一度把这一比例作为服务优化的主要指标。后来走访发现，一些居民仍需请家人代办，也有人在线上提交后反复到窗口询问进度。平台因此增加了流程说明、进度查询和电话协助，同时保留线下窗口。负责人表示，使用比例只能说明渠道选择，不能单独说明服务是否更容易获得。下一阶段，评价将结合完成一次申请所需的时间、重复提交的次数以及不同人群的实际体验。"
+  },
+  {
+    "id": "exercise6-034",
+    "level": 6,
+    "type": "reading",
+    "skill": "理解信息与推断",
+    "prompt": "新的评价方式相较旧方式有什么特点？",
+    "options": [
+      "从单一渠道比例转向过程与不同群体的体验。",
+      "只统计网页的颜色数量。",
+      "不再关注申请能否完成。",
+      "排除了不熟悉网络的居民。"
+    ],
+    "answer": 0,
+    "explanation": "新增时间、重复提交和群体体验，形成更全面的服务效果评价。",
+    "optionExplanations": [
+      "新增时间、重复提交和群体体验，形成更全面的服务效果评价。",
+      "文中评价依据是时间、重复次数和体验，不是颜色。",
+      "完成所需时间是新指标之一，仍关注完成过程。",
+      "保留线下和电话协助，并考虑不同人群，未排除他们。"
+    ],
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    },
+    "passage": "某公共服务平台上线后，统计显示线上申请比例逐月上升。管理部门一度把这一比例作为服务优化的主要指标。后来走访发现，一些居民仍需请家人代办，也有人在线上提交后反复到窗口询问进度。平台因此增加了流程说明、进度查询和电话协助，同时保留线下窗口。负责人表示，使用比例只能说明渠道选择，不能单独说明服务是否更容易获得。下一阶段，评价将结合完成一次申请所需的时间、重复提交的次数以及不同人群的实际体验。"
+  },
+  {
+    "id": "exercise6-035",
+    "level": 6,
+    "type": "ordering",
+    "skill": "论证结构",
+    "prompt": "把四段排成“现象—质疑—分析—建议”的论证。",
+    "options": [
+      "因此，评估时应同时观察长期效果，避免只追求短期数字。",
+      "某些项目启动后，参与人数迅速增加，报告将其视为成功。",
+      "但参与一次是否意味着持续受益，仍值得进一步追问。",
+      "如果许多人体验后不再使用，仅凭最初人数无法判断项目价值。"
+    ],
+    "answer": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "explanation": "B引出现象；C用“但”提出质疑；D解释初始人数不足以判断价值；A用“因此”给出评价建议。",
+    "relatedIds": [],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  },
+  {
+    "id": "exercise6-036",
+    "level": 6,
+    "type": "sentence_ordering",
+    "skill": "正式表达语序",
+    "prompt": "把下列短语组成一句逻辑完整的让步表达。",
+    "options": [
+      "都不能代替",
+      "无论工具多么先进",
+      "对事实的独立核查",
+      "它提供的初步结果"
+    ],
+    "answer": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "explanation": "无论工具多么先进＋它提供的初步结果＋都不能代替＋对事实的独立核查。让步条件在前，后面用“都”保持判断不变。",
+    "relatedIds": [
+      "g6-026"
+    ],
+    "sourceKind": "original",
+    "source": {
+      "kind": "authored-practice",
+      "version": "hsk-practice-2026-12-05",
+      "review": "authored-unreviewed"
+    }
+  }
+]

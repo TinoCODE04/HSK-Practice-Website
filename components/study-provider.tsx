@@ -10,6 +10,7 @@ import {
 } from "react";
 import { emptyProgress, EMPTY_RECORD, mergeBackup } from "@/lib/progress-core";
 import { loadProgress, updateProgress } from "@/lib/local-store";
+import { commitPractice } from "@/lib/practice-core";
 import type {
   Attempt,
   Draft,
@@ -17,6 +18,7 @@ import type {
   ProgressDocument,
   Settings,
   StudySession,
+  PracticeSession,
 } from "@/lib/types";
 type ContextValue = {
   document: ProgressDocument;
@@ -35,6 +37,10 @@ type ContextValue = {
   resolveMistake: (id: string, resolved: boolean) => Promise<boolean>;
   saveDraft: (id: string, draft: Draft) => Promise<boolean>;
   saveSession: (id: string, session: StudySession) => Promise<boolean>;
+  savePractice: (
+    session: PracticeSession,
+    attempt?: Attempt,
+  ) => Promise<boolean>;
   importDocument: (
     incoming: ProgressDocument,
     mode: "merge" | "replace",
@@ -144,6 +150,11 @@ export function StudyProvider({ children }: { children: React.ReactNode }) {
       commit((p) => mergeBackup(p, incoming, mode)),
     [commit],
   );
+  const savePractice = useCallback(
+    (session: PracticeSession, attempt?: Attempt) =>
+      commit((p) => commitPractice(p, session, attempt)),
+    [commit],
+  );
   const reset = useCallback(() => commit(() => emptyProgress()), [commit]);
   const value = useMemo(
     () => ({
@@ -159,6 +170,7 @@ export function StudyProvider({ children }: { children: React.ReactNode }) {
       resolveMistake,
       saveDraft,
       saveSession,
+      savePractice,
       importDocument,
       reset,
     }),
@@ -174,6 +186,7 @@ export function StudyProvider({ children }: { children: React.ReactNode }) {
       resolveMistake,
       saveDraft,
       saveSession,
+      savePractice,
       importDocument,
       reset,
     ],

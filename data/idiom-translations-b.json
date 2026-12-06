@@ -1,0 +1,922 @@
+{
+  "实事求是": {
+    "definition": {
+      "en": "Make judgments grounded in actual circumstances and reliable facts.",
+      "th": "ตัดสินโดยยึดสภาพความเป็นจริงและข้อเท็จจริงที่เชื่อถือได้เป็นหลัก"
+    },
+    "examples": [
+      {
+        "text": "这次销量没有达到预期，汇报时要实事求是，把原因和数据都讲清楚。",
+        "en": "Sales fell short of expectations this time. Our report should stick to the facts and clearly explain both the reasons and the figures.",
+        "th": "ยอดขายครั้งนี้ไม่ถึงเป้า ตอนรายงานต้องยึดข้อเท็จจริงและอธิบายทั้งสาเหตุและตัวเลขให้ชัดเจน"
+      },
+      {
+        "text": "评价这位作者，要实事求是，既看到文字的优点，也指出论证的不足。",
+        "en": "When assessing this author, we should be fair to the facts, recognizing the strengths of the writing while pointing out weaknesses in the argument.",
+        "th": "เวลาประเมินผู้เขียนคนนี้ ควรยึดข้อเท็จจริง มองเห็นทั้งข้อดีของงานเขียนและชี้ให้เห็นจุดอ่อนในการให้เหตุผล"
+      },
+      {
+        "text": "维修师傅实事求是地告诉我，这台旧冰箱还能用，暂时没有更换的必要。",
+        "en": "Based on its actual condition, the repair technician told me that this old refrigerator still worked and did not need replacing yet.",
+        "th": "ช่างซ่อมบอกฉันตามสภาพจริงว่า ตู้เย็นเก่าเครื่องนี้ยังใช้ได้และยังไม่จำเป็นต้องเปลี่ยน"
+      }
+    ]
+  },
+  "恍然大悟": {
+    "definition": {
+      "en": "Suddenly understand something that was previously unclear.",
+      "th": "จู่ ๆ ก็เข้าใจเรื่องที่ก่อนหน้านี้ไม่เข้าใจอย่างกระจ่างแจ้ง"
+    },
+    "examples": [
+      {
+        "text": "老师在图上补了一条辅助线，我才恍然大悟，原来这两个角是相等的。",
+        "en": "Only after the teacher added an auxiliary line to the diagram did it suddenly dawn on me that these two angles were equal.",
+        "th": "พอครูลากเส้นช่วยเพิ่มลงในรูป ฉันก็ถึงบางอ้อว่า ที่แท้มุมสองมุมนี้เท่ากัน"
+      },
+      {
+        "text": "发现收件地址少写了一层楼后，她恍然大悟，难怪快递一直没有送到。",
+        "en": "When she discovered that the delivery address was missing a floor number, she suddenly understood why the parcel still had not arrived.",
+        "th": "เมื่อพบว่าที่อยู่จัดส่งเขียนเลขชั้นไม่ครบ เธอก็เข้าใจทันทีว่าทำไมพัสดุจึงยังส่งมาไม่ถึงเสียที"
+      },
+      {
+        "text": "朋友说他今天要搬家，我恍然大悟，终于明白他为什么借了那么多纸箱。",
+        "en": "When my friend said he was moving today, everything clicked: I finally understood why he had borrowed so many cardboard boxes.",
+        "th": "พอเพื่อนบอกว่าวันนี้จะย้ายบ้าน ฉันก็ถึงบางอ้อ ในที่สุดก็เข้าใจว่าทำไมเขาถึงยืมกล่องกระดาษไปมากขนาดนั้น"
+      }
+    ]
+  },
+  "豁然开朗": {
+    "definition": {
+      "en": "Suddenly open up from a narrow, dark space into a broad, bright one; also, for a confused train of thought to become clear.",
+      "th": "จากที่แคบมืดกลับเปิดกว้างสว่างขึ้นอย่างฉับพลัน และยังหมายถึงความคิดที่เคยสับสนกลับกระจ่างชัดขึ้นทันที"
+    },
+    "examples": [
+      {
+        "text": "穿过狭窄的山口，眼前豁然开朗，一片平缓的草地出现在我们面前。",
+        "en": "After we passed through the narrow mountain gap, the view suddenly opened up, revealing a gently sloping meadow before us.",
+        "th": "เมื่อผ่านช่องเขาแคบ ๆ ไป ทิวทัศน์ตรงหน้าก็เปิดกว้างขึ้นทันที มีทุ่งหญ้าลาดเอียงเล็กน้อยปรากฏอยู่เบื้องหน้า"
+      },
+      {
+        "text": "把几个月的支出画成图表后，我的思路豁然开朗，很快找到了超支的原因。",
+        "en": "Once I charted several months of expenses, my thinking suddenly became clear, and I quickly identified why I had gone over budget.",
+        "th": "หลังจากทำแผนภูมิค่าใช้จ่ายหลายเดือน ความคิดของฉันก็กระจ่างขึ้น และพบสาเหตุที่ใช้เงินเกินงบได้อย่างรวดเร็ว"
+      },
+      {
+        "text": "和导师谈过以后，他心里豁然开朗，意识到换一个研究方向并不等于失败。",
+        "en": "After talking with his supervisor, he saw things in a new light and realized that changing his research direction did not mean he had failed.",
+        "th": "หลังจากคุยกับอาจารย์ที่ปรึกษา เขาก็คิดได้อย่างกระจ่างและตระหนักว่า การเปลี่ยนแนวทางวิจัยไม่ได้เท่ากับความล้มเหลว"
+      }
+    ]
+  },
+  "专心致志": {
+    "definition": {
+      "en": "Focus wholeheartedly on one thing, working seriously without being distracted.",
+      "th": "มุ่งความสนใจทั้งหมดไปที่เรื่องเดียวอย่างตั้งใจจริง โดยไม่วอกแวกไปกับเรื่องอื่น"
+    },
+    "examples": [
+      {
+        "text": "她正专心致志地修复那张旧照片，连午饭送到门口都没有听见。",
+        "en": "She was so absorbed in restoring the old photograph that she did not even hear lunch being delivered to the door.",
+        "th": "เธอจดจ่อกับการซ่อมแซมรูปถ่ายเก่าจนไม่ได้ยินแม้แต่เสียงคนนำอาหารกลางวันมาส่งที่หน้าประตู"
+      },
+      {
+        "text": "图书馆里，几个学生专心致志地查阅资料，桌上的手机始终没有亮过。",
+        "en": "In the library, several students were completely focused on looking up information; the phones on their desks never lit up.",
+        "th": "ในห้องสมุด นักเรียนหลายคนตั้งใจค้นคว้าข้อมูลอย่างจดจ่อ โทรศัพท์บนโต๊ะไม่สว่างขึ้นเลยตลอดเวลา"
+      },
+      {
+        "text": "第一次学包饺子，孩子专心致志地看着外婆的手，生怕漏掉一个动作。",
+        "en": "Learning to make dumplings for the first time, the child watched Grandma’s hands intently, afraid of missing a single movement.",
+        "th": "ตอนหัดห่อเกี๊ยวครั้งแรก เด็กน้อยจ้องมือคุณยายอย่างตั้งใจ กลัวว่าจะพลาดแม้แต่ท่าเดียว"
+      }
+    ]
+  },
+  "全力以赴": {
+    "definition": {
+      "en": "Devote all the effort and resources available to a task or goal.",
+      "th": "ทุ่มเทกำลังที่มีทั้งหมดให้กับงานหรือเป้าหมายอย่างเต็มที่"
+    },
+    "examples": [
+      {
+        "text": "决赛就在下周，队员们决定全力以赴，把配合中暴露的问题逐一解决。",
+        "en": "With the final next week, the team decided to give it their all and address each problem that had emerged in their coordination.",
+        "th": "รอบชิงชนะเลิศจะมีขึ้นสัปดาห์หน้า สมาชิกทีมจึงตัดสินใจทุ่มเต็มที่ แก้ปัญหาการประสานงานที่พบทีละข้อ"
+      },
+      {
+        "text": "为了赶在雨季前修好屋顶，施工队全力以赴，连续几天协调材料和人员。",
+        "en": "To finish repairing the roof before the rainy season, the construction crew went all out, coordinating materials and personnel for several days in a row.",
+        "th": "เพื่อซ่อมหลังคาให้เสร็จก่อนฤดูฝน ทีมก่อสร้างทุ่มเทอย่างเต็มที่ ประสานงานเรื่องวัสดุและคนงานติดต่อกันหลายวัน"
+      },
+      {
+        "text": "这次申请我已经全力以赴，即使没有被录取，也能坦然面对结果。",
+        "en": "I have given this application my all, so even if I am not admitted, I can accept the outcome calmly.",
+        "th": "ฉันทุ่มเทเต็มที่กับการสมัครครั้งนี้แล้ว ต่อให้ไม่ได้รับเข้าเรียน ก็สามารถยอมรับผลได้อย่างสบายใจ"
+      }
+    ]
+  },
+  "竭尽全力": {
+    "definition": {
+      "en": "Use every bit of one’s strength and make the greatest possible effort.",
+      "th": "ใช้กำลังทั้งหมดที่มี พยายามอย่างสุดความสามารถ"
+    },
+    "examples": [
+      {
+        "text": "面对突如其来的订单，店员们竭尽全力打包，终于在取货前完成了准备。",
+        "en": "Faced with an unexpected order, the shop assistants worked as hard as they could to pack it and finally had everything ready before pickup.",
+        "th": "เมื่อมีคำสั่งซื้อเข้ามาอย่างไม่ทันตั้งตัว พนักงานร้านก็เร่งบรรจุสินค้าอย่างสุดความสามารถ จนเตรียมเสร็จทันก่อนลูกค้ามารับ"
+      },
+      {
+        "text": "救援人员竭尽全力清理通道，让被困的居民尽快撤到安全地带。",
+        "en": "The rescue workers did everything they could to clear a passage so that the trapped residents could reach safety as quickly as possible.",
+        "th": "เจ้าหน้าที่กู้ภัยพยายามสุดกำลังเพื่อเปิดทาง ให้ผู้อยู่อาศัยที่ติดอยู่ภายในอพยพไปยังที่ปลอดภัยได้โดยเร็วที่สุด"
+      },
+      {
+        "text": "虽然对手很强，她仍竭尽全力跑完了最后一圈，没有提前放弃。",
+        "en": "Although her opponents were strong, she gave everything she had to finish the final lap instead of giving up early.",
+        "th": "แม้คู่แข่งจะแข็งแกร่ง เธอก็ยังวิ่งรอบสุดท้ายจนจบอย่างสุดกำลัง โดยไม่ยอมแพ้ก่อนถึงเส้นชัย"
+      }
+    ]
+  },
+  "坚持不懈": {
+    "definition": {
+      "en": "Persist in a goal or course of action without letting up or readily giving up.",
+      "th": "มุ่งมั่นทำตามเป้าหมายหรือดำเนินการอย่างต่อเนื่อง ไม่หย่อนความพยายามหรือยอมแพ้ง่าย ๆ"
+    },
+    "examples": [
+      {
+        "text": "他坚持不懈地练习发音，每周都录一段朗读，半年后终于能听出自己的进步。",
+        "en": "He persistently practiced his pronunciation, recording a reading every week, and after six months he could finally hear his own improvement.",
+        "th": "เขาฝึกออกเสียงอย่างไม่ย่อท้อ อัดเสียงอ่านทุกสัปดาห์ ผ่านไปครึ่งปีจึงได้ยินพัฒนาการของตัวเองในที่สุด"
+      },
+      {
+        "text": "这片荒地能够恢复生机，离不开志愿者多年来坚持不懈的维护。",
+        "en": "This barren patch of land could not have come back to life without the volunteers’ tireless care over many years.",
+        "th": "พื้นที่รกร้างแห่งนี้กลับมามีชีวิตชีวาได้ ก็เพราะอาสาสมัครดูแลอย่างไม่ย่อท้อตลอดหลายปี"
+      },
+      {
+        "text": "连续几次投稿被退回后，她仍坚持不懈，认真修改故事里的每个细节。",
+        "en": "Even after several consecutive submissions were rejected, she persevered, carefully revising every detail of her story.",
+        "th": "แม้ส่งต้นฉบับไปแล้วถูกปฏิเสธติดต่อกันหลายครั้ง เธอก็ยังไม่ย่อท้อ และตั้งใจแก้ไขทุกรายละเอียดในเรื่อง"
+      }
+    ]
+  },
+  "持之以恒": {
+    "definition": {
+      "en": "Keep doing something over the long term with steady perseverance.",
+      "th": "ทำสิ่งหนึ่งอย่างต่อเนื่องยาวนานด้วยความมุ่งมั่นสม่ำเสมอ"
+    },
+    "examples": [
+      {
+        "text": "每天只背几个新词也有价值，关键是持之以恒，定期复习。",
+        "en": "Learning just a few new words each day is still worthwhile; the key is to keep at it consistently and review regularly.",
+        "th": "แม้จะท่องศัพท์ใหม่วันละไม่กี่คำก็มีคุณค่า สิ่งสำคัญคือทำอย่างต่อเนื่องและทบทวนเป็นประจำ"
+      },
+      {
+        "text": "他持之以恒地记录候鸟的到来时间，这本笔记已经写了十年。",
+        "en": "He has faithfully recorded the arrival dates of migratory birds, filling this notebook for ten years now.",
+        "th": "เขาจดบันทึกวันที่นกอพยพมาถึงอย่างสม่ำเสมอ สมุดเล่มนี้จดต่อเนื่องมาสิบปีแล้ว"
+      },
+      {
+        "text": "社区垃圾分类不能只靠一次宣传，还要持之以恒地指导和改进。",
+        "en": "Waste sorting in the community cannot depend on a single publicity campaign; it also needs sustained guidance and improvement.",
+        "th": "การแยกขยะในชุมชนอาศัยการรณรงค์เพียงครั้งเดียวไม่ได้ ยังต้องให้คำแนะนำและปรับปรุงอย่างต่อเนื่องด้วย"
+      }
+    ]
+  },
+  "循序渐进": {
+    "definition": {
+      "en": "Progress or improve gradually, following a sensible sequence of steps.",
+      "th": "ค่อย ๆ ก้าวหน้าหรือพัฒนาไปตามลำดับและขั้นตอนที่เหมาะสม"
+    },
+    "examples": [
+      {
+        "text": "这套教材从短句练习到整段表达，安排得循序渐进。",
+        "en": "This textbook progresses step by step, from practicing short sentences to expressing ideas in full paragraphs.",
+        "th": "ตำราชุดนี้เรียงเนื้อหาจากการฝึกประโยคสั้นไปสู่การสื่อความเป็นย่อหน้าอย่างเป็นขั้นเป็นตอน"
+      },
+      {
+        "text": "刚开始跑步时，他选择循序渐进，每周根据身体感受适当增加距离。",
+        "en": "When he first started running, he chose to build up gradually, increasing the distance a little each week according to how his body felt.",
+        "th": "ตอนเริ่มวิ่งใหม่ ๆ เขาเลือกค่อยเป็นค่อยไป เพิ่มระยะทางแต่ละสัปดาห์ตามสภาพร่างกายอย่างเหมาะสม"
+      },
+      {
+        "text": "公司准备循序渐进地推行新流程，先让一个小组试用，再逐步扩大范围。",
+        "en": "The company plans to introduce the new process in stages, first trying it with one small team and then gradually expanding its use.",
+        "th": "บริษัทเตรียมใช้กระบวนการใหม่อย่างเป็นขั้นตอน ให้กลุ่มเล็กกลุ่มหนึ่งทดลองใช้ก่อน แล้วจึงค่อย ๆ ขยายขอบเขต"
+      }
+    ]
+  },
+  "熟能生巧": {
+    "definition": {
+      "en": "Repeated practice builds proficiency and gradually leads to skillful techniques.",
+      "th": "เมื่อฝึกจนชำนาญแล้ว ก็จะค่อย ๆ รู้วิธีทำที่คล่องแคล่วและมีชั้นเชิง"
+    },
+    "examples": [
+      {
+        "text": "第一次切土豆丝时我总切得很粗，妈妈说熟能生巧，让我先把动作练稳。",
+        "en": "The first time I julienned potatoes, I kept cutting the strips too thick. Mom said skill comes with practice and told me to get my movements steady first.",
+        "th": "ตอนหั่นมันฝรั่งเป็นเส้นครั้งแรก ฉันหั่นได้แต่เส้นใหญ่ ๆ แม่บอกว่าฝึกจนชำนาญแล้วจะคล่องเอง ให้ฉันฝึกมือให้มั่นคงก่อน"
+      },
+      {
+        "text": "售票员很快就能查出复杂路线，熟能生巧，许多常见的换乘方案他早已记熟。",
+        "en": "The ticket clerk can look up complicated routes in no time. Practice makes perfect: he has long since memorized many common transfer options.",
+        "th": "พนักงานขายตั๋วค้นหาเส้นทางซับซ้อนได้อย่างรวดเร็ว เพราะทำบ่อยจนชำนาญ เขาจำวิธีต่อรถที่พบบ่อยได้ขึ้นใจมานานแล้ว"
+      },
+      {
+        "text": "练习口头介绍时，不必因为偶尔停顿就灰心，熟能生巧，多说几遍会更顺畅。",
+        "en": "When practicing a spoken introduction, do not lose heart over an occasional pause. Skill comes with practice, and repeating it a few more times will make it flow more smoothly.",
+        "th": "เวลาฝึกพูดแนะนำ อย่าเพิ่งท้อเพราะหยุดชะงักเป็นบางครั้ง ฝึกบ่อย ๆ ก็จะคล่อง พูดซ้ำอีกสักสองสามรอบจะลื่นไหลขึ้น"
+      }
+    ]
+  },
+  "举一反三": {
+    "definition": {
+      "en": "Understand a principle from one example and apply it to other similar situations.",
+      "th": "เข้าใจหลักจากตัวอย่างหนึ่ง แล้วนำไปประยุกต์กับสถานการณ์อื่นที่คล้ายกันได้"
+    },
+    "examples": [
+      {
+        "text": "老师只分析了一道例题，她就能举一反三，独立解出后面几道结构相似的题。",
+        "en": "The teacher analyzed just one sample problem, and she was able to apply the same reasoning to solve the next few similarly structured problems on her own.",
+        "th": "ครูอธิบายโจทย์ตัวอย่างเพียงข้อเดียว เธอก็จับหลักไปประยุกต์ และแก้โจทย์ที่มีโครงสร้างคล้ายกันอีกหลายข้อได้เอง"
+      },
+      {
+        "text": "学会调整一张照片的亮度后，他举一反三，也弄懂了怎样改善一组照片的明暗。",
+        "en": "After learning to adjust the brightness of one photo, he applied the same principles and worked out how to improve the light and dark areas in a whole set of photos.",
+        "th": "หลังจากปรับความสว่างของภาพหนึ่งได้ เขาก็นำหลักเดียวกันไปประยุกต์ จนเข้าใจวิธีปรับแสงเงาของภาพทั้งชุดด้วย"
+      },
+      {
+        "text": "这次退货暴露了包装问题，我们应当举一反三，检查其他易碎商品是否也有同样的隐患。",
+        "en": "This return revealed a packaging problem. We should learn from it and check whether other fragile products face the same risk.",
+        "th": "การคืนสินค้าครั้งนี้ทำให้พบปัญหาบรรจุภัณฑ์ เราควรนำบทเรียนนี้ไปพิจารณาสินค้าอื่นด้วย และตรวจว่าสินค้าแตกหักง่ายชนิดอื่นมีความเสี่ยงเดียวกันหรือไม่"
+      }
+    ]
+  },
+  "事半功倍": {
+    "definition": {
+      "en": "Achieve greater results with relatively little effort.",
+      "th": "ใช้แรงค่อนข้างน้อย แต่ได้ผลลัพธ์มาก"
+    },
+    "examples": [
+      {
+        "text": "先把错题按原因分类，再集中练习薄弱部分，复习往往能事半功倍。",
+        "en": "Sorting your mistakes by cause before focusing on your weak areas can often make revision far more effective with less effort.",
+        "th": "ถ้าแยกข้อที่ทำผิดตามสาเหตุก่อน แล้วค่อยเน้นฝึกจุดอ่อน ก็มักจะทบทวนได้ผลมากขึ้นโดยใช้แรงน้อยลง"
+      },
+      {
+        "text": "搬家前给每个箱子标明房间，到了新家整理起来就能事半功倍。",
+        "en": "Labeling each box with its destination room before moving can make unpacking at your new home much easier and more efficient.",
+        "th": "ก่อนย้ายบ้าน หากติดชื่อห้องไว้บนกล่องแต่ละใบ พอถึงบ้านใหม่ก็จะจัดของได้สะดวกและได้ผลมากขึ้นโดยใช้แรงน้อยลง"
+      },
+      {
+        "text": "团队建立了共用的资料库，新人不用反复询问，培训也取得了事半功倍的效果。",
+        "en": "The team created a shared resource library, so new staff no longer need to keep asking the same questions, and training now delivers better results with less effort.",
+        "th": "ทีมสร้างคลังข้อมูลส่วนกลาง พนักงานใหม่จึงไม่ต้องถามซ้ำ ๆ และการฝึกอบรมก็ได้ผลดีขึ้นโดยใช้แรงน้อยลง"
+      }
+    ]
+  },
+  "事倍功半": {
+    "definition": {
+      "en": "Put in a great deal of effort but achieve very little.",
+      "th": "ลงแรงมาก แต่ได้ผลลัพธ์น้อย"
+    },
+    "examples": [
+      {
+        "text": "他边看视频边背单词，坐了两个小时也没记住多少，真是事倍功半。",
+        "en": "He studied vocabulary while watching videos, and after two hours he had remembered very little: a lot of effort for very little return.",
+        "th": "เขาท่องศัพท์ไปดูวิดีโอไป นั่งอยู่สองชั่วโมงก็จำได้ไม่เท่าไร เป็นการลงแรงมากแต่ได้ผลน้อยจริง ๆ"
+      },
+      {
+        "text": "如果不先确认客户的需求，设计稿改了又改，只会事倍功半。",
+        "en": "If we do not clarify the client’s needs first, revising the design again and again will only mean more work for poorer results.",
+        "th": "ถ้าไม่ยืนยันความต้องการของลูกค้าก่อน การแก้แบบซ้ำแล้วซ้ำเล่าก็มีแต่จะทำให้ลงแรงมากแต่ได้ผลน้อย"
+      },
+      {
+        "text": "收纳前没有清点物品，她把同一批箱子来回搬了好几次，结果事倍功半。",
+        "en": "Because she had not taken stock before organizing things, she moved the same boxes back and forth several times, ending up doing a lot of work for little result.",
+        "th": "เธอไม่ได้ตรวจนับของก่อนจัดเก็บ จึงต้องย้ายกล่องชุดเดิมไปมาหลายรอบ สุดท้ายลงแรงมากแต่ได้ผลน้อย"
+      }
+    ]
+  },
+  "半途而废": {
+    "definition": {
+      "en": "Stop and abandon something before it is finished.",
+      "th": "เลิกทำกลางคันก่อนที่งานหรือสิ่งนั้นจะเสร็จ"
+    },
+    "examples": [
+      {
+        "text": "吉他才学了两周，他就想把琴收起来，姐姐劝他不要遇到一点困难就半途而废。",
+        "en": "After only two weeks of guitar lessons, he wanted to put the guitar away. His older sister urged him not to give up at the first little difficulty.",
+        "th": "เพิ่งเรียนกีตาร์ได้สองสัปดาห์ เขาก็คิดจะเก็บกีตาร์แล้ว พี่สาวจึงเตือนว่าอย่าเลิกกลางคันเพียงเพราะเจออุปสรรคนิดหน่อย"
+      },
+      {
+        "text": "这本社区口述史已经采访了十几位老人，大家都不愿让整理工作半途而废。",
+        "en": "More than a dozen older residents had already been interviewed for this community oral history, and nobody wanted the work of compiling it to be abandoned halfway through.",
+        "th": "โครงการหนังสือประวัติชุมชนจากคำบอกเล่านี้สัมภาษณ์ผู้สูงอายุไปแล้วสิบกว่าคน ทุกคนจึงไม่อยากให้การเรียบเรียงต้องล้มเลิกกลางคัน"
+      },
+      {
+        "text": "她把每周的写作时间固定下来，提醒自己不要像上次那样半途而废。",
+        "en": "She set aside a fixed time for writing every week, reminding herself not to give up partway through as she had last time.",
+        "th": "เธอกำหนดเวลาเขียนในแต่ละสัปดาห์ให้แน่นอน เพื่อเตือนตัวเองว่าอย่าล้มเลิกกลางคันเหมือนครั้งก่อน"
+      }
+    ]
+  },
+  "功亏一篑": {
+    "definition": {
+      "en": "Fail just short of completion because of one final missing step, leaving earlier efforts without their intended result.",
+      "th": "พลาดความสำเร็จทั้งที่ใกล้เสร็จแล้ว เพราะขาดขั้นตอนสำคัญสุดท้าย ทำให้ความพยายามที่ผ่านมาไม่บรรลุผลตามควร"
+    },
+    "examples": [
+      {
+        "text": "申请材料已经全部准备好，却因错过最后的提交时间而功亏一篑。",
+        "en": "All the application materials were ready, but missing the final submission deadline caused the whole effort to fall short at the last hurdle.",
+        "th": "เอกสารสมัครเตรียมพร้อมหมดแล้ว แต่กลับพลาดกำหนดส่งสุดท้าย จึงเสียโอกาสสำเร็จทั้งที่เหลืออีกเพียงขั้นเดียว"
+      },
+      {
+        "text": "比赛还剩最后一分钟，队长提醒大家守住阵形，别在终场前功亏一篑。",
+        "en": "With just one minute left in the match, the captain reminded everyone to hold their formation and not let all their efforts come to nothing just before the final whistle.",
+        "th": "การแข่งขันเหลืออีกเพียงหนึ่งนาที กัปตันเตือนทุกคนให้รักษาตำแหน่งไว้ อย่าให้ความพยายามสูญเปล่าในช่วงก่อนจบเกม"
+      },
+      {
+        "text": "模型快搭完时底座突然倾斜，他赶紧加固支撑，避免几周的工作功亏一篑。",
+        "en": "When the almost-finished model’s base suddenly tilted, he quickly reinforced its supports to keep weeks of work from being ruined at the last moment.",
+        "th": "ขณะต่อโมเดลใกล้เสร็จ ฐานกลับเอียงอย่างกะทันหัน เขาจึงรีบเสริมที่ค้ำให้แข็งแรง เพื่อไม่ให้งานหลายสัปดาห์พังลงตอนใกล้สำเร็จ"
+      }
+    ]
+  },
+  "急于求成": {
+    "definition": {
+      "en": "Be overly impatient for success or results, wanting to achieve them very quickly.",
+      "th": "ใจร้อนอยากประสบความสำเร็จหรือเห็นผลเร็วเกินไป"
+    },
+    "examples": [
+      {
+        "text": "学书法不能急于求成，连基本笔画都没练稳，就急着写长篇作品，很容易养成坏习惯。",
+        "en": "You cannot rush success when learning calligraphy. Trying to write long pieces before mastering the basic strokes can easily lead to bad habits.",
+        "th": "เรียนคัดพู่กันจีนต้องไม่ใจร้อนอยากเห็นผลเร็ว ถ้ายังฝึกเส้นพื้นฐานได้ไม่มั่นคงก็รีบเขียนงานยาว ๆ จะติดนิสัยที่ผิดได้ง่าย"
+      },
+      {
+        "text": "新开的店还没有稳定客源，店主却急于求成，一口气租下了隔壁两个铺面。",
+        "en": "The new shop did not yet have a steady customer base, but its owner was so eager for quick success that he rented both neighboring storefronts in one go.",
+        "th": "ร้านที่เพิ่งเปิดยังไม่มีฐานลูกค้าประจำ แต่เจ้าของกลับใจร้อนอยากสำเร็จเร็ว จึงเช่าห้องร้านข้าง ๆ เพิ่มทีเดียวสองห้อง"
+      },
+      {
+        "text": "孩子刚开始尝试自己穿衣服，家长不必急于求成，可以多给他一点时间。",
+        "en": "The child has only just begun trying to dress himself. His parents need not rush for results; they can give him a little more time.",
+        "th": "ลูกเพิ่งเริ่มลองใส่เสื้อผ้าเอง พ่อแม่ไม่จำเป็นต้องรีบให้เห็นผล ควรให้เวลาเขาอีกหน่อย"
+      }
+    ]
+  },
+  "急功近利": {
+    "definition": {
+      "en": "Chase immediate achievements and benefits without enough thought for the long term.",
+      "th": "มุ่งหวังแต่ผลงานและผลประโยชน์เฉพาะหน้า โดยขาดการคำนึงถึงระยะยาว"
+    },
+    "examples": [
+      {
+        "text": "为了让本季度的数字好看，公司削减了必要的设备维护，这种急功近利的做法留下了隐患。",
+        "en": "To make this quarter’s figures look good, the company cut essential equipment maintenance, leaving hidden risks through its pursuit of quick gains.",
+        "th": "เพื่อให้ตัวเลขไตรมาสนี้ดูดี บริษัทตัดการบำรุงรักษาอุปกรณ์ที่จำเป็น วิธีที่มุ่งผลประโยชน์เฉพาะหน้าเช่นนี้ทำให้เกิดความเสี่ยงแฝง"
+      },
+      {
+        "text": "培养年轻演员需要时间，剧团不能急功近利，只看哪部戏能立刻卖出更多票。",
+        "en": "Developing young actors takes time. The theater company cannot chase short-term gains by looking only at which production will immediately sell more tickets.",
+        "th": "การพัฒนานักแสดงรุ่นใหม่ต้องใช้เวลา คณะละครจะมุ่งแต่ผลประโยชน์เฉพาะหน้า ดูเพียงว่าละครเรื่องไหนขายตั๋วได้มากขึ้นทันทีไม่ได้"
+      },
+      {
+        "text": "他不愿靠夸大宣传换来一时订单，认为做生意太急功近利会失去顾客的信任。",
+        "en": "He refused to gain a few short-lived orders through exaggerated advertising, believing that chasing quick profits in business would cost him customers’ trust.",
+        "th": "เขาไม่ยอมใช้โฆษณาเกินจริงเพื่อแลกกับคำสั่งซื้อชั่วครั้งชั่วคราว เพราะเห็นว่าการทำธุรกิจโดยมุ่งผลประโยชน์เฉพาะหน้ามากเกินไปจะทำให้เสียความเชื่อใจจากลูกค้า"
+      }
+    ]
+  },
+  "精益求精": {
+    "definition": {
+      "en": "Keep striving for even higher quality after already doing something well.",
+      "th": "แม้ทำได้ดีอยู่แล้ว ก็ยังมุ่งปรับปรุงให้มีคุณภาพดียิ่งขึ้น"
+    },
+    "examples": [
+      {
+        "text": "这张海报已经通过审核，设计师仍对文字间距精益求精，又调整了几处细节。",
+        "en": "Although the poster had already been approved, the designer kept refining the spacing between the letters and adjusted several more details.",
+        "th": "โปสเตอร์นี้ผ่านการอนุมัติแล้ว แต่นักออกแบบยังพยายามปรับระยะห่างตัวอักษรให้ดียิ่งขึ้น และแก้รายละเอียดเพิ่มอีกหลายจุด"
+      },
+      {
+        "text": "老木匠做的椅子既稳又舒服，但他仍精益求精，不断改进靠背的弧度。",
+        "en": "The old carpenter’s chairs were already sturdy and comfortable, but he still strove to improve them, continually refining the curve of the backrest.",
+        "th": "เก้าอี้ที่ช่างไม้สูงวัยทำทั้งมั่นคงและนั่งสบายอยู่แล้ว แต่เขายังมุ่งทำให้ดีขึ้น ปรับความโค้งของพนักพิงอยู่เสมอ"
+      },
+      {
+        "text": "她把已经演熟的曲子重新录了一遍，听出细微的问题后继续练习，这份精益求精的态度让我佩服。",
+        "en": "She recorded a piece she already knew well once more, then kept practicing after hearing tiny flaws. I admired her determination to keep improving.",
+        "th": "เธออัดเสียงเพลงที่เล่นคล่องแล้วใหม่อีกครั้ง พอฟังพบข้อบกพร่องเล็กน้อยก็ฝึกต่อ ทัศนคติที่มุ่งทำให้ดียิ่งขึ้นของเธอทำให้ฉันชื่นชม"
+      }
+    ]
+  },
+  "精打细算": {
+    "definition": {
+      "en": "Plan and calculate spending or resource use carefully to keep it economical and sensible.",
+      "th": "วางแผนและคำนวณค่าใช้จ่ายหรือการใช้ทรัพยากรอย่างรอบคอบ เพื่อให้ประหยัดและเหมาะสม"
+    },
+    "examples": [
+      {
+        "text": "为了攒够搬家的费用，她每月都精打细算，先列出房租、水电和交通等必要开支。",
+        "en": "To save enough for moving, she budgeted carefully each month, first listing essential expenses such as rent, utilities, and transport.",
+        "th": "เพื่อเก็บเงินค่าขนย้ายให้พอ เธอวางแผนใช้เงินอย่างรอบคอบทุกเดือน โดยเริ่มจากแจกแจงค่าใช้จ่ายจำเป็น เช่น ค่าเช่า ค่าน้ำค่าไฟ และค่าเดินทาง"
+      },
+      {
+        "text": "这次展览经费有限，策划组精打细算，把旧展架重新刷漆后继续使用。",
+        "en": "With a limited exhibition budget, the planning team managed every expense carefully, repainting the old display stands and using them again.",
+        "th": "นิทรรศการครั้งนี้มีงบจำกัด ทีมวางแผนจึงคิดคำนวณอย่างประหยัด นำขาตั้งจัดแสดงเก่ามาทาสีแล้วใช้ต่อ"
+      },
+      {
+        "text": "爷爷买菜总会精打细算，但遇到家里真正需要的东西，他从不勉强省下那笔钱。",
+        "en": "Grandpa always watches every penny when buying groceries, but when the family truly needs something, he never insists on saving that money.",
+        "th": "คุณปู่คิดคำนวณอย่างประหยัดทุกครั้งที่ไปซื้ออาหาร แต่ถ้าเป็นของที่บ้านจำเป็นต้องใช้จริง ๆ ท่านก็ไม่เคยฝืนประหยัดเงินส่วนนั้น"
+      }
+    ]
+  },
+  "量力而行": {
+    "definition": {
+      "en": "Assess your abilities and circumstances, then act within what you can reasonably manage.",
+      "th": "ประเมินกำลังความสามารถและเงื่อนไขของตน แล้วทำในขอบเขตที่รับไหว ไม่ฝืนเกินตัว"
+    },
+    "examples": [
+      {
+        "text": "买第一套摄影设备时要量力而行，先选能满足日常需要的，不必一下子买齐所有镜头。",
+        "en": "When buying your first photography equipment, stay within your means. Start with what meets your everyday needs rather than buying every lens at once.",
+        "th": "ตอนซื้ออุปกรณ์ถ่ายภาพชุดแรกควรดูตามกำลังของตัวเอง เลือกที่ตอบโจทย์การใช้ประจำวันก่อน ไม่จำเป็นต้องซื้อเลนส์ให้ครบทีเดียว"
+      },
+      {
+        "text": "这条登山路线较长，领队提醒大家量力而行，体力不足时可以在中途的休息站折返。",
+        "en": "This hiking route is fairly long. The leader reminded everyone to stay within their abilities and turn back at a rest stop along the way if their stamina ran low.",
+        "th": "เส้นทางขึ้นเขานี้ยาวพอสมควร ผู้นำกลุ่มเตือนให้ทุกคนทำตามกำลัง หากแรงไม่พอก็สามารถกลับลงจากจุดพักระหว่างทางได้"
+      },
+      {
+        "text": "同时兼顾工作和学习，她决定量力而行，这学期只选两门晚间课程。",
+        "en": "Juggling work and study, she decided to be realistic about what she could manage and take only two evening courses this semester.",
+        "th": "เมื่อต้องทำงานควบคู่กับการเรียน เธอจึงตัดสินใจทำเท่าที่ไหว และลงเรียนภาคค่ำเพียงสองวิชาในเทอมนี้"
+      }
+    ]
+  },
+  "力所能及": {
+    "definition": {
+      "en": "Within the limits of one’s strength or abilities.",
+      "th": "อยู่ในขอบเขตที่กำลังหรือความสามารถของตนทำได้"
+    },
+    "examples": [
+      {
+        "text": "孩子年纪还小，收拾自己的玩具就是他力所能及的家务。",
+        "en": "The child is still young, so putting away his own toys is a household chore he can manage.",
+        "th": "ลูกยังเล็ก การเก็บของเล่นของตัวเองจึงเป็นงานบ้านที่เขาทำได้ตามกำลัง"
+      },
+      {
+        "text": "我不会修电脑，但可以帮你整理故障出现的时间，做一点力所能及的事。",
+        "en": "I cannot repair computers, but I can help you put together a record of when the problems occurred and do what I can to help.",
+        "th": "ฉันซ่อมคอมพิวเตอร์ไม่เป็น แต่ช่วยรวบรวมเวลาที่เกิดปัญหาให้ได้ เป็นการช่วยในสิ่งที่ฉันทำได้"
+      },
+      {
+        "text": "退休后，她每周到社区图书室做些力所能及的工作，替读者登记借阅信息。",
+        "en": "After retiring, she goes to the community reading room each week to do work within her abilities, recording borrowing details for readers.",
+        "th": "หลังเกษียณ เธอไปห้องสมุดชุมชนทุกสัปดาห์เพื่อช่วยงานเท่าที่ทำได้ โดยลงทะเบียนข้อมูลการยืมหนังสือให้ผู้อ่าน"
+      }
+    ]
+  },
+  "劳逸结合": {
+    "definition": {
+      "en": "Arrange labor, work, or study together with appropriate rest in a balanced way.",
+      "th": "จัดการใช้แรง ทำงาน หรือเรียนให้สมดุลกับการพักผ่อนอย่างเหมาะสม"
+    },
+    "examples": [
+      {
+        "text": "复习期间，她尽量劳逸结合，完成一段学习任务后就起身走动一会儿。",
+        "en": "During revision, she tries to balance study with rest, getting up and moving around for a while after each study session.",
+        "th": "ช่วงทบทวนบทเรียน เธอพยายามเรียนสลับกับพัก เมื่อทำงานเรียนเสร็จช่วงหนึ่งก็ลุกเดินยืดเส้นยืดสายสักพัก"
+      },
+      {
+        "text": "项目进入忙碌阶段，负责人重新安排轮班，希望大家能够劳逸结合。",
+        "en": "As the project entered a busy phase, the person in charge rearranged the shifts so that everyone could balance work and rest.",
+        "th": "เมื่อโครงการเข้าสู่ช่วงงานยุ่ง ผู้รับผิดชอบก็จัดกะใหม่ โดยหวังให้ทุกคนได้ทำงานและพักผ่อนอย่างสมดุล"
+      },
+      {
+        "text": "周末整理完阳台后，一家人到附近公园散步，也算劳逸结合。",
+        "en": "After tidying the balcony over the weekend, the family went for a walk in a nearby park, combining work with relaxation.",
+        "th": "หลังจากจัดระเบียงเสร็จในวันหยุดสุดสัปดาห์ ทั้งครอบครัวก็ไปเดินเล่นที่สวนใกล้บ้าน ถือว่าได้ทำงานสลับกับพักผ่อน"
+      }
+    ]
+  },
+  "脚踏实地": {
+    "definition": {
+      "en": "Work earnestly and practically, starting from reality and carrying things out step by step.",
+      "th": "ทำสิ่งต่าง ๆ อย่างจริงจังและมั่นคง ยึดความเป็นจริงและลงมือทำทีละขั้น"
+    },
+    "examples": [
+      {
+        "text": "他想成为工程师，于是脚踏实地地补习数学，并认真完成每一次实训。",
+        "en": "He wanted to become an engineer, so he steadily worked on his math and took every practical training assignment seriously.",
+        "th": "เขาอยากเป็นวิศวกร จึงลงมือเรียนเสริมคณิตศาสตร์อย่างจริงจังเป็นขั้นเป็นตอน และตั้งใจทำการฝึกปฏิบัติทุกครั้ง"
+      },
+      {
+        "text": "新经理没有急着提出宏大的口号，而是脚踏实地，从清理积压订单做起。",
+        "en": "The new manager did not rush to announce grand slogans. Instead, he took a practical approach, starting by clearing the backlog of orders.",
+        "th": "ผู้จัดการคนใหม่ไม่ได้รีบประกาศคำขวัญใหญ่โต แต่ลงมือทำอย่างจริงจังจากงานพื้นฐาน โดยเริ่มจัดการคำสั่งซื้อที่ค้างอยู่"
+      },
+      {
+        "text": "这家小店能留住老顾客，靠的是店主脚踏实地地做好每一顿饭。",
+        "en": "This little shop retains its regular customers because the owner puts honest, steady effort into preparing every meal well.",
+        "th": "ร้านเล็ก ๆ แห่งนี้รักษาลูกค้าประจำไว้ได้ เพราะเจ้าของตั้งใจลงมือทำอาหารทุกมื้อให้ออกมาดีอย่างสม่ำเสมอ"
+      }
+    ]
+  },
+  "胸有成竹": {
+    "definition": {
+      "en": "Have a clear plan and firm confidence before taking action.",
+      "th": "มีแผนชัดเจนและมั่นใจพร้อมก่อนลงมือทำ"
+    },
+    "examples": [
+      {
+        "text": "客户问起安装步骤时，技术员胸有成竹，拿出早已准备好的示意图逐项说明。",
+        "en": "When the client asked about the installation steps, the technician confidently took out a diagram he had prepared in advance and explained each step.",
+        "th": "เมื่อลูกค้าถามขั้นตอนการติดตั้ง ช่างก็หยิบแผนภาพที่เตรียมไว้ล่วงหน้าออกมาอธิบายทีละขั้นด้วยความมั่นใจ"
+      },
+      {
+        "text": "其他人还在担心雨天怎么举办市集，组织者已经胸有成竹，室内场地早就联系好了。",
+        "en": "While others were still worried about holding the market in the rain, the organizer already had a clear plan: an indoor venue had been arranged long before.",
+        "th": "ขณะที่คนอื่นยังกังวลว่าจะจัดตลาดอย่างไรถ้าฝนตก ผู้จัดก็มีแผนพร้อมอย่างมั่นใจแล้ว เพราะติดต่อสถานที่ในร่มไว้ล่วงหน้านานแล้ว"
+      },
+      {
+        "text": "上台前，她又看了一眼提纲，想到自己已经练习了许多遍，顿时胸有成竹。",
+        "en": "Before going onstage, she glanced at her outline again. Remembering how many times she had practiced, she suddenly felt thoroughly prepared and confident.",
+        "th": "ก่อนขึ้นเวที เธอมองโครงร่างอีกครั้ง เมื่อนึกได้ว่าตัวเองฝึกซ้อมมาหลายรอบแล้ว ก็รู้สึกพร้อมและมั่นใจขึ้นทันที"
+      }
+    ]
+  },
+  "井井有条": {
+    "definition": {
+      "en": "Clearly organized, neatly arranged, and orderly.",
+      "th": "มีระเบียบแบบแผนชัดเจน จัดวางเรียบร้อยเป็นสัดส่วน"
+    },
+    "examples": [
+      {
+        "text": "厨房虽小，却被她收拾得井井有条，常用的调料一伸手就能拿到。",
+        "en": "Although the kitchen is small, she keeps it so neatly organized that the seasonings she uses most are always within reach.",
+        "th": "แม้ห้องครัวจะเล็ก แต่เธอจัดไว้อย่างเป็นระเบียบ เครื่องปรุงที่ใช้บ่อยเอื้อมมือไปก็หยิบได้เลย"
+      },
+      {
+        "text": "他把探亲期间的车票、住宿和接送安排得井井有条，家人省心了不少。",
+        "en": "He organized the tickets, accommodation, and pickups for the family visit so carefully that everyone had much less to worry about.",
+        "th": "เขาจัดการตั๋ว ที่พัก และการรับส่งระหว่างไปเยี่ยมญาติไว้อย่างเป็นระเบียบ ทำให้ครอบครัวสบายใจขึ้นมาก"
+      },
+      {
+        "text": "仓库里的零件按型号分类，进出记录也很清楚，整个仓库管理得井井有条。",
+        "en": "The warehouse’s parts are sorted by model, and its incoming and outgoing records are clear. The whole warehouse is managed in a thoroughly orderly way.",
+        "th": "อะไหล่ในโกดังแยกตามรุ่น บันทึกการรับเข้าและเบิกออกก็ชัดเจน โกดังทั้งหมดได้รับการจัดการอย่างเป็นระเบียบ"
+      }
+    ]
+  },
+  "有条不紊": {
+    "definition": {
+      "en": "Proceed in a clear, orderly sequence without confusion.",
+      "th": "ดำเนินไปอย่างมีลำดับขั้นตอนชัดเจน ไม่สับสนวุ่นวาย"
+    },
+    "examples": [
+      {
+        "text": "虽然候车大厅人很多，工作人员仍有条不紊地引导旅客分批上车。",
+        "en": "Although the waiting hall was crowded, the staff continued calmly and methodically guiding passengers to board in groups.",
+        "th": "แม้โถงพักผู้โดยสารจะมีคนมาก เจ้าหน้าที่ก็ยังนำผู้โดยสารขึ้นรถเป็นกลุ่ม ๆ อย่างเป็นระเบียบไม่สับสน"
+      },
+      {
+        "text": "接到临时任务后，她先列出清单，再联系各方，有条不紊地推进准备工作。",
+        "en": "After receiving a last-minute assignment, she first made a checklist and then contacted everyone involved, moving the preparations forward methodically.",
+        "th": "หลังได้รับงานด่วน เธอทำรายการก่อนแล้วจึงติดต่อฝ่ายต่าง ๆ เดินหน้าเตรียมงานอย่างเป็นขั้นตอน"
+      },
+      {
+        "text": "晚餐高峰时，厨师和服务员各有分工，餐厅的出菜和送餐依然有条不紊。",
+        "en": "Even at the dinner rush, the cooks and servers each had their assigned roles, so dishes continued to leave the kitchen and reach tables in an orderly way.",
+        "th": "ช่วงมื้อเย็นที่ลูกค้าแน่น พ่อครัวและพนักงานเสิร์ฟต่างมีหน้าที่ของตัวเอง การออกอาหารและนำไปเสิร์ฟจึงยังเป็นระเบียบ"
+      }
+    ]
+  },
+  "当务之急": {
+    "definition": {
+      "en": "The most urgent matter at present, which should be dealt with first.",
+      "th": "เรื่องเร่งด่วนที่สุดในขณะนี้ที่ควรจัดการเป็นอันดับแรก"
+    },
+    "examples": [
+      {
+        "text": "水管破裂后，当务之急是关掉总阀，再联系维修人员。",
+        "en": "After the water pipe burst, the immediate priority was to turn off the main valve and then contact a repair technician.",
+        "th": "หลังท่อน้ำแตก สิ่งเร่งด่วนที่สุดคือปิดวาล์วหลักก่อน แล้วจึงติดต่อช่างซ่อม"
+      },
+      {
+        "text": "报名人数远超预期，增设临时签到窗口成了活动组的当务之急。",
+        "en": "With registrations far exceeding expectations, adding temporary check-in counters became the event team’s most urgent task.",
+        "th": "จำนวนผู้สมัครมากกว่าที่คาดไว้มาก การเพิ่มจุดลงทะเบียนชั่วคราวจึงกลายเป็นงานเร่งด่วนที่สุดของทีมจัดงาน"
+      },
+      {
+        "text": "书稿的结构可以慢慢讨论，但明天就要交样章，核对引用资料才是当务之急。",
+        "en": "We can take our time discussing the manuscript’s structure, but with the sample chapter due tomorrow, checking the cited sources is the immediate priority.",
+        "th": "โครงสร้างต้นฉบับค่อย ๆ หารือกันได้ แต่พรุ่งนี้ต้องส่งบทตัวอย่างแล้ว การตรวจสอบแหล่งข้อมูลที่อ้างอิงจึงเป็นเรื่องเร่งด่วนที่สุด"
+      }
+    ]
+  },
+  "未雨绸缪": {
+    "definition": {
+      "en": "Make preventive preparations before problems or difficulties arise.",
+      "th": "เตรียมการป้องกันไว้ล่วงหน้าก่อนที่ปัญหาหรือความยากลำบากจะเกิดขึ้น"
+    },
+    "examples": [
+      {
+        "text": "雨季还没到，社区就未雨绸缪，组织人员检查排水口并清理杂物。",
+        "en": "Before the rainy season had even arrived, the community took precautions, organizing people to check the drains and clear away debris.",
+        "th": "ฤดูฝนยังไม่มาถึง ชุมชนก็เตรียมป้องกันล่วงหน้าแล้ว โดยจัดคนตรวจช่องระบายน้ำและเก็บสิ่งกีดขวาง"
+      },
+      {
+        "text": "这家小店未雨绸缪，提前联系了备用供货商，以免节日期间突然断货。",
+        "en": "The little shop planned ahead by contacting backup suppliers in advance to avoid suddenly running out of stock during the holidays.",
+        "th": "ร้านเล็กแห่งนี้เตรียมพร้อมล่วงหน้า ติดต่อผู้จัดส่งสินค้าสำรองไว้ก่อน เพื่อป้องกันสินค้าขาดกะทันหันช่วงเทศกาล"
+      },
+      {
+        "text": "电脑目前运行正常，他仍未雨绸缪，定期把重要照片备份到另一块硬盘。",
+        "en": "Although his computer currently works normally, he still takes precautions, regularly backing up important photos to another hard drive.",
+        "th": "แม้คอมพิวเตอร์จะยังทำงานปกติ เขาก็เตรียมป้องกันไว้ล่วงหน้า ด้วยการสำรองรูปสำคัญลงฮาร์ดดิสก์อีกลูกเป็นประจำ"
+      }
+    ]
+  },
+  "深思熟虑": {
+    "definition": {
+      "en": "Consider something repeatedly, deeply, and thoroughly.",
+      "th": "ไตร่ตรองเรื่องหนึ่งซ้ำ ๆ อย่างลึกซึ้งและรอบคอบ"
+    },
+    "examples": [
+      {
+        "text": "经过深思熟虑，她决定接受那份需要经常出差的工作，并提前和家人商量好生活安排。",
+        "en": "After careful consideration, she decided to accept the job that required frequent travel and discussed the living arrangements with her family in advance.",
+        "th": "หลังจากไตร่ตรองอย่างรอบคอบ เธอตัดสินใจรับงานที่ต้องเดินทางไปทำงานต่างที่บ่อย และตกลงเรื่องการใช้ชีวิตกับครอบครัวไว้ล่วงหน้า"
+      },
+      {
+        "text": "这份搬迁方案是大家深思熟虑后提出的，连老人上下楼的困难也考虑到了。",
+        "en": "Everyone put forward this relocation plan after thorough consideration, even taking into account the difficulty older people would have using the stairs.",
+        "th": "ทุกคนเสนอแผนย้ายที่อยู่นี้หลังคิดอย่างรอบคอบ แม้แต่ความลำบากของผู้สูงอายุในการขึ้นลงบันไดก็ยังนำมาพิจารณา"
+      },
+      {
+        "text": "他没有立刻答应合办工作室，而是深思熟虑，逐项核算投入并讨论双方的职责。",
+        "en": "He did not immediately agree to open a studio together. Instead, he thought it through carefully, calculating each investment cost and discussing both sides’ responsibilities.",
+        "th": "เขาไม่ได้ตอบตกลงเปิดสตูดิโอร่วมกันทันที แต่ไตร่ตรองอย่างรอบคอบ คำนวณเงินลงทุนทีละรายการและหารือหน้าที่ของทั้งสองฝ่าย"
+      }
+    ]
+  },
+  "各抒己见": {
+    "definition": {
+      "en": "Each person expresses their own opinions and views.",
+      "th": "แต่ละคนแสดงความคิดเห็นและมุมมองของตนเอง"
+    },
+    "examples": [
+      {
+        "text": "读书会上，大家围绕故事的结尾各抒己见，有人觉得温暖，也有人感到遗憾。",
+        "en": "At the book club, everyone shared their own view of the story’s ending: some found it heartwarming, while others felt a sense of regret.",
+        "th": "ในวงอ่านหนังสือ ทุกคนแสดงความเห็นของตัวเองเกี่ยวกับตอนจบ บางคนรู้สึกอบอุ่นใจ บางคนกลับรู้สึกเสียดาย"
+      },
+      {
+        "text": "讨论公园改造时，主持人请居民各抒己见，把最在意的问题说出来。",
+        "en": "During the discussion about renovating the park, the moderator invited residents to share their views and explain what mattered most to them.",
+        "th": "ระหว่างหารือเรื่องปรับปรุงสวน ผู้ดำเนินรายการเชิญชาวบ้านแต่ละคนแสดงความเห็น และบอกประเด็นที่ตนใส่ใจที่สุด"
+      },
+      {
+        "text": "一家人对假期去哪儿各抒己见，最后才根据预算和时间选定目的地。",
+        "en": "Everyone in the family gave their own opinion on where to go for the holidays before they finally chose a destination based on their budget and time.",
+        "th": "คนในครอบครัวต่างแสดงความเห็นว่าจะไปเที่ยวไหนช่วงวันหยุด แล้วจึงเลือกจุดหมายตามงบประมาณและเวลาในที่สุด"
+      }
+    ]
+  },
+  "集思广益": {
+    "definition": {
+      "en": "Pool everyone’s ideas and wisdom, drawing on useful suggestions to improve a solution.",
+      "th": "รวบรวมความคิดและปัญญาของทุกคน รับฟังข้อเสนอที่เป็นประโยชน์เพื่อปรับวิธีการให้ดีขึ้น"
+    },
+    "examples": [
+      {
+        "text": "设计新阅览室时，学校向师生征求建议，希望集思广益，让空间更好用。",
+        "en": "When designing the new reading room, the school sought suggestions from teachers and students, hoping to pool their ideas and make the space more practical.",
+        "th": "ตอนออกแบบห้องอ่านหนังสือใหม่ โรงเรียนขอข้อเสนอแนะจากครูและนักเรียน หวังรวบรวมความคิดของทุกคนเพื่อให้พื้นที่ใช้งานได้ดีขึ้น"
+      },
+      {
+        "text": "维修团队集思广益，把几位师傅提出的办法结合起来，终于找到了漏水原因。",
+        "en": "The repair team pooled their ideas, combining several technicians’ suggestions until they finally found the cause of the leak.",
+        "th": "ทีมซ่อมรวบรวมความคิดของทุกคน นำวิธีที่ช่างหลายคนเสนอมาใช้ร่วมกัน จนหาสาเหตุน้ำรั่วพบในที่สุด"
+      },
+      {
+        "text": "为了减少食材浪费，餐厅召集厨师和服务员集思广益，重新调整了备菜量和点餐提示。",
+        "en": "To reduce food waste, the restaurant brought cooks and servers together to pool their ideas, then revised the quantities prepared and the guidance given when ordering.",
+        "th": "เพื่อลดวัตถุดิบที่สูญเปล่า ร้านอาหารเรียกพ่อครัวและพนักงานเสิร์ฟมาช่วยกันระดมความคิด แล้วปรับปริมาณเตรียมอาหารและคำแนะนำในการสั่งอาหารใหม่"
+      }
+    ]
+  },
+  "取长补短": {
+    "definition": {
+      "en": "Learn from others’ strengths to make up for your weaknesses; also, complement one another’s weaknesses with your respective strengths.",
+      "th": "เรียนรู้ข้อดีของผู้อื่นมาเสริมจุดอ่อนของตน หรือใช้จุดแข็งของแต่ละฝ่ายช่วยเติมเต็มข้อบกพร่องซึ่งกันและกัน"
+    },
+    "examples": [
+      {
+        "text": "她擅长整理结构，我善于补充细节，两人一起修改文章，可以取长补短。",
+        "en": "She is good at organizing structure, while I am good at adding details. Revising the article together lets our strengths make up for each other’s weaknesses.",
+        "th": "เธอเก่งเรื่องจัดโครงสร้าง ส่วนฉันถนัดเติมรายละเอียด ถ้าแก้บทความด้วยกัน ก็จะใช้ข้อดีของแต่ละคนมาเสริมส่วนที่อีกคนยังขาดได้"
+      },
+      {
+        "text": "两家社区食堂定期交流菜单和配送经验，希望取长补短，把服务做得更周到。",
+        "en": "The two community canteens regularly share menus and delivery experience, hoping to learn from each other’s strengths and provide more attentive service.",
+        "th": "โรงอาหารชุมชนสองแห่งแลกเปลี่ยนเมนูและประสบการณ์จัดส่งเป็นประจำ หวังเรียนรู้ข้อดีของกันและกันมาเสริมจุดอ่อน เพื่อให้บริการได้ทั่วถึงยิ่งขึ้น"
+      },
+      {
+        "text": "看完同学的演示，他决定取长补短，保留自己清楚的讲解，再学着改进图表。",
+        "en": "After watching his classmate’s presentation, he decided to learn from its strengths while keeping his own clear explanations and improving his charts.",
+        "th": "หลังดูการนำเสนอของเพื่อน เขาตัดสินใจนำข้อดีของเพื่อนมาเสริมจุดอ่อนของตัวเอง โดยคงการอธิบายที่ชัดเจนไว้ แล้วเรียนรู้วิธีปรับปรุงแผนภูมิ"
+      }
+    ]
+  },
+  "齐心协力": {
+    "definition": {
+      "en": "Unite around a common purpose and work together to accomplish something.",
+      "th": "ทุกคนมีเป้าหมายตรงกันและร่วมแรงร่วมใจกันทำสิ่งหนึ่งให้สำเร็จ"
+    },
+    "examples": [
+      {
+        "text": "邻居们齐心协力，把挡在楼道里的杂物清理出去，很快恢复了通行。",
+        "en": "The neighbors joined forces to clear the clutter blocking the corridor and soon reopened the passage.",
+        "th": "เพื่อนบ้านร่วมแรงร่วมใจกันขนของที่กีดขวางทางเดินออกไป ไม่นานก็กลับมาเดินผ่านได้ตามปกติ"
+      },
+      {
+        "text": "从布景到排练，全班齐心协力，终于在演出前把节目准备好了。",
+        "en": "From building the set to rehearsing, the whole class worked together and finally had the act ready before the performance.",
+        "th": "ตั้งแต่ทำฉากไปจนถึงซ้อม นักเรียนทั้งห้องร่วมแรงร่วมใจกัน จนเตรียมชุดการแสดงพร้อมก่อนขึ้นแสดงในที่สุด"
+      },
+      {
+        "text": "物流和客服两个部门齐心协力，一边核查包裹位置，一边向顾客说明进展。",
+        "en": "The logistics and customer service departments worked together, checking the parcel’s location while keeping the customer informed of progress.",
+        "th": "ฝ่ายขนส่งและฝ่ายบริการลูกค้าร่วมแรงร่วมใจกัน ด้านหนึ่งตรวจสอบตำแหน่งพัสดุ อีกด้านหนึ่งแจ้งความคืบหน้าให้ลูกค้าทราบ"
+      }
+    ]
+  },
+  "同甘共苦": {
+    "definition": {
+      "en": "Share happiness and good fortune as well as difficulties and hardship.",
+      "th": "ร่วมสุขและร่วมทุกข์ แบ่งปันทั้งความสุขและภาระความยากลำบากด้วยกัน"
+    },
+    "examples": [
+      {
+        "text": "夫妻俩从租小摊到开店一直同甘共苦，如今日子好了，仍一起商量每一笔开支。",
+        "en": "The couple shared good times and hardship all the way from renting a small stall to opening a shop. Now that life is better, they still discuss every expense together.",
+        "th": "สามีภรรยาคู่นี้ร่วมทุกข์ร่วมสุขกันมาตั้งแต่เช่าแผงเล็ก ๆ จนเปิดร้านได้ แม้ตอนนี้ชีวิตดีขึ้นแล้ว ก็ยังปรึกษากันเรื่องค่าใช้จ่ายทุกรายการ"
+      },
+      {
+        "text": "工作室最困难的时候，几位合伙人选择同甘共苦，一起承担房租，也约定共同分享今后的收益。",
+        "en": "When the studio was at its lowest point, the partners chose to share both hardship and future success, covering the rent together and agreeing to share future earnings.",
+        "th": "ตอนสตูดิโอลำบากที่สุด หุ้นส่วนหลายคนเลือกที่จะร่วมทุกข์ร่วมสุขกัน ช่วยกันรับภาระค่าเช่า และตกลงแบ่งปันรายได้ในอนาคตร่วมกันด้วย"
+      },
+      {
+        "text": "这些队员多年同甘共苦，既一起庆祝胜利，也在失利后互相鼓励。",
+        "en": "These teammates have shared good times and hardship for years, celebrating victories together and encouraging one another after defeats.",
+        "th": "สมาชิกทีมเหล่านี้ร่วมทุกข์ร่วมสุขกันมาหลายปี ทั้งฉลองชัยชนะด้วยกันและให้กำลังใจกันหลังพ่ายแพ้"
+      }
+    ]
+  },
+  "风雨同舟": {
+    "definition": {
+      "en": "Support one another and face difficulties or danger together.",
+      "th": "ช่วยเหลือเกื้อกูลกันและร่วมเผชิญความยากลำบากหรืออันตรายไปด้วยกัน"
+    },
+    "examples": [
+      {
+        "text": "工厂遭遇火灾后，员工和经营者风雨同舟，一边安置人员，一边设法恢复生产。",
+        "en": "After a fire hit the factory, employees and management stood together through the crisis, arranging support for staff while seeking ways to resume production.",
+        "th": "หลังโรงงานประสบไฟไหม้ พนักงานและผู้บริหารร่วมฝ่าความลำบากไปด้วยกัน ด้านหนึ่งจัดที่พักพิงให้บุคลากร อีกด้านหนึ่งหาทางกลับมาเดินเครื่องผลิต"
+      },
+      {
+        "text": "回想店铺最冷清的那一年，她最感谢那位始终与自己风雨同舟的合伙人。",
+        "en": "Looking back on the shop’s quietest year, she was most grateful to the partner who had stood by her through every difficulty.",
+        "th": "เมื่อนึกย้อนไปถึงปีที่ร้านเงียบเหงาที่สุด เธอรู้สึกขอบคุณหุ้นส่วนที่คอยร่วมฝ่าความยากลำบากกับเธอตลอดมามากที่สุด"
+      },
+      {
+        "text": "洪水退去后，村民们仍风雨同舟，轮流帮受损最重的几户清理房屋。",
+        "en": "After the floodwaters receded, the villagers continued supporting one another through the hardship, taking turns helping the worst-affected households clean their homes.",
+        "th": "หลังน้ำลด ชาวบ้านยังคงร่วมฝ่าความลำบากไปด้วยกัน ผลัดกันไปช่วยครอบครัวที่เสียหายหนักที่สุดหลายหลังทำความสะอาดบ้าน"
+      }
+    ]
+  },
+  "雪中送炭": {
+    "definition": {
+      "en": "Give timely, practical support to someone facing difficulty or an urgent need.",
+      "th": "ให้ความช่วยเหลือที่เป็นรูปธรรมอย่างทันท่วงที ในเวลาที่ผู้อื่นลำบากหรือจำเป็นต้องได้รับความช่วยเหลืออย่างเร่งด่วน"
+    },
+    "examples": [
+      {
+        "text": "她正为搬家找不到车发愁，邻居主动借来一辆货车，真是雪中送炭。",
+        "en": "She was worrying because she could not find a vehicle for her move when a neighbor volunteered to borrow a truck for her. It was help just when she needed it most.",
+        "th": "เธอกำลังกังวลเพราะหารถย้ายบ้านไม่ได้ เพื่อนบ้านก็อาสาไปยืมรถบรรทุกมาให้ เป็นความช่วยเหลือที่มาถูกจังหวะยามลำบากจริง ๆ"
+      },
+      {
+        "text": "这笔及时到账的货款让小厂付清了原料费，对资金紧张的厂主来说无异于雪中送炭。",
+        "en": "The payment that arrived just in time allowed the small factory to settle its raw material bill. For its cash-strapped owner, it was a lifeline.",
+        "th": "เงินค่าสินค้าที่เข้ามาทันเวลาทำให้โรงงานเล็ก ๆ จ่ายค่าวัตถุดิบได้ครบ สำหรับเจ้าของโรงงานที่เงินขาดมือ นี่แทบไม่ต่างจากความช่วยเหลือในยามคับขัน"
+      },
+      {
+        "text": "演示开始前投影设备突然坏了，隔壁团队送来备用设备，给我们雪中送炭。",
+        "en": "The projector suddenly broke just before the presentation, and the team next door brought over backup equipment, giving us help when we urgently needed it.",
+        "th": "ก่อนเริ่มนำเสนอ อุปกรณ์ฉายภาพเสียกะทันหัน ทีมข้าง ๆ นำอุปกรณ์สำรองมาให้ เป็นการช่วยเราได้ทันท่วงทีในยามคับขัน"
+      }
+    ]
+  },
+  "锦上添花": {
+    "definition": {
+      "en": "Add something good to an already good thing, making it even better.",
+      "th": "เพิ่มสิ่งดีให้กับสิ่งที่ดีอยู่แล้ว ทำให้โดดเด่นหรือสมบูรณ์ยิ่งขึ้น"
+    },
+    "examples": [
+      {
+        "text": "这篇游记本来就写得生动，配上几张精选照片，更是锦上添花。",
+        "en": "This travelogue was already vividly written; adding a few carefully chosen photographs made it even better.",
+        "th": "บันทึกการเดินทางชิ้นนี้เขียนได้มีชีวิตชีวาอยู่แล้ว เมื่อเพิ่มรูปที่คัดสรรมาไม่กี่รูป ก็ยิ่งทำให้งานดียิ่งขึ้น"
+      },
+      {
+        "text": "新公园已经有树荫和步道，增设的饮水点又为它锦上添花。",
+        "en": "The new park already has shade trees and walking paths, and the added drinking-water stations make it better still.",
+        "th": "สวนใหม่มีทั้งร่มไม้และทางเดินอยู่แล้ว จุดบริการน้ำดื่มที่เพิ่มเข้ามายิ่งช่วยให้สวนสมบูรณ์ขึ้นไปอีก"
+      },
+      {
+        "text": "她的工作经验很扎实，取得这项资格证书，无疑为求职锦上添花。",
+        "en": "She already has solid work experience, so earning this qualification will undoubtedly further strengthen her job applications.",
+        "th": "เธอมีประสบการณ์ทำงานแน่นอยู่แล้ว การได้ใบรับรองคุณวุฒินี้ย่อมช่วยเพิ่มความได้เปรียบในการสมัครงานให้มากยิ่งขึ้น"
+      }
+    ]
+  },
+  "得不偿失": {
+    "definition": {
+      "en": "The benefits gained do not make up for the cost or losses incurred.",
+      "th": "ประโยชน์ที่ได้รับไม่คุ้มกับต้นทุนที่จ่ายหรือความเสียหายที่เกิดขึ้น"
+    },
+    "examples": [
+      {
+        "text": "为了省十元运费跑遍半座城，花去一下午时间，实在得不偿失。",
+        "en": "Spending an entire afternoon traveling across half the city just to save ten yuan on shipping really is not worth it.",
+        "th": "เพื่อประหยัดค่าส่งสิบหยวนกลับต้องวิ่งไปครึ่งเมือง เสียเวลาไปทั้งบ่าย ช่างได้ไม่คุ้มเสียจริง ๆ"
+      },
+      {
+        "text": "店家用夸大宣传换来几笔订单，却失去了老顾客的信任，最终得不偿失。",
+        "en": "The shop gained a few orders through exaggerated advertising but lost its regular customers’ trust. In the end, the gains did not outweigh the losses.",
+        "th": "ร้านค้าใช้โฆษณาเกินจริงแลกกับคำสั่งซื้อไม่กี่รายการ แต่กลับเสียความเชื่อใจจากลูกค้าประจำ สุดท้ายได้ไม่คุ้มเสีย"
+      },
+      {
+        "text": "他为赶进度省去了最后的核对，后来返工了两天，反而得不偿失。",
+        "en": "To speed things up, he skipped the final check, only to spend two days redoing the work. He ended up losing more than he gained.",
+        "th": "เขาข้ามการตรวจครั้งสุดท้ายเพื่อเร่งงาน แต่ภายหลังต้องแก้งานใหม่สองวัน กลับกลายเป็นได้ไม่คุ้มเสีย"
+      }
+    ]
+  },
+  "众说纷纭": {
+    "definition": {
+      "en": "There are many conflicting accounts or opinions, with no common view yet established.",
+      "th": "มีคำอธิบายหรือความคิดเห็นหลากหลายไม่ตรงกัน และยังไม่มีข้อสรุปร่วมกัน"
+    },
+    "examples": [
+      {
+        "text": "关于老照片拍摄的年份，家里人众说纷纭，只好再找当年的日记核对。",
+        "en": "Family members gave conflicting accounts of the year the old photograph was taken, so they had to find a diary from that time to check.",
+        "th": "คนในครอบครัวพูดถึงปีที่ถ่ายรูปเก่าใบนี้ไม่ตรงกัน จึงต้องหาสมุดบันทึกในสมัยนั้นมาตรวจสอบอีกที"
+      },
+      {
+        "text": "影片结尾没有交代主人公的去向，观众对此众说纷纭，讨论了很久。",
+        "en": "The film’s ending did not reveal where the main character went, prompting many different interpretations and a long discussion among viewers.",
+        "th": "ตอนจบของหนังไม่ได้บอกว่าตัวเอกไปไหน ผู้ชมจึงตีความกันไปต่าง ๆ นานา และถกกันอยู่นาน"
+      },
+      {
+        "text": "新公交线路还没公布，居民对站点会设在哪里众说纷纭，社区提醒大家等正式通知。",
+        "en": "The new bus route has not been announced yet, and residents have many conflicting ideas about where the stops will be. The community has reminded everyone to wait for the official notice.",
+        "th": "ยังไม่มีประกาศเส้นทางรถเมล์ใหม่ ชาวบ้านจึงพูดกันไปต่าง ๆ นานาว่าป้ายจะตั้งตรงไหน ทางชุมชนเตือนให้ทุกคนรอประกาศอย่างเป็นทางการ"
+      }
+    ]
+  },
+  "大相径庭": {
+    "definition": {
+      "en": "Be markedly different from one another; be far apart in character or content.",
+      "th": "แตกต่างกันอย่างมาก ห่างไกลกันในด้านลักษณะหรือเนื้อหา"
+    },
+    "examples": [
+      {
+        "text": "广告里的房间宽敞明亮，实际看到的却阴暗狭小，两者大相径庭。",
+        "en": "The room in the advertisement looked spacious and bright, but the actual room was dark and cramped. The two were worlds apart.",
+        "th": "ห้องในโฆษณาดูกว้างขวางสว่างไสว แต่พอไปเห็นจริงกลับมืดและคับแคบ ทั้งสองอย่างแตกต่างกันอย่างมาก"
+      },
+      {
+        "text": "两位编辑都喜欢这个故事，但对结尾如何修改的看法大相径庭。",
+        "en": "Both editors liked the story, but their views on how to revise the ending differed greatly.",
+        "th": "บรรณาธิการทั้งสองชอบเรื่องนี้เหมือนกัน แต่ความเห็นว่าจะปรับตอนจบอย่างไรกลับแตกต่างกันมาก"
+      },
+      {
+        "text": "问卷结果与我们的预期大相径庭，许多读者最需要的竟然是更清楚的索引。",
+        "en": "The survey results differed greatly from our expectations: what many readers needed most turned out to be a clearer index.",
+        "th": "ผลแบบสอบถามแตกต่างจากที่เราคาดไว้มาก สิ่งที่ผู้อ่านจำนวนมากต้องการที่สุดกลับเป็นดัชนีที่ชัดเจนขึ้น"
+      }
+    ]
+  }
+}

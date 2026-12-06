@@ -204,7 +204,8 @@ export function SettingsPage() {
                   <br />
                   学习标记 {Object.keys(incoming.records).length} 条 · 作答{" "}
                   {incoming.attempts.length} 次 · 草稿{" "}
-                  {Object.keys(incoming.drafts).length} 篇
+                  {Object.keys(incoming.drafts).length} 篇 · 练习组{" "}
+                  {Object.keys(incoming.practiceSessions ?? {}).length} 组
                 </p>
                 {incoming.catalogVersion !== document.catalogVersion && (
                   <p>内容版本与当前不同；所有记录按稳定词目和题目编号保留。</p>

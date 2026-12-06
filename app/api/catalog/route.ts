@@ -9,9 +9,12 @@ import {
   grammarDetail,
   grammarRowIndex,
   grammarRowDetail,
+  idiomIndex,
+  idiomDetail,
   characterList,
   examDetail,
   questionList,
+  questionIndex,
   questionsByIds,
   getSummary,
   globalSearch,
@@ -26,7 +29,7 @@ export async function GET(request: NextRequest) {
       level = Number(p.get("level") ?? 5),
       scope = p.get("scope") === "cumulative" ? "cumulative" : "base",
       q = (p.get("q") ?? "").slice(0, 200);
-    if (![4, 5, 6].includes(level))
+    if (!["idioms", "idiom"].includes(type) && ![4, 5, 6].includes(level))
       return NextResponse.json(
         { error: "请选择 HSK4、5 或 6。" },
         { status: 400 },
@@ -44,6 +47,8 @@ export async function GET(request: NextRequest) {
     else if (type === "grammar-rows") data = await grammarRowIndex(level, q);
     else if (type === "grammar-row")
       data = await grammarRowDetail(p.get("id") ?? "", p.get("point") ?? "");
+    else if (type === "idioms") data = await idiomIndex(q);
+    else if (type === "idiom") data = await idiomDetail(p.get("id") ?? "");
     else if (type === "characters")
       data = await characterList(
         level,
@@ -51,6 +56,11 @@ export async function GET(request: NextRequest) {
         p.get("kind") === "write" ? "write" : "read",
       );
     else if (type === "exam") data = await examDetail(level);
+    else if (type === "question-index")
+      data = await questionIndex(
+        level,
+        p.has("ids") ? p.get("ids")!.split(",") : undefined,
+      );
     else if (type === "questions")
       data = p.has("ids")
         ? await questionsByIds(p.get("ids")!.split(",").slice(0, 2000))
@@ -69,7 +79,7 @@ export async function GET(request: NextRequest) {
     return NextResponse.json(
       {
         data,
-        ...(["grammar-index", "grammar-rows"].includes(type)
+        ...(["grammar-index", "grammar-rows", "idioms"].includes(type)
           ? { normalizedQuery: toSimplified(normalizeSearch(q)) }
           : {}),
       },

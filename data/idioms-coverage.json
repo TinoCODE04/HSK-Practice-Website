@@ -1,0 +1,25 @@
+{
+  "version": "common-idioms-2026-12-06-trilingual",
+  "entries": 130,
+  "examples": 390,
+  "translatedDefinitions": 130,
+  "translatedExamples": 390,
+  "categories": {
+    "情绪与态度": 25,
+    "学习与做事": 40,
+    "沟通与合作": 22,
+    "判断与变化": 26,
+    "生活与场景": 17
+  },
+  "expressionTypes": {
+    "成语": 126,
+    "惯用语": 2,
+    "谚语": 2
+  },
+  "syllabusMatches": 15,
+  "officialSampleAppearances": 9,
+  "pdfMatches": 15,
+  "explanationGaps": 0,
+  "exampleAuthorship": "Original contextual teaching examples; not quotations or exam questions.",
+  "review": "Internal content and schema review completed; no claim of independent professional linguistic certification."
+}

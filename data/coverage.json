@@ -1,6 +1,6 @@
 {
   "catalogVersion": "hsk2026-pdf-1",
-  "builtAt": "2026-12-04T13:11:29.058Z",
+  "builtAt": "2026-12-05T16:24:13.135Z",
   "levels": [
     {
       "level": 1,
@@ -72,7 +72,7 @@
       "grammarExamples": 540,
       "read": 441,
       "write": 150,
-      "questions": 94
+      "questions": 130
     },
     {
       "level": 5,
@@ -90,7 +90,7 @@
       "grammarExamples": 390,
       "read": 431,
       "write": 150,
-      "questions": 114
+      "questions": 150
     },
     {
       "level": 6,
@@ -108,7 +108,7 @@
       "grammarExamples": 244,
       "read": 413,
       "write": 150,
-      "questions": 53
+      "questions": 89
     }
   ],
   "totalWords": 5400,
