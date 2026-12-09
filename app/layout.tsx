@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { StudyProvider } from "@/components/study-provider";
 import { Shell } from "@/components/shell";
@@ -27,6 +28,7 @@ export default function RootLayout({
             </Suspense>
           </Shell>
         </StudyProvider>
+        <Analytics />
       </body>
     </html>
   );

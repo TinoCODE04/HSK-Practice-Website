@@ -2,6 +2,7 @@ node_modules/
 .next/
 .env*
 !.env.example
+!.env.cloud.example
 .local-db/
 .npm-cache/
 test-results/

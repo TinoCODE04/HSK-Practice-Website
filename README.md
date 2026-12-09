@@ -39,6 +39,8 @@ npm run db:stop
 
 ## 使用自己的 PostgreSQL
 
+部署到Netlify时，请按[线上PostgreSQL连接说明](docs/netlify-postgres.md)配置。已提供 `.env.cloud.example` 和 `setup-cloud-db.ps1`，把云端数据库建表／导入与本机启动分开，避免覆盖本机连接信息。
+
 复制 `.env.example` 为 `.env.local`，填写实际数据库连接。服务端通过 `pg.Pool` 连接，浏览器不接触连接凭据。数据库需允许建立 `pg_trgm` 扩展。
 
 ```powershell
