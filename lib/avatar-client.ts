@@ -42,7 +42,7 @@ export async function prepareAvatarUpload(file: File): Promise<File> {
     );
     if (!blob || blob.size > 96 * 1024)
       throw new AvatarPreparationError("图片处理失败，请换一张后重试。");
-    return new File([blob], "avatar.jpg", { type: "image/jpeg" });
+    return new File([blob], file.name, { type: "image/jpeg" });
   } catch (error) {
     if (error instanceof AvatarPreparationError) throw error;
     throw new AvatarPreparationError(

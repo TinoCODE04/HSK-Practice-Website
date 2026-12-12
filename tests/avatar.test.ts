@@ -47,12 +47,13 @@ test("avatars are bounded metadata-free JPEGs and reject malformed or disguised 
     await assert.rejects(() => normalizeAvatar(bytes, mime));
 });
 test("avatar endpoint authenticates owner, checks origin/body size and preserves state on invalid input", async () => {
-  const saved: { id: string; image: string | null }[] = [];
+  const saved: { id: string; image: string | null; originalName?: string }[] =
+    [];
   const deps = {
     origin: base,
     session: async () => ({ user: { id: "owner-a" } }),
-    save: async (id: string, image: string | null) => {
-      saved.push({ id, image });
+    save: async (id: string, image: string | null, originalName?: string) => {
+      saved.push({ id, image, originalName });
     },
   };
   assert.equal(
@@ -127,6 +128,7 @@ test("avatar endpoint authenticates owner, checks origin/body size and preserves
   const ok = await handleAvatar(upload(await fixture()), deps);
   assert.equal(ok.status, 200);
   assert.equal(saved[0].id, "owner-a");
+  assert.equal(saved[0].originalName, "profile.png");
   assert.equal((await ok.json()).image, saved[0].image);
   const removed = await handleAvatar(
     new Request(base + "/api/account/avatar", {

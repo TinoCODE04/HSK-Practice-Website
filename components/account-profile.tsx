@@ -328,8 +328,8 @@ export function AccountProfile() {
       setAvatarFeedback({
         kind: result.cleaned ? "success" : "error",
         text: result.cleaned
-          ? "旧头像已清理。"
-          : "暂时无法清理旧头像，请稍后重试。",
+          ? "未完成的上传文件已清理。"
+          : "暂时无法清理未完成的上传文件，请稍后重试。",
       });
     } catch {
       setAvatarFeedback({ kind: "error", text: "清理未完成，请稍后重试。" });
@@ -730,7 +730,7 @@ export function AccountProfile() {
               disabled={disabled}
               onClick={() => void retryAvatarCleanup()}
             >
-              {busy === "avatar-cleanup" ? "正在清理…" : "重试清理旧头像"}
+              {busy === "avatar-cleanup" ? "正在清理…" : "重试清理失败上传"}
             </Button>
           )}
         </div>

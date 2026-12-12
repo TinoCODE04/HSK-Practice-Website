@@ -9,7 +9,7 @@ try {
     const rows = await pool.query(
       `SELECT DISTINCT c.user_id FROM hsk_avatar_cleanup c
       LEFT JOIN hsk_user u ON u.id=c.user_id
-      WHERE c.not_before <= now() AND c.user_id > $1
+      WHERE c.retained=false AND c.not_before <= now() AND c.user_id > $1
       AND u.image IS DISTINCT FROM '/api/account/avatar?v=' || c.version::text
       ORDER BY c.user_id LIMIT 100`,
       [cursor],

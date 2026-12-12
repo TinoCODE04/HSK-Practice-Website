@@ -34,7 +34,17 @@ try {
           ...(exists.rows[0].study_time_state ? [] : ["hsk_study_time_state"]),
           ...(exists.rows[0].avatar_cleanup ? [] : ["hsk_avatar_cleanup"]),
         ],
-        alter: migration.toBeAdded.map((t) => t.table),
+        alter: [
+          ...migration.toBeAdded.map((t) => t.table),
+          ...(exists.rows[0].avatar_cleanup &&
+          (
+            await pool.query(
+              "SELECT column_name FROM information_schema.columns WHERE table_schema='public' AND table_name='hsk_avatar_cleanup' AND column_name IN ('pathname','original_name','retained')",
+            )
+          ).rowCount !== 3
+            ? ["hsk_avatar_cleanup"]
+            : []),
+        ],
         indexes: exists.rows[0].study_time_index
           ? []
           : ["hsk_study_sessions_user_started_idx"],
@@ -67,8 +77,14 @@ try {
     await pool.query(`CREATE TABLE IF NOT EXISTS hsk_avatar_cleanup (
       user_id text NOT NULL, version uuid NOT NULL,
       not_before timestamptz NOT NULL DEFAULT now(),
+      pathname text, original_name text, retained boolean NOT NULL DEFAULT false,
       PRIMARY KEY(user_id,version)
     )`);
+    await pool.query(`ALTER TABLE hsk_avatar_cleanup ADD COLUMN IF NOT EXISTS pathname text,
+      ADD COLUMN IF NOT EXISTS original_name text,
+      ADD COLUMN IF NOT EXISTS retained boolean NOT NULL DEFAULT false`);
+    await pool.query(`UPDATE hsk_avatar_cleanup c SET retained=true FROM hsk_user u
+      WHERE c.user_id=u.id AND u.image='/api/account/avatar?v=' || c.version::text AND c.retained=false`);
     console.log(
       "账号、会话、限流及个人学习记录表已就绪。现有公共学习内容未修改。",
     );

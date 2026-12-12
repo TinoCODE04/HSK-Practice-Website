@@ -27,6 +27,8 @@
     "test:catalog": "node --env-file=.env.local --import tsx --test tests/catalog.integration.test.ts",
     "test:browser": "node --env-file=.env.local --import tsx scripts/browser-accounts-check.ts",
     "test:profile": "node --env-file=.env.local --import tsx scripts/browser-profile-check.ts",
+    "test:username": "node --env-file=.env.local --import tsx scripts/browser-username-check.ts",
+    "test:avatar-history": "node --env-file=.env.local --import tsx scripts/test-avatar-history.ts",
     "test:google-unlink": "node --env-file=.env.local --import tsx scripts/test-google-unlink.ts",
     "test:overview": "node --env-file=.env.local --import tsx scripts/browser-overview-check.ts",
     "test:study-time-db": "node --env-file=.env.local --import tsx scripts/test-study-time-db.ts",

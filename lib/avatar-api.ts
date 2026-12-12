@@ -4,7 +4,11 @@ import type { AvatarChange } from "./avatar-storage";
 type Dependencies = {
   origin: string;
   session: () => Promise<{ user: { id: string } } | null>;
-  save: (userId: string, image: string | null) => Promise<void | AvatarChange>;
+  save: (
+    userId: string,
+    image: string | null,
+    originalName?: string,
+  ) => Promise<void | AvatarChange>;
   allowWrite?: (userId: string) => Promise<boolean>;
   cleanup?: (userId: string) => Promise<boolean>;
 };
@@ -99,7 +103,7 @@ export async function handleAvatar(
       new Uint8Array(await file.arrayBuffer()),
       file.type,
     );
-    const saved = await deps.save(session.user.id, image);
+    const saved = await deps.save(session.user.id, image, file.name);
     return Response.json(saved || { image }, { headers });
   } catch (error) {
     return Response.json(

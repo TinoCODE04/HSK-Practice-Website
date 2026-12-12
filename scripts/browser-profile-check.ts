@@ -244,6 +244,18 @@ try {
   await page.waitForTimeout(500);
   const savedImage = (await session()).user.image;
   assert.ok(savedImage?.startsWith("/api/account/avatar?v="));
+  const savedObject = (
+    await pool.query(
+      "SELECT pathname,original_name,retained FROM hsk_avatar_cleanup WHERE user_id=$1 AND version=$2",
+      [userId, savedImage.slice(22)],
+    )
+  ).rows[0];
+  assert.ok(savedObject.pathname.startsWith(`avatars/${changed}--`));
+  assert.ok(
+    savedObject.pathname.endsWith(`/portrait--${savedImage.slice(22)}.jpg`),
+  );
+  assert.equal(savedObject.original_name, "portrait.png");
+  assert.equal(savedObject.retained, true);
   const privateImage = await context.request.get(base + savedImage);
   assert.equal(privateImage.status(), 200);
   assert.match(privateImage.headers()["cache-control"], /no-store/);
@@ -257,13 +269,11 @@ try {
     401,
   );
   await avatarAnonymous.close();
-  await page
-    .locator('input[type="file"]')
-    .setInputFiles({
-      name: "replacement.png",
-      mimeType: "image/png",
-      buffer: image,
-    });
+  await page.locator('input[type="file"]').setInputFiles({
+    name: "replacement.png",
+    mimeType: "image/png",
+    buffer: image,
+  });
   const replaced = page.waitForResponse(
     (r) =>
       r.url().endsWith("/api/account/avatar") &&
@@ -272,21 +282,29 @@ try {
   await page.getByRole("button", { name: "保存头像", exact: true }).click();
   assert.equal((await replaced).status(), 200);
   assert.equal((await context.request.get(base + savedImage)).status(), 404);
+  const historical = await getBlob(savedObject.pathname, { access: "private" });
+  assert.equal(historical?.statusCode, 200);
+  if (historical?.statusCode === 200) await historical.stream.cancel();
   assert.equal(
-    await getBlob(avatarPath(userId!, savedImage.slice(22)), {
-      access: "private",
-    }),
-    null,
+    (
+      await pool.query(
+        "SELECT count(*)::int AS count FROM hsk_avatar_cleanup WHERE user_id=$1 AND retained=true",
+        [userId],
+      )
+    ).rows[0].count,
+    2,
   );
   check(
-    "replacing an avatar deletes its previous private Blob and invalidates its old URL",
+    "readable account/source names are persisted; replacement retains both private thumbnails and invalidates the old display URL",
   );
   await page.reload();
   await page.getByRole("heading", { name: "个人资料", exact: true }).waitFor();
   assert.equal((await session()).user.id, userId);
   assert.ok((await session()).user.image);
-  await page.waitForFunction(()=>{
-    const image=document.querySelector<HTMLImageElement>(".profile-edit-avatar > img");
+  await page.waitForFunction(() => {
+    const image = document.querySelector<HTMLImageElement>(
+      ".profile-edit-avatar > img",
+    );
     return image?.complete && image.naturalWidth === 256;
   });
   check(
@@ -459,6 +477,12 @@ try {
   throw error;
 } finally {
   if (userId) {
+    const objects = await pool.query(
+      "SELECT version,pathname FROM hsk_avatar_cleanup WHERE user_id=$1",
+      [userId],
+    );
+    for (const object of objects.rows)
+      await del(object.pathname || avatarPath(userId, object.version));
     const row = await pool.query("SELECT image FROM hsk_user WHERE id=$1", [
       userId,
     ]);
@@ -467,7 +491,8 @@ try {
       typeof value === "string" &&
       /^\/api\/account\/avatar\?v=[a-f0-9-]{36}$/.test(value)
     )
-      await del(avatarPath(userId, value.slice(22)));
+      if (!objects.rows.some((object) => object.version === value.slice(22)))
+        await del(avatarPath(userId, value.slice(22)));
   }
   await writeFile(join(output, "report.json"), JSON.stringify(report, null, 2));
   await browser.close();

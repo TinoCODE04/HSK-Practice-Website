@@ -1,5 +1,6 @@
 import { createHash, randomUUID } from "node:crypto";
 import { AvatarError, MAX_AVATAR_DATA_URL } from "./avatar";
+import { validAvatarObjectPath } from "./avatar-naming";
 
 const versionPattern =
   /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
@@ -29,21 +30,46 @@ type Dependencies = {
     userId: string,
     version: string,
     notBefore: number,
+    pathname?: string,
+    originalName?: string,
   ) => Promise<void>;
+  newPath?: (
+    userId: string,
+    version: string,
+    originalName: string,
+  ) => Promise<string>;
+  objectPath?: (userId: string, version: string) => Promise<string | null>;
   pending: (userId: string, now: number) => Promise<string[]>;
   complete: (userId: string, version: string) => Promise<void>;
+  removeCandidate?: (
+    userId: string,
+    version: string,
+    path: string,
+  ) => Promise<void>;
   now?: () => number;
 };
 
 export function createAvatarManager(deps: Dependencies) {
   const now = deps.now || Date.now;
+  async function objectPath(userId: string, version: string) {
+    const path =
+      (await deps.objectPath?.(userId, version)) || avatarPath(userId, version);
+    if (!validAvatarObjectPath(path, version))
+      throw new AvatarError("头像路径无效，请联系网站管理员。", 500);
+    return path;
+  }
   async function cleanup(userId: string) {
     try {
       for (const version of await deps.pending(userId, now())) {
         if (!versionPattern.test(version)) continue;
         if (currentVersion(await deps.readImage(userId)) === version) continue;
-        await deps.remove(avatarPath(userId, version));
-        await deps.complete(userId, version);
+        const path = await objectPath(userId, version);
+        if (deps.removeCandidate)
+          await deps.removeCandidate(userId, version, path);
+        else {
+          await deps.remove(path);
+          await deps.complete(userId, version);
+        }
       }
       return true;
     } catch {
@@ -52,11 +78,21 @@ export function createAvatarManager(deps: Dependencies) {
     }
   }
   return {
-    async save(userId: string, data: string | null): Promise<AvatarChange> {
+    async save(
+      userId: string,
+      data: string | null,
+      originalName = "avatar.jpg",
+    ): Promise<AvatarChange> {
       const previous = await deps.readImage(userId);
       const previousVersion = currentVersion(previous);
       const version = data ? randomUUID() : null;
-      const path = version ? avatarPath(userId, version) : null;
+      const path = version
+        ? deps.newPath
+          ? await deps.newPath(userId, version, originalName)
+          : avatarPath(userId, version)
+        : null;
+      if (path && version && !validAvatarObjectPath(path, version))
+        throw new AvatarError("头像路径无效。", 500);
       const image = version ? avatarReference(version) : null;
       if (
         data &&
@@ -66,8 +102,21 @@ export function createAvatarManager(deps: Dependencies) {
         throw new AvatarError("头像处理结果无效，请重新选择图片。");
       // Persist candidates before the external write. The grace period prevents
       // reconciliation racing a slow upload or an ambiguously committed UPDATE.
-      if (version) await deps.enqueue(userId, version, now() + 10 * 60 * 1000);
-      if (previousVersion) await deps.enqueue(userId, previousVersion, now());
+      if (version && path)
+        await deps.enqueue(
+          userId,
+          version,
+          now() + 10 * 60 * 1000,
+          path,
+          originalName.normalize("NFKC").replace(/\p{C}/gu, "").slice(0, 255),
+        );
+      if (previousVersion)
+        await deps.enqueue(
+          userId,
+          previousVersion,
+          now(),
+          await objectPath(userId, previousVersion),
+        );
       let uploaded = false;
       try {
         if (path && data)
@@ -96,7 +145,7 @@ export function createAvatarManager(deps: Dependencies) {
         image,
         ...(cleaned
           ? {}
-          : { warning: "旧头像文件暂未完成清理，请联系网站管理员。" }),
+          : { warning: "未完成的上传文件暂未清理，请稍后重试。" }),
       };
     },
     cleanup,
@@ -104,7 +153,7 @@ export function createAvatarManager(deps: Dependencies) {
       if (!versionPattern.test(version)) return null;
       const image = await deps.readImage(userId);
       if (currentVersion(image) !== version) return null;
-      return deps.get(avatarPath(userId, version));
+      return deps.get(await objectPath(userId, version));
     },
   };
 }

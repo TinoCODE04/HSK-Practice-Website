@@ -16,6 +16,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { PasswordStrength } from "@/components/password-strength";
 import { authClient } from "@/lib/auth-client";
+import { useUsernameAvailability } from "@/hooks/use-username-availability";
 import {
   normalizeUsername,
   safeReturnPath,
@@ -90,6 +91,10 @@ export function AuthScreen({ initialMode = "login" }: { initialMode?: Mode }) {
   const register = mode === "register",
     login = mode === "login",
     token = params.get("token");
+  const usernameCheck = useUsernameAvailability(
+    name,
+    register && !!config?.configured && config.email,
+  );
   async function loadConfig() {
     try {
       setConfigError(false);
@@ -147,6 +152,7 @@ export function AuthScreen({ initialMode = "login" }: { initialMode?: Mode }) {
       return;
     }
     if (register) {
+      if (usernameCheck.blocked) return;
       const problem = validateCredentials(name, password, confirmation, "en");
       if (problem) {
         setError(problem);
@@ -176,7 +182,9 @@ export function AuthScreen({ initialMode = "login" }: { initialMode?: Mode }) {
           password,
           callbackURL: `${window.location.origin}/verify-email`,
         });
-        if (r.error) setError(errorText(r.error));
+        if (r.error?.code === "USERNAME_IS_ALREADY_TAKEN")
+          usernameCheck.markTaken();
+        else if (r.error) setError(errorText(r.error));
         else {
           setPassword("");
           setConfirmation("");
@@ -372,6 +380,12 @@ export function AuthScreen({ initialMode = "login" }: { initialMode?: Mode }) {
                           maxLength={24}
                           required
                           value={name}
+                          aria-invalid={
+                            register &&
+                            ["taken", "invalid"].includes(usernameCheck.status)
+                              ? true
+                              : undefined
+                          }
                           onChange={(e) => setName(e.target.value)}
                           placeholder={
                             login ? "Enter your username" : "Choose a username"
@@ -382,8 +396,13 @@ export function AuthScreen({ initialMode = "login" }: { initialMode?: Mode }) {
                         />
                       </span>
                       {register && (
-                        <small id="username-help">
-                          3–24 characters: letters, numbers, _ or -.
+                        <small
+                          id="username-help"
+                          role="status"
+                          aria-live="polite"
+                          data-status={usernameCheck.status}
+                        >
+                          {usernameCheck.message}
                         </small>
                       )}
                     </label>
@@ -497,6 +516,7 @@ export function AuthScreen({ initialMode = "login" }: { initialMode?: Mode }) {
                       !config?.configured ||
                       !config.email ||
                       (!login && cooldown > 0) ||
+                      (register && usernameCheck.blocked) ||
                       (mode === "reset" && !token)
                     }
                   >

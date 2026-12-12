@@ -9,7 +9,8 @@ async function handle(request: Request) {
   return handleAvatar(request, {
     origin: new URL(process.env.BETTER_AUTH_URL || request.url).origin,
     session: () => getAuth().api.getSession({ headers: request.headers }),
-    save: (id, image) => avatarManager().save(id, image),
+    save: (id, image, originalName) =>
+      avatarManager().save(id, image, originalName),
     cleanup: (id) => avatarManager().cleanup(id),
     allowWrite: async (id) => {
       const now = Date.now();

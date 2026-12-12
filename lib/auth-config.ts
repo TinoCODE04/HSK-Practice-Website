@@ -179,6 +179,7 @@ export function createAppAuth(
       window: 60,
       max: 30,
       customRules: {
+        "/is-username-available": { window: 60, max: 60 },
         "/sign-in/email": { window: 60, max: 8 },
         "/sign-up/email": { window: 60, max: 5 },
         "/request-password-reset": { window: 60, max: 3 },
