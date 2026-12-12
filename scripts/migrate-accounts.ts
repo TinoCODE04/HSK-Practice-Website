@@ -22,6 +22,7 @@ try {
       `SELECT to_regclass('public.hsk_learning_progress') AS progress,
         to_regclass('public.hsk_study_sessions') AS study_time,
         to_regclass('public.hsk_study_time_state') AS study_time_state,
+        to_regclass('public.hsk_avatar_cleanup') AS avatar_cleanup,
         to_regclass('public.hsk_study_sessions_user_started_idx') AS study_time_index`,
     );
     console.log(
@@ -31,6 +32,7 @@ try {
           ...(exists.rows[0].progress ? [] : ["hsk_learning_progress"]),
           ...(exists.rows[0].study_time ? [] : ["hsk_study_sessions"]),
           ...(exists.rows[0].study_time_state ? [] : ["hsk_study_time_state"]),
+          ...(exists.rows[0].avatar_cleanup ? [] : ["hsk_avatar_cleanup"]),
         ],
         alter: migration.toBeAdded.map((t) => t.table),
         indexes: exists.rows[0].study_time_index
@@ -60,6 +62,13 @@ try {
     )`);
     await pool.query(`CREATE INDEX IF NOT EXISTS hsk_study_sessions_user_started_idx
       ON hsk_study_sessions (user_id,started_at DESC,id) INCLUDE (ended_at)`);
+    // No cascading FK: queued objects must still be removable after an account
+    // is deleted. Each object is scoped by the server-derived owner hash.
+    await pool.query(`CREATE TABLE IF NOT EXISTS hsk_avatar_cleanup (
+      user_id text NOT NULL, version uuid NOT NULL,
+      not_before timestamptz NOT NULL DEFAULT now(),
+      PRIMARY KEY(user_id,version)
+    )`);
     console.log(
       "账号、会话、限流及个人学习记录表已就绪。现有公共学习内容未修改。",
     );

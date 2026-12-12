@@ -1,9 +1,12 @@
 import { AvatarError, MAX_AVATAR_BYTES, normalizeAvatar } from "./avatar";
+import type { AvatarChange } from "./avatar-storage";
 
 type Dependencies = {
   origin: string;
   session: () => Promise<{ user: { id: string } } | null>;
-  save: (userId: string, image: string | null) => Promise<void>;
+  save: (userId: string, image: string | null) => Promise<void | AvatarChange>;
+  allowWrite?: (userId: string) => Promise<boolean>;
+  cleanup?: (userId: string) => Promise<boolean>;
 };
 const headers = { "Cache-Control": "no-store, private", Vary: "Cookie" };
 export async function handleAvatar(
@@ -22,9 +25,26 @@ export async function handleAvatar(
         { error: "登录已过期，请重新登录。" },
         { status: 401, headers },
       );
+    if (deps.allowWrite && !(await deps.allowWrite(session.user.id)))
+      return Response.json(
+        { error: "头像修改过于频繁，请稍等一分钟再试。" },
+        { status: 429, headers: { ...headers, "Retry-After": "60" } },
+      );
+    if (request.method === "PATCH" && deps.cleanup) {
+      const cleaned = await deps.cleanup(session.user.id);
+      return Response.json(
+        {
+          cleaned,
+          ...(cleaned
+            ? {}
+            : { warning: "旧头像文件暂未完成清理，请稍后重试。" }),
+        },
+        { headers },
+      );
+    }
     if (request.method === "DELETE") {
-      await deps.save(session.user.id, null);
-      return Response.json({ image: null }, { headers });
+      const saved = await deps.save(session.user.id, null);
+      return Response.json(saved || { image: null }, { headers });
     }
     if (request.method !== "POST")
       return Response.json(
@@ -79,8 +99,8 @@ export async function handleAvatar(
       new Uint8Array(await file.arrayBuffer()),
       file.type,
     );
-    await deps.save(session.user.id, image);
-    return Response.json({ image }, { headers });
+    const saved = await deps.save(session.user.id, image);
+    return Response.json(saved || { image }, { headers });
   } catch (error) {
     return Response.json(
       {

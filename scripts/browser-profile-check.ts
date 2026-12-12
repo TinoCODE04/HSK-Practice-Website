@@ -8,6 +8,8 @@ import { join } from "node:path";
 import { chromium } from "@playwright/test";
 import pg from "pg";
 import sharp from "sharp";
+import { del, get as getBlob } from "@vercel/blob";
+import { avatarPath } from "../lib/avatar-storage";
 import { createAppAuth, type AuthMail } from "../lib/auth-config";
 const base = "http://127.0.0.1:3000",
   suffix = randomBytes(5).toString("hex"),
@@ -118,13 +120,20 @@ try {
   });
   await page.goto(base + "/account");
   await page.waitForURL(/\/login/);
+  await page
+    .getByText("Connecting…", { exact: true })
+    .waitFor({ state: "hidden" });
   await page.getByLabel("Username", { exact: true }).fill(name);
   await page.getByLabel("Email", { exact: true }).fill(email);
   await page.getByLabel("Password", { exact: true }).fill(password);
+  const signedIn = page.waitForResponse((r) =>
+    r.url().endsWith("/api/auth/sign-in/email"),
+  );
   await page
     .getByRole("button", { name: "Sign in", exact: true })
     .last()
     .click();
+  assert.equal((await signedIn).status(), 200);
   await page.waitForURL(base + "/account");
   await page.getByRole("heading", { name: "个人资料", exact: true }).waitFor();
   await fit();
@@ -202,10 +211,19 @@ try {
   assert.equal((await session()).user.username, changed);
   check("username update persists with the same account ID");
   const image = await sharp({
-    create: { width: 600, height: 400, channels: 3, background: "#176344" },
+    create: { width: 1800, height: 1800, channels: 3, background: "#176344" },
   })
-    .png()
+    .png({ compressionLevel: 0 })
     .toBuffer();
+  assert.ok(image.length > 9 * 1024 * 1024 && image.length < 10 * 1024 * 1024);
+  await page.locator('input[type="file"]').setInputFiles({
+    name: "too-large.png",
+    mimeType: "image/png",
+    buffer: Buffer.alloc(10 * 1024 * 1024 + 1),
+  });
+  await page
+    .getByText("图片不能超过 10 MB，请压缩后重试。", { exact: true })
+    .waitFor();
   await page.locator('input[type="file"]').setInputFiles({
     name: "portrait.png",
     mimeType: "image/png",
@@ -217,17 +235,62 @@ try {
       r.request().method() === "POST",
   );
   await page.getByRole("button", { name: "保存头像", exact: true }).click();
-  assert.equal((await uploaded).status(), 200);
-  await page.waitForTimeout(500);
+  const avatarResponse = await uploaded;
+  assert.equal(avatarResponse.status(), 200, await avatarResponse.text());
   assert.ok(
-    (await session()).user.image?.startsWith("data:image/jpeg;base64,"),
+    avatarResponse.request().postDataBuffer()!.length < 96 * 1024,
+    "only the thumbnail should leave the browser",
+  );
+  await page.waitForTimeout(500);
+  const savedImage = (await session()).user.image;
+  assert.ok(savedImage?.startsWith("/api/account/avatar?v="));
+  const privateImage = await context.request.get(base + savedImage);
+  assert.equal(privateImage.status(), 200);
+  assert.match(privateImage.headers()["cache-control"], /no-store/);
+  const avatarBytes = await privateImage.body();
+  const avatarMetadata = await sharp(avatarBytes).metadata();
+  assert.equal(avatarMetadata.width, 256);
+  assert.equal(avatarMetadata.height, 256);
+  const avatarAnonymous = await browser.newContext();
+  assert.equal(
+    (await avatarAnonymous.request.get(base + savedImage)).status(),
+    401,
+  );
+  await avatarAnonymous.close();
+  await page
+    .locator('input[type="file"]')
+    .setInputFiles({
+      name: "replacement.png",
+      mimeType: "image/png",
+      buffer: image,
+    });
+  const replaced = page.waitForResponse(
+    (r) =>
+      r.url().endsWith("/api/account/avatar") &&
+      r.request().method() === "POST",
+  );
+  await page.getByRole("button", { name: "保存头像", exact: true }).click();
+  assert.equal((await replaced).status(), 200);
+  assert.equal((await context.request.get(base + savedImage)).status(), 404);
+  assert.equal(
+    await getBlob(avatarPath(userId!, savedImage.slice(22)), {
+      access: "private",
+    }),
+    null,
+  );
+  check(
+    "replacing an avatar deletes its previous private Blob and invalidates its old URL",
   );
   await page.reload();
   await page.getByRole("heading", { name: "个人资料", exact: true }).waitFor();
   assert.equal((await session()).user.id, userId);
   assert.ok((await session()).user.image);
+  await page.waitForFunction(()=>{
+    const image=document.querySelector<HTMLImageElement>(".profile-edit-avatar > img");
+    return image?.complete && image.naturalWidth === 256;
+  });
   check(
-    "avatar upload is normalized, saved in PostgreSQL and restored after reload",
+    "near-10 MB original becomes a private 256px Blob thumbnail; account reference survives reload and anonymous reads fail",
   );
   await page.screenshot({
     path: join(output, "desktop-profile.png"),
@@ -395,8 +458,27 @@ try {
   console.log((await page.locator("body").innerText()).slice(-2000));
   throw error;
 } finally {
+  if (userId) {
+    const row = await pool.query("SELECT image FROM hsk_user WHERE id=$1", [
+      userId,
+    ]);
+    const value = row.rows[0]?.image;
+    if (
+      typeof value === "string" &&
+      /^\/api\/account\/avatar\?v=[a-f0-9-]{36}$/.test(value)
+    )
+      await del(avatarPath(userId, value.slice(22)));
+  }
   await writeFile(join(output, "report.json"), JSON.stringify(report, null, 2));
   await browser.close();
   if (userId) await pool.query("DELETE FROM hsk_user WHERE id=$1", [userId]);
+  if (userId) {
+    await pool.query("DELETE FROM hsk_avatar_cleanup WHERE user_id=$1", [
+      userId,
+    ]);
+    await pool.query("DELETE FROM hsk_rate_limit WHERE key=$1", [
+      `avatar:${userId}`,
+    ]);
+  }
   await pool.end();
 }

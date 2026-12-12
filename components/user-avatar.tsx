@@ -16,7 +16,8 @@ export function UserAvatar({
   return (
     <span className={cn("user-avatar", className)} aria-hidden="true">
       {image && failedImage !== image ? (
-        // Avatars may be local data URIs or a provider image URL.
+        // Private Blob avatars use an authenticated same-origin image route;
+        // legacy data URIs and provider URLs remain supported.
         // eslint-disable-next-line @next/next/no-img-element
         <img
           src={image}

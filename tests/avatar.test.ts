@@ -97,6 +97,33 @@ test("avatar endpoint authenticates owner, checks origin/body size and preserves
   });
   assert.equal((await handleAvatar(streamed, deps)).status, 413);
   assert.equal(saved.length, 0);
+  assert.equal(
+    (
+      await handleAvatar(upload(await fixture()), {
+        ...deps,
+        allowWrite: async () => false,
+      })
+    ).status,
+    429,
+  );
+  let cleaned = false;
+  const cleanupResponse = await handleAvatar(
+    new Request(base + "/api/account/avatar", {
+      method: "PATCH",
+      headers: { Origin: base },
+    }),
+    {
+      ...deps,
+      cleanup: async (id) => {
+        assert.equal(id, "owner-a");
+        cleaned = true;
+        return true;
+      },
+    },
+  );
+  assert.equal(cleanupResponse.status, 200);
+  assert.equal(cleaned, true);
+  assert.equal(saved.length, 0);
   const ok = await handleAvatar(upload(await fixture()), deps);
   assert.equal(ok.status, 200);
   assert.equal(saved[0].id, "owner-a");

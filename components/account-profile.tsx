@@ -13,6 +13,11 @@ import {
 } from "lucide-react";
 import { authClient } from "@/lib/auth-client";
 import { normalizeUsername, validUsername } from "@/lib/account-policy";
+import {
+  AvatarPreparationError,
+  MAX_AVATAR_SOURCE_BYTES,
+  prepareAvatarUpload,
+} from "@/lib/avatar-client";
 import { Alert, AlertDescription } from "./ui/alert";
 import { Button } from "./ui/button";
 import { Input } from "./ui/input";
@@ -37,6 +42,7 @@ type Capabilities = {
 type Action =
   | "avatar"
   | "remove-avatar"
+  | "avatar-cleanup"
   | "username"
   | "email"
   | "password"
@@ -133,6 +139,7 @@ export function AccountProfile() {
     undefined,
   );
   const [avatarFeedback, setAvatarFeedback] = useState<Feedback | null>(null);
+  const [avatarCleanupPending, setAvatarCleanupPending] = useState(false);
   const [usernameFeedback, setUsernameFeedback] = useState<Feedback | null>(
     null,
   );
@@ -250,10 +257,10 @@ export function AccountProfile() {
       });
       return;
     }
-    if (file.size > 2 * 1024 * 1024) {
+    if (file.size > MAX_AVATAR_SOURCE_BYTES) {
       setAvatarFeedback({
         kind: "error",
-        text: "图片不能超过 2 MB，请压缩后重试。",
+        text: "图片不能超过 10 MB，请压缩后重试。",
       });
       return;
     }
@@ -267,13 +274,17 @@ export function AccountProfile() {
     setAvatarFeedback(null);
     try {
       const form = new FormData();
-      if (avatarFile && !remove) form.set("avatar", avatarFile);
+      if (avatarFile && !remove)
+        form.set("avatar", await prepareAvatarUpload(avatarFile));
       const response = await fetch("/api/account/avatar", {
         method: remove ? "DELETE" : "POST",
         ...(remove ? {} : { body: form }),
       });
-      const result: { image?: string | null; error?: string } =
-        await response.json();
+      const result: {
+        image?: string | null;
+        error?: string;
+        warning?: string;
+      } = await response.json();
       if (!response.ok) {
         setAvatarFeedback({
           kind: "error",
@@ -284,17 +295,44 @@ export function AccountProfile() {
       if (remove ? result.image !== null : typeof result.image !== "string")
         throw new Error("avatar response");
       setSavedAvatar(result.image);
+      setAvatarCleanupPending(Boolean(result.warning));
       setAvatarFile(null);
       setAvatarFeedback({
         kind: "success",
         text:
-          (remove ? "头像已移除。" : "头像已更新。") + (await refreshSession()),
+          (remove ? "头像已移除。" : "头像已更新。") +
+          (result.warning || "") +
+          (await refreshSession()),
       });
-    } catch {
+    } catch (error) {
       setAvatarFeedback({
         kind: "error",
-        text: "连接失败，头像未能确认保存，请重试。",
+        text:
+          error instanceof AvatarPreparationError
+            ? error.message
+            : "连接失败，头像未能确认保存，请重试。",
       });
+    } finally {
+      setBusy(null);
+    }
+  }
+
+  async function retryAvatarCleanup() {
+    if (disabled) return;
+    setBusy("avatar-cleanup");
+    try {
+      const response = await fetch("/api/account/avatar", { method: "PATCH" });
+      const result = await response.json();
+      if (!response.ok) throw new Error("cleanup failed");
+      setAvatarCleanupPending(!result.cleaned);
+      setAvatarFeedback({
+        kind: result.cleaned ? "success" : "error",
+        text: result.cleaned
+          ? "旧头像已清理。"
+          : "暂时无法清理旧头像，请稍后重试。",
+      });
+    } catch {
+      setAvatarFeedback({ kind: "error", text: "清理未完成，请稍后重试。" });
     } finally {
       setBusy(null);
     }
@@ -663,7 +701,8 @@ export function AccountProfile() {
                 ) : null}
               </div>
               <p className="profile-hint" id="profile-avatar-hint">
-                支持 JPG、PNG、WebP，最大 2 MB。图片将居中裁为正方形。
+                支持 JPG、PNG、WebP，原图最大 10
+                MB。自动裁剪压缩，仅保存小头像。
               </p>
               {avatarFile ? (
                 <p className="profile-file-name">待保存：{avatarFile.name}</p>
@@ -684,6 +723,16 @@ export function AccountProfile() {
             />
           </div>
           <ProfileFeedback feedback={avatarFeedback} />
+          {avatarCleanupPending && (
+            <Button
+              type="button"
+              variant="outline"
+              disabled={disabled}
+              onClick={() => void retryAvatarCleanup()}
+            >
+              {busy === "avatar-cleanup" ? "正在清理…" : "重试清理旧头像"}
+            </Button>
+          )}
         </div>
       </section>
 

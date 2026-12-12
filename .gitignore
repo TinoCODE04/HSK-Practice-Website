@@ -12,3 +12,6 @@ playwright-report/
 __pycache__/
 data/external/
 tmp/
+
+.vercel
+.env*
