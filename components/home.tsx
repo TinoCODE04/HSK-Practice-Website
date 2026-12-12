@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import {
   ArrowRight,
   BookOpen,
@@ -31,6 +31,23 @@ import { ScopeControl } from "./study-parts";
 function TimeChart({ days }: { days: StudyTimeOverview["days"] }) {
   const [selected, setSelected] = useState<string | null>(null);
   const buttons = useRef<(HTMLButtonElement | null)[]>([]);
+  const plot = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const element = plot.current;
+    if (!element) return;
+    const scrollToRecent = () => {
+      if (
+        window.matchMedia(
+          "(max-width: 800px), (max-width: 1024px) and (pointer: coarse)",
+        ).matches
+      )
+        element.scrollLeft = element.scrollWidth;
+    };
+    scrollToRecent();
+    const observer = new ResizeObserver(scrollToRecent);
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, [days.length]);
   const maximum = chartMaximum(days.map((d) => d.seconds));
   const chosen = days.find((d) => d.date === selected);
   return (
@@ -42,10 +59,13 @@ function TimeChart({ days }: { days: StudyTimeOverview["days"] }) {
             <strong>{durationText(chosen.seconds)}</strong>
           </>
         ) : (
-          <span>点击柱形查看当天时长</span>
+          <span>
+            点击柱形查看当天时长
+            <span className="mobile-chart-hint"> · 可左右滑动</span>
+          </span>
         )}
       </figcaption>
-      <div className="overview-chart-plot">
+      <div className="overview-chart-plot" ref={plot}>
         <div className="overview-chart-axis" aria-hidden="true">
           {[4, 3, 2, 1, 0].map((v) => (
             <span key={v}>{(maximum * v) / 4}</span>
@@ -85,9 +105,11 @@ function TimeChart({ days }: { days: StudyTimeOverview["days"] }) {
                           : -1
                     }
                     className={`overview-chart-bar ${d.seconds ? "" : "is-zero"}`}
-                    style={{
-                      height: `${Math.max(d.seconds ? 1.5 : 0.65, (d.seconds / 60 / maximum) * 100)}%`,
-                    }}
+                    style={
+                      {
+                        "--study-bar-height": `${Math.max(d.seconds ? 1.5 : 0.65, (d.seconds / 60 / maximum) * 100)}%`,
+                      } as CSSProperties
+                    }
                     onClick={() => setSelected(d.date)}
                     onFocus={() => setSelected(d.date)}
                     onKeyDown={(e) => {
@@ -109,6 +131,7 @@ function TimeChart({ days }: { days: StudyTimeOverview["days"] }) {
                       }
                     }}
                   >
+                    <span className="overview-chart-fill" aria-hidden="true" />
                     <span className="overview-chart-tooltip">
                       {durationText(d.seconds)}
                     </span>

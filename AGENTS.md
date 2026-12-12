@@ -16,6 +16,10 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 <!-- END:nextjs-agent-upgrade -->
 
+## Git workflow
+
+The user requires working directly on `main`. Do not create feature branches or worktrees unless the user explicitly requests them. Do not push or deploy without authorization.
+
 ## Local preview mode
 
 The user wants page code and CSS edits to update the running website automatically.

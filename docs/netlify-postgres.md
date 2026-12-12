@@ -1,5 +1,7 @@
 # Netlify连接线上PostgreSQL
 
+> 历史方案：本文件保留早期 Netlify 部署记录，不再作为当前账号版的配置入口。当前网站使用 Vercel + Neon + Better Auth + Private Blob，请阅读[Neon 数据库维护](neon-database.md)、[Vercel 部署](vercel-deployment.md)及[账号配置](google-oauth.md)。下面关于匿名浏览器记录及无需认证模块的旧描述不适用于当前版本。
+
 网站与数据库分别部署。GitHub包含程序和公共内容JSON，不包含本机PostgreSQL集群或连接密码。本项目可以直接使用标准PostgreSQL连接串，无需pgAdmin、Supabase、额外ORM或登录模块。这里采用Neon托管PostgreSQL，保留现有pg驱动。
 
 ## 1. 创建数据库并取得连接串

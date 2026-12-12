@@ -1,0 +1,487 @@
+/* Mobile refinements share the existing design tokens; desktop keeps its layout. */
+.mobile-brand,
+.mobile-search-trigger,
+.mobile-search-close,
+.mobile-level-switch,
+.mobile-bottom-nav {
+  display: none;
+}
+.mobile-chart-hint {
+  display: none;
+}
+.mobile-level-options {
+  width: 220px;
+  padding: 12px;
+}
+.mobile-level-options p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+.mobile-level-options [role="group"] {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.mobile-level-options button {
+  min-height: 44px;
+}
+
+@media (max-width: 800px), (max-width: 1024px) and (pointer: coarse) {
+  .app-shell {
+    --mobile-header-height: calc(64px + env(safe-area-inset-top, 0px));
+    --mobile-nav-height: calc(64px + env(safe-area-inset-bottom, 0px));
+  }
+  .app-shell:has(.topbar[data-search-open="true"]) {
+    --mobile-header-height: calc(116px + env(safe-area-inset-top, 0px));
+  }
+  html {
+    scroll-padding-top: calc(76px + env(safe-area-inset-top, 0px));
+  }
+  .app-main {
+    margin-left: 0;
+    min-width: 0;
+    min-height: 100dvh;
+  }
+  .app-sidebar {
+    display: none;
+  }
+  .topbar {
+    flex-wrap: wrap;
+    min-height: calc(64px + env(safe-area-inset-top, 0px));
+    height: auto;
+    padding: calc(10px + env(safe-area-inset-top, 0px))
+      max(16px, env(safe-area-inset-right, 0px)) 10px
+      max(16px, env(safe-area-inset-left, 0px));
+    gap: 8px;
+    background: var(--background);
+    backdrop-filter: none;
+  }
+  .mobile-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    color: var(--primary);
+    font-size: 18px;
+    font-weight: 650;
+  }
+  .mobile-brand svg {
+    width: 27px;
+    height: 27px;
+    stroke-width: 1.7;
+  }
+  .mobile-search-trigger {
+    display: inline-flex;
+    margin-left: auto;
+    flex: none;
+  }
+  .mobile-search-close {
+    display: inline-flex;
+    flex: none;
+  }
+  .mobile-level-switch {
+    display: block;
+    flex: none;
+  }
+  .mobile-level-switch > button {
+    min-height: 44px;
+    gap: 6px;
+    padding-inline: 10px;
+  }
+  .topbar .level-switch {
+    display: none;
+  }
+  .topbar .source-label {
+    margin-left: 0;
+    padding: 0 6px;
+    font-size: 12px;
+  }
+  .topbar .global-search {
+    max-width: none;
+    display: none;
+    min-width: 0;
+    height: 44px;
+    flex: 0 0 100%;
+    order: 10;
+    padding-right: 0;
+  }
+  .topbar[data-search-open="true"] .global-search {
+    display: flex;
+  }
+  .global-search input {
+    min-width: 0;
+  }
+  .top-spacer {
+    display: none;
+  }
+  .global-search > svg {
+    flex: none;
+  }
+  .account-menu .account-trigger {
+    width: 44px;
+    height: 44px;
+  }
+  .account-popover {
+    max-height: calc(100dvh - 96px);
+    overflow-y: auto;
+  }
+  .account-popover-actions a,
+  .account-exit {
+    min-height: 44px;
+  }
+  .app-main > .main-content {
+    padding: 20px max(16px, env(safe-area-inset-right, 0px))
+      calc(92px + env(safe-area-inset-bottom, 0px))
+      max(16px, env(safe-area-inset-left, 0px));
+    min-width: 0;
+  }
+  .mobile-bottom-nav {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    position: fixed;
+    z-index: 30;
+    inset: auto 0 0;
+    min-height: var(--mobile-nav-height);
+    padding: 4px max(8px, env(safe-area-inset-right, 0px))
+      max(4px, env(safe-area-inset-bottom, 0px))
+      max(8px, env(safe-area-inset-left, 0px));
+    background: var(--background);
+    border-top: 1px solid var(--border);
+  }
+  .mobile-bottom-nav > :is(a, button) {
+    min-width: 0;
+    min-height: 56px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 11px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    touch-action: manipulation;
+  }
+  .mobile-bottom-nav svg {
+    width: 21px;
+    height: 21px;
+    stroke-width: 1.7;
+  }
+  .mobile-bottom-nav
+    > :is([aria-current="page"], .is-current, [data-state="open"]) {
+    background: var(--secondary);
+    color: var(--primary);
+    font-weight: 650;
+  }
+  .mobile-bottom-nav > :is(a, button):active {
+    background: var(--secondary);
+  }
+  .mobile-nav-content {
+    width: min(320px, calc(100vw - 40px));
+    max-width: none;
+    height: 100dvh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: max(20px, env(safe-area-inset-bottom, 0px));
+  }
+  .mobile-nav-content .nav-item {
+    min-height: 44px;
+  }
+  .mobile-nav-content [data-slot="sheet-close"] {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    top: max(8px, env(safe-area-inset-top, 0px));
+    right: 8px;
+  }
+
+  /* Comfortable hit areas and keyboard-safe editable text. */
+  :is(
+      .app-shell,
+      .auth-page,
+      [data-slot="dialog-content"],
+      [data-slot="alert-dialog-content"]
+    )
+    [data-slot="button"],
+  [data-slot="select-trigger"],
+  [data-slot="dialog-close"],
+  [data-slot="sheet-close"] {
+    min-height: 44px;
+    min-width: 44px;
+    touch-action: manipulation;
+  }
+  :is(
+      .app-shell,
+      .auth-page,
+      [data-slot="dialog-content"],
+      [data-slot="alert-dialog-content"]
+    )
+    :is(input:not([type="checkbox"]):not([type="radio"]), textarea, select) {
+    font-size: 16px !important;
+    scroll-margin-block: 90px;
+  }
+  :is(.app-shell, .auth-page) input:not([type="checkbox"]):not([type="radio"]) {
+    min-height: 44px;
+  }
+  :is(.language-controls, .checklist) label,
+  .filter-check {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .language-controls,
+  .filters,
+  .row,
+  .setting-row {
+    flex-wrap: wrap;
+  }
+  .page-heading,
+  .vocab-heading,
+  .grammar-heading {
+    gap: 12px;
+  }
+  .page-heading h1 {
+    font-size: clamp(22px, 5.5vw, 28px);
+  }
+  .page-heading p,
+  .translation,
+  .vocabulary-reader .translation,
+  .grammar-topic-preview {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+  .content-toolbar,
+  .vocab-heading-actions,
+  .grammar-topic-actions,
+  .grammar-reader-nav {
+    flex-wrap: wrap;
+  }
+  .vocab-controls {
+    top: var(--mobile-header-height);
+  }
+  .vocab-search {
+    height: 44px;
+  }
+  .vocab-letter {
+    flex: 0 0 44px;
+    min-width: 44px;
+    height: 44px;
+  }
+  .vocab-alphabet {
+    justify-content: flex-start;
+    gap: 4px;
+    scroll-padding-inline: 8px;
+  }
+  .vocab-search-row {
+    column-gap: 8px;
+  }
+  .vocab-heading-actions {
+    justify-content: flex-end;
+  }
+  .grammar-search input {
+    height: 44px;
+  }
+  .grammar-topic {
+    grid-template-columns: minmax(0, 1fr) 44px;
+  }
+  .grammar-heading > .language-controls {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+  }
+  .vocab-cell {
+    grid-template-columns: minmax(0, 1fr) 44px;
+  }
+  .vocab-cell-main {
+    min-height: 44px;
+  }
+  .vocab-reader-toolbar {
+    display: grid;
+  }
+  .vocab-reader-toolbar > button:last-child {
+    margin-left: 0;
+  }
+  .idiom-card {
+    grid-template-columns: minmax(0, 1fr) 44px;
+  }
+  .idiom-card > button:last-child {
+    width: 44px;
+    min-height: 44px;
+  }
+  .idiom-examples > article {
+    grid-template-columns: 18px minmax(0, 1fr) 44px;
+  }
+  .mastery-bar {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+  .mastery-controls {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  [role="tab"],
+  .exam-part-link {
+    min-height: 44px;
+  }
+  [role="tablist"] {
+    height: auto;
+  }
+  .mastery-controls button {
+    padding-inline: 12px;
+    font-size: 13px;
+  }
+  .setting-row > *,
+  .writing-meta > *,
+  .writing-prompt > *,
+  .form-item {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .writing-meta,
+  .writing-prompt .row {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .writing-editor {
+    scroll-margin-block: 90px;
+  }
+  .overview-shortcuts a,
+  .overview-subtle-link,
+  .overview-goal-control {
+    min-height: 44px;
+  }
+  .overview-period button,
+  .overview-mastery .segmented button {
+    min-height: 44px;
+  }
+  .mobile-chart-hint {
+    display: inline;
+  }
+  .overview-chart-plot {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: thin;
+  }
+  .overview-chart-axis {
+    position: sticky;
+    left: 0;
+    flex: none;
+    z-index: 1;
+    background: var(--background);
+  }
+  .overview-chart-content {
+    min-width: 344px;
+  }
+  .overview-chart-content:has(.overview-chart-month) {
+    min-width: 1494px;
+  }
+  .overview-chart-bars,
+  .overview-chart-month {
+    gap: 6px;
+  }
+  .overview-chart-column {
+    min-width: 44px;
+  }
+  .overview-chart-month .overview-chart-day {
+    font-size: 11px;
+  }
+  .overview-shortcuts {
+    flex-wrap: wrap;
+    gap: 4px 16px;
+  }
+
+  /* Readers retain a fixed toolbar while their lesson/note body scrolls. */
+  [data-slot="dialog-content"],
+  [data-slot="alert-dialog-content"] {
+    max-height: calc(
+      100dvh - 32px - env(safe-area-inset-top, 0px) -
+        env(safe-area-inset-bottom, 0px)
+    );
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .vocabulary-reader,
+  .idiom-dialog {
+    width: calc(100vw - 16px);
+    max-width: calc(100vw - 16px);
+    height: calc(
+      100dvh - 16px - env(safe-area-inset-top, 0px) -
+        env(safe-area-inset-bottom, 0px)
+    );
+    max-height: calc(
+      100dvh - 16px - env(safe-area-inset-top, 0px) -
+        env(safe-area-inset-bottom, 0px)
+    );
+    overflow: hidden;
+  }
+  .vocab-reader-toolbar,
+  .idiom-reader-nav {
+    grid-template-columns: auto minmax(0, 1fr) auto 44px;
+    padding: 6px;
+    gap: 2px;
+    flex-shrink: 0;
+  }
+  .vocab-reader-scroll,
+  .idiom-reader-scroll {
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 16px 16px max(24px, env(safe-area-inset-bottom, 0px));
+    scroll-padding-block: 16px;
+  }
+  .auth-page {
+    padding: max(12px, env(safe-area-inset-top, 0px))
+      max(12px, env(safe-area-inset-right, 0px))
+      max(24px, env(safe-area-inset-bottom, 0px))
+      max(12px, env(safe-area-inset-left, 0px));
+    min-height: 100dvh;
+  }
+  .auth-mobile-tabs button,
+  .auth-form-options button,
+  .auth-bottom-link button {
+    min-height: 44px;
+    min-width: 64px;
+  }
+  .auth-input-wrap > button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+@media (max-width: 480px) {
+  .vocab-search-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .vocab-search {
+    grid-column: 1/-1;
+    width: 100%;
+  }
+  .vocab-alphabet {
+    width: 100%;
+  }
+  .writing-tasks {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .writing-task {
+    min-height: 56px;
+  }
+  .idioms-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .idiom-card-open {
+    min-height: 100px;
+  }
+}
+@media (max-width: 800px) and (max-height: 500px),
+  (max-width: 1024px) and (pointer: coarse) and (max-height: 500px) {
+  .app-shell:has(input:focus, textarea:focus) .mobile-bottom-nav {
+    display: none;
+  }
+}
