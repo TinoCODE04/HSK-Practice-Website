@@ -17,6 +17,16 @@ import type {
   VocabularySummary,
 } from "./types";
 
+// Dashboard progress needs stable IDs only, not thousands of definitions.
+export async function vocabularyProgressIndex(level: number, scope: Scope) {
+  const where = scope === "base" ? "level=$1" : "level<=$1";
+  const { rows } = await getPool().query<{ id: string }>(
+    `SELECT id FROM vocabulary WHERE ${where} ORDER BY source_number LIMIT 6000`,
+    [level],
+  );
+  return rows;
+}
+
 export async function vocabularyIndex(level: number, scope: Scope, q = "") {
   const p = getPool(),
     where = scope === "base" ? "level=$1" : "level<=$1";

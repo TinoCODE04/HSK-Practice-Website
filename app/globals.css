@@ -1,6 +1,9 @@
 @import "tailwindcss" source(none);
 @import "tw-animate-css";
 @import "./idioms.css";
+@import "./auth.css";
+@import "./profile.css";
+@import "./overview.css";
 @source "./";
 @source "../components";
 /* Grammar: a generous directory and one focused lesson, with no narrow sidebar. */

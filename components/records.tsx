@@ -421,7 +421,7 @@ export function CollectionsPage() {
           description={
             query || contentKind !== "all"
               ? "试试其他关键词，或将内容切换为“全部内容”。"
-              : "可以在词汇、语法、成语或汉字详情中添加，记录会保存在当前浏览器。"
+              : "可以在词汇、语法、成语或汉字详情中添加，记录会保存在当前账号。"
           }
         />
       ) : (

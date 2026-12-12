@@ -27,7 +27,7 @@ import {
 } from "./study-parts";
 
 export function WritingPage() {
-  const { document, ready } = useStudy(),
+  const { document, ready, unsavedDraft } = useStudy(),
     level = document.settings.level,
     params = useSearchParams();
   const exam = useCatalog<Exam>({ type: "exam", level });
@@ -47,7 +47,7 @@ export function WritingPage() {
     <>
       <PageHeading
         title="写作训练"
-        description={`HSK${level} · 写作、计时、自查；草稿自动保存在此浏览器`}
+        description={`HSK${level} · 写作、计时、自查；草稿自动保存到当前账号`}
       />
       {exam.error ? (
         <DataError message={exam.error} retry={exam.retry} />
@@ -108,7 +108,11 @@ export function WritingPage() {
             task={task}
             level={level}
             draftKey={historyKey || task.id}
-            initial={document.drafts[historyKey || task.id]}
+            initial={
+              unsavedDraft(historyKey || task.id)?.draft ??
+              document.drafts[historyKey || task.id]
+            }
+            pendingBase={unsavedDraft(historyKey || task.id)?.base}
           />
         </div>
       )}
@@ -120,20 +124,29 @@ function WritingEditor({
   level,
   draftKey,
   initial,
+  pendingBase,
 }: {
   task: WritingTask;
   level: number;
   draftKey: string;
   initial?: Draft;
+  pendingBase?: string;
 }) {
-  const { saveDraft } = useStudy();
+  const { saveDraft, registerEditor } = useStudy();
   const [text, setText] = useState(initial?.text ?? ""),
     [elapsed, setElapsed] = useState(initial?.elapsed ?? 0),
     [running, setRunning] = useState(false),
-    [status, setStatus] = useState(initial ? "已恢复上次草稿" : "尚未开始写作"),
+    [status, setStatus] = useState(
+      pendingBase !== undefined
+        ? "已恢复尚未同步的草稿，请保存"
+        : initial
+          ? "已恢复上次草稿"
+          : "尚未开始写作",
+    ),
     [checked, setChecked] = useState<Record<number, boolean>>({});
   const latest = useRef({ text, elapsed }),
-    dirty = useRef(false),
+    baseText = useRef(pendingBase ?? initial?.text ?? ""),
+    dirty = useRef(pendingBase !== undefined),
     saveRef = useRef(saveDraft);
   saveRef.current = saveDraft;
   latest.current = { text, elapsed };
@@ -141,13 +154,18 @@ function WritingEditor({
     if (!dirty.current) return true;
     const snapshot = { ...latest.current };
     setStatus("正在保存…");
-    const ok = await saveRef.current(draftKey, {
-      ...snapshot,
-      taskId: task.id,
-      level,
-      updatedAt: new Date().toISOString(),
-    });
+    const ok = await saveRef.current(
+      draftKey,
+      {
+        ...snapshot,
+        taskId: task.id,
+        level,
+        updatedAt: new Date().toISOString(),
+      },
+      baseText.current,
+    );
     if (ok) {
+      baseText.current = snapshot.text;
       if (
         latest.current.text === snapshot.text &&
         latest.current.elapsed === snapshot.elapsed
@@ -159,6 +177,14 @@ function WritingEditor({
   }
   const persistRef = useRef(persist);
   persistRef.current = persist;
+  useEffect(
+    () =>
+      registerEditor(async () => {
+        setRunning(false);
+        return (await persistRef.current()) && !dirty.current;
+      }),
+    [registerEditor],
+  );
   useEffect(() => {
     if (!dirty.current) return;
     const t = setTimeout(() => void persistRef.current(), 700);
@@ -180,12 +206,16 @@ function WritingEditor({
     () => () => {
       if (dirty.current) {
         const snapshot = latest.current;
-        void saveRef.current(draftKey, {
-          ...snapshot,
-          taskId: task.id,
-          level,
-          updatedAt: new Date().toISOString(),
-        });
+        void saveRef.current(
+          draftKey,
+          {
+            ...snapshot,
+            taskId: task.id,
+            level,
+            updatedAt: new Date().toISOString(),
+          },
+          baseText.current,
+        );
       }
     },
     [draftKey, task.id, level],

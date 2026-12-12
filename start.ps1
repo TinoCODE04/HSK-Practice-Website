@@ -9,6 +9,10 @@ if (!(Test-Path -LiteralPath 'node_modules/next/package.json')) { throw 'Run npm
 if ($LASTEXITCODE -ne 0) { throw 'Local PostgreSQL could not start.' }
 & node --env-file=.env.local scripts/migrate.mjs
 if ($LASTEXITCODE -ne 0) { throw 'Migration failed.' }
+& node scripts/setup-auth-local.mjs
+if ($LASTEXITCODE -ne 0) { throw 'Local auth configuration failed.' }
+& node --env-file=.env.local --import tsx scripts/migrate-accounts.ts
+if ($LASTEXITCODE -ne 0) { throw 'Account migration failed.' }
 & node --env-file=.env.local scripts/import-content.mjs
 if ($LASTEXITCODE -ne 0) { throw 'Content import failed.' }
 if (!$useProduction) {

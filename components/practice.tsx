@@ -485,7 +485,7 @@ function PracticeHistory({
     <section className="practice-history">
       <h2>最近练习</h2>
       <p className="muted small">
-        练习组与答案保存在当前浏览器；可在设置中随个人记录一起导出。
+        练习组与答案保存在当前账号；可在设置中随个人记录一起导出。
       </p>
       {!sessions.length ? (
         <EmptyBlock

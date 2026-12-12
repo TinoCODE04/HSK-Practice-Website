@@ -31,6 +31,7 @@ import { MASTERY_LABELS } from "@/lib/progress-core";
 import type { Example, Mastery, Scope } from "@/lib/types";
 import {
   readNoteDraft,
+  readNoteBase,
   writeNoteDraft,
   acknowledgeNoteDraft,
 } from "@/lib/note-drafts";
@@ -184,22 +185,22 @@ export function NoteEditor({
   compact?: boolean;
   editorRef?: Ref<NoteEditorHandle>;
 }) {
-  const { document, ready, updateRecord } = useStudy();
+  const { document, ready, updateRecord, userId, registerEditor } = useStudy();
+  const noteKey = `${userId}:${id}`;
   const note = document.records[id]?.note ?? "";
-  const [text, setText] = useState(() =>
-      editorRef ? (readNoteDraft(id) ?? note) : note,
-    ),
+  const [text, setText] = useState(() => readNoteDraft(noteKey) ?? note),
     [saved, setSaved] = useState(false);
   const previous = useRef({ id, note });
+  const baseNote = useRef(readNoteBase(noteKey) ?? note);
   const latestText = useRef(text);
   latestText.current = text;
   useEffect(() => {
     const old = previous.current;
+    if (id !== old.id) baseNote.current = readNoteBase(noteKey) ?? note;
+    else if (latestText.current === old.note) baseNote.current = note;
     setText((current) =>
       id !== old.id
-        ? editorRef
-          ? (readNoteDraft(id) ?? note)
-          : note
+        ? (readNoteDraft(noteKey) ?? note)
         : current === old.note
           ? note
           : current,
@@ -209,15 +210,25 @@ export function NoteEditor({
   }, [id, note, editorRef]);
   async function save() {
     const snapshot = latestText.current;
-    const ok = await updateRecord(id, { note: snapshot }, level);
+    const ok = await updateRecord(
+      id,
+      { note: snapshot },
+      level,
+      baseNote.current,
+    );
     const unchanged = latestText.current === snapshot;
-    if (ok && editorRef) acknowledgeNoteDraft(id, snapshot);
+    if (ok) acknowledgeNoteDraft(noteKey, snapshot);
+    if (ok) baseNote.current = snapshot;
     setSaved(ok && unchanged);
     return ok && unchanged;
   }
   useImperativeHandle(editorRef, () => ({
     flush: async () => ready && (latestText.current === note || (await save())),
   }));
+  const flushRef = useRef(async () => true);
+  flushRef.current = async () =>
+    ready && (latestText.current === note || (await save()));
+  useEffect(() => registerEditor(() => flushRef.current()), [registerEditor]);
   return (
     <section
       className={compact ? "note-editor note-editor-compact" : "note-editor"}
@@ -235,8 +246,9 @@ export function NoteEditor({
         placeholder="写下你的理解、常用搭配或学习心得……"
         value={text}
         onChange={(e) => {
+          if (latestText.current === note) baseNote.current = note;
           setText(e.target.value);
-          if (editorRef) writeNoteDraft(id, e.target.value, note);
+          writeNoteDraft(noteKey, e.target.value, note);
           setSaved(false);
         }}
         onBlur={() => {
@@ -250,7 +262,7 @@ export function NoteEditor({
           {!ready
             ? "正在恢复记录"
             : saved || text === note
-              ? "已保存在此浏览器"
+              ? "已保存到当前账号"
               : "尚未保存"}
         </span>
         <Button

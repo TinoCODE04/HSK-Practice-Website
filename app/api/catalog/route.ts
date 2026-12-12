@@ -1,8 +1,10 @@
 import { NextRequest, NextResponse } from "next/server";
 import { normalizeSearch } from "@/lib/progress-core";
 import { toSimplified } from "@/lib/chinese";
+import { getAuth } from "@/lib/auth";
 import {
   vocabularyIndex,
+  vocabularyProgressIndex,
   vocabularyDetail,
   grammarList,
   grammarIndex,
@@ -24,6 +26,14 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 export async function GET(request: NextRequest) {
   try {
+    const session = await getAuth().api.getSession({
+      headers: request.headers,
+    });
+    if (!session)
+      return NextResponse.json(
+        { error: "请先登录后学习。" },
+        { status: 401, headers: { "Cache-Control": "no-store" } },
+      );
     const p = request.nextUrl.searchParams,
       type = p.get("type") ?? "summary",
       level = Number(p.get("level") ?? 5),
@@ -39,6 +49,8 @@ export async function GET(request: NextRequest) {
       data = p.has("id")
         ? await vocabularyDetail(p.get("id")!)
         : await vocabularyIndex(level, scope, q);
+    else if (type === "vocabulary-progress")
+      data = await vocabularyProgressIndex(level, scope);
     else if (type === "grammar")
       data = p.has("id")
         ? await grammarDetail(p.get("id")!)

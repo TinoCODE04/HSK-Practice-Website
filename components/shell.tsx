@@ -15,7 +15,10 @@ import {
   Settings,
   Search,
   Menu,
-  HardDrive,
+  Cloud,
+  LogOut,
+  UserRound,
+  LoaderCircle,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
@@ -26,8 +29,16 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
+import {
+  Popover,
+  PopoverContent,
+  PopoverTrigger,
+} from "@/components/ui/popover";
 import { useStudy } from "./study-provider";
 import type { Level } from "@/lib/types";
+import { authClient } from "@/lib/auth-client";
+import { UserAvatar } from "./user-avatar";
+import { StudyTimeTracker } from "./study-time-tracker";
 const navigation = [
   { href: "/", label: "学习概览", icon: House },
   { href: "/vocabulary", label: "词汇学习", icon: BookOpen },
@@ -77,8 +88,19 @@ function Navigation({ onNavigate }: { onNavigate?: () => void }) {
   );
 }
 export function Shell({ children }: { children: React.ReactNode }) {
-  const { document, ready, saving, error, clearError, retry, updateSettings } =
-    useStudy();
+  const { data: session } = authClient.useSession();
+  const [signingOut, setSigningOut] = useState(false);
+  const [logoutError, setLogoutError] = useState("");
+  const [accountOpen, setAccountOpen] = useState(false);
+  const {
+    document,
+    ready,
+    error,
+    clearError,
+    retry,
+    updateSettings,
+    flushEditors,
+  } = useStudy();
   const router = useRouter(),
     path = usePathname(),
     [search, setSearch] = useState(""),
@@ -88,8 +110,8 @@ export function Shell({ children }: { children: React.ReactNode }) {
       <aside className="app-sidebar">
         <Navigation />
         <div className="sidebar-bottom">
-          <HardDrive className="size-4 mb-2" />
-          学习记录保存在此浏览器
+          <Cloud className="size-4 mb-2" />
+          学习记录随账号保存
           <br />
           <Link href="/settings">随时导出，安心备份</Link>
         </div>
@@ -133,9 +155,6 @@ export function Shell({ children }: { children: React.ReactNode }) {
             />
           </form>
           <div className="top-spacer" />
-          <span className="save-indicator" aria-live="polite">
-            {saving ? "保存中…" : ready ? "本机已保存" : "恢复中…"}
-          </span>
           {path === "/idioms" ? (
             <span className="source-label">通用成语</span>
           ) : (
@@ -156,11 +175,112 @@ export function Shell({ children }: { children: React.ReactNode }) {
               ))}
             </div>
           )}
+          <div className="account-menu">
+            <Popover open={accountOpen} onOpenChange={setAccountOpen}>
+              <PopoverTrigger asChild>
+                <Button
+                  variant="outline"
+                  size="icon"
+                  className="account-trigger"
+                  aria-label="打开账号菜单"
+                  title="我的账号"
+                  disabled={signingOut}
+                >
+                  <UserAvatar image={session?.user.image} />
+                </Button>
+              </PopoverTrigger>
+              <PopoverContent
+                align="end"
+                sideOffset={10}
+                collisionPadding={12}
+                className="account-popover"
+                aria-label="账号菜单"
+              >
+                <div className="account-popover-profile">
+                  <UserAvatar
+                    image={session?.user.image}
+                    className="account-popover-avatar"
+                  />
+                  <div className="account-popover-identity">
+                    <p className="account-popover-name">
+                      {session?.user.name || "学习者"}
+                    </p>
+                    <p className="account-popover-email">
+                      {session?.user.email}
+                    </p>
+                  </div>
+                </div>
+                <div className="account-popover-actions">
+                  <Link href="/account" onClick={() => setAccountOpen(false)}>
+                    <UserRound aria-hidden="true" />
+                    个人资料
+                  </Link>
+                  <Link
+                    href="/settings#account"
+                    onClick={() => setAccountOpen(false)}
+                  >
+                    <Settings aria-hidden="true" />
+                    账号设置
+                  </Link>
+                  <Link
+                    href="/collections"
+                    onClick={() => setAccountOpen(false)}
+                  >
+                    <Bookmark aria-hidden="true" />
+                    笔记与收藏
+                  </Link>
+                </div>
+                <Button
+                  variant="ghost"
+                  className="account-exit"
+                  disabled={signingOut}
+                  aria-label="退出登录"
+                  onClick={async () => {
+                    setSigningOut(true);
+                    setLogoutError("");
+                    try {
+                      if (!(await flushEditors())) {
+                        setLogoutError(
+                          "还有内容未保存，已取消退出。请保存成功后再试。",
+                        );
+                        setSigningOut(false);
+                        setAccountOpen(false);
+                        return;
+                      }
+                      const r = await authClient.signOut();
+                      if (r.error) {
+                        setLogoutError("退出失败，请重试。");
+                        setSigningOut(false);
+                        setAccountOpen(false);
+                      } else window.location.replace("/login");
+                    } catch {
+                      setLogoutError("网络连接失败，尚未退出。");
+                      setSigningOut(false);
+                      setAccountOpen(false);
+                    }
+                  }}
+                >
+                  {signingOut ? (
+                    <LoaderCircle className="size-4 animate-spin motion-reduce:animate-none" />
+                  ) : (
+                    <LogOut className="size-4" />
+                  )}
+                  <span>{signingOut ? "正在保存并退出…" : "退出登录"}</span>
+                </Button>
+              </PopoverContent>
+            </Popover>
+          </div>
         </header>
         <main id="main-content" className="main-content">
+          <StudyTimeTracker />
+          {logoutError && (
+            <p className="danger-text" role="alert">
+              {logoutError}
+            </p>
+          )}
           {error && (
             <Alert variant="destructive" className="saving-banner">
-              <AlertTitle>本地学习记录暂时不可用</AlertTitle>
+              <AlertTitle>账号记录暂未同步</AlertTitle>
               <AlertDescription>
                 <p>{error}</p>
                 <div className="row">
